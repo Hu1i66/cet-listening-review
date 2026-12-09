@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fc">
-  <title>六级听力 · 逐题复盘</title>
-  <link rel="stylesheet" href="style.css?v=20261209-17">
-  <script type="module" src="app.js?v=20261209-17"></script>
+  <title>四六级听力 · 逐题复盘</title>
+  <link rel="stylesheet" href="style.css?v=20261209-18">
+  <script type="module" src="app.js?v=20261209-18"></script>
 </head>
 <body>
   <header class="top">
     <div class="top-inner">
-      <div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14v4a2 2 0 0 0 2 2h2v-8H5a2 2 0 0 0-2 2Zm18 0v4a2 2 0 0 1-2 2h-2v-8h2a2 2 0 0 1 2 2Z"/></svg></span><span>六级听力</span></div>
+      <div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14v4a2 2 0 0 0 2 2h2v-8H5a2 2 0 0 0-2 2Zm18 0v4a2 2 0 0 1-2 2h-2v-8h2a2 2 0 0 1 2 2Z"/></svg></span><span id="brand-title">四六级听力</span></div>
       <label class="set-label"><span>套卷</span><select id="set" aria-label="选择套卷" disabled><option>载入套卷中…</option></select></label>
     </div>
   </header>
   <main>
     <div class="intro">
-      <div><h1>逐题复盘</h1><p id="paper-title">近两年六级听力真题</p></div>
+      <div><h1>逐题复盘</h1><p id="paper-title">选择四级或六级套卷</p></div>
       <div class="actions">
         <a class="button" id="paper" target="_blank" rel="noopener">打开练习卷 <span aria-hidden="true">↗</span></a>
         <button id="full" class="button" disabled><span aria-hidden="true">▷</span> 播放整套</button>
@@ -108,7 +108,10 @@
         <div id="explanation" class="explanation" hidden></div>
       </section>
     </div>
-    <footer><a id="source" target="_blank" rel="noopener">本套资料来源 ↗</a></footer>
+    <footer>
+      <a id="source" target="_blank" rel="noopener">试卷与解析出处 ↗</a>
+      <a id="audio-source" target="_blank" rel="noopener" hidden>录音出处 ↗</a>
+    </footer>
   </main>
   <audio id="audio" preload="metadata" playsinline></audio>
 </body>

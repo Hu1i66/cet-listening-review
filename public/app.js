@@ -5,6 +5,13 @@ const audio = $('audio');
 let papers = [], paper, current, clip = null, loadVersion = 0, transcriptOpen = false, transcriptState = null, activeTranscriptLine = -1, activeTranscriptWord = -1;
 let transcriptFrame = null, numberFocusSync = 0;
 const saved = (() => { try { return JSON.parse(localStorage.getItem('cet-listening-progress')) || {}; } catch { return {}; } })();
+const sections = {
+  4: [['短篇新闻', 1, 7], ['长对话', 8, 15], ['听力篇章', 16, 25]],
+  6: [['长对话', 1, 8], ['听力篇章', 9, 15], ['讲话 / 讲座', 16, 25]],
+};
+const levelNames = {4: '四级', 6: '六级'};
+const paperLevel = item => item.level ?? (item.id === 'demo' ? 0 : 6);
+const paperSections = () => sections[paperLevel(paper)] ?? sections[6];
 const format = (seconds) => `${Math.floor(Math.max(0, seconds) / 60)}:${String(Math.floor(Math.max(0, seconds) % 60)).padStart(2, '0')}`;
 const node = (tag, text, className) => { const el = document.createElement(tag); el.textContent = text; if (className) el.className = className; return el; };
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -87,7 +94,10 @@ function currentTranscriptGroup() {
 }
 function transcriptGroupName(group) {
   const first = group.range[0];
-  return first <= 8 ? `长对话 ${group.range[0] === 1 ? 1 : 2}` : first <= 15 ? `听力篇章 ${group.range[0] <= 11 ? 1 : 2}` : `讲话 / 讲座 ${group.range[0] <= 18 ? 1 : group.range[0] <= 21 ? 2 : 3}`;
+  const [label, start] = paperSections().find(([, lower, upper]) => lower <= first && first <= upper);
+  const groups = paper.passagePractice ?? paper.transcripts ?? [];
+  const index = groups.filter(({range: [number]}) => start <= number && number <= first).length;
+  return `${label} ${index}`;
 }
 function renderTranscript() {
   const root = $('transcript-lines'); root.replaceChildren();
@@ -217,7 +227,7 @@ function englishFragments(text) {
     .filter(fragment => fragment.split(' ').length >= 2 && fragment.length >= 9)
     .sort((a, b) => b.length - a.length);
 }
-function optionEvidence(letter, correct, reason) {
+function optionEvidence(correct, reason) {
   const sentences = currentTranscriptGroup()?.sentences || [];
   if (!sentences.length) return null;
   if (correct) {
@@ -272,9 +282,9 @@ function optionReview(letter) {
     correct,
     translation,
     sourceType: wrong?.type || '',
-    verdict: correct ? '正确项' : trapLabels[wrong?.type] || '原声不符',
+    verdict: correct ? '正确项' : trapLabels[wrong?.type] || wrong?.type || '原声不符',
     reason: learnerReason(reason, current.options[letter]),
-    evidence: optionEvidence(letter, correct, reason),
+    evidence: optionEvidence(correct, wrong?.sourceQuote || reason),
   };
 }
 function renderQuestionPreview() {
@@ -302,14 +312,16 @@ function renderExplanation() {
     item.append(node('span', letter, 'option-letter'), document.createTextNode(notes.choices[letter]));
     choices.append(item);
   }
-  summary.append(node('h3', '先看选项'), choices, node('p', notes.listen, 'listen-cue'));
+  summary.append(node('h3', '先看选项'), choices);
+  if (notes.listen) summary.append(node('p', notes.listen, 'listen-cue'));
 
   const evidence = node('section', '', 'evidence-panel');
   evidence.append(node('h3', '按原声顺序听'));
-  const sentences = currentTranscriptGroup().sentences;
+  const sentences = currentTranscriptGroup()?.sentences ?? [];
   const stageLabels = {mark: '先标记', decide: '听到这里可定', hold: '先保留'};
   for (const step of notes.steps) {
     const sentence = sentences[step.line];
+    if (!sentence) continue;
     const box = node('section', '', 'quote');
     const header = node('div', '', 'quote-header');
     const button = node('button', '听这句', 'button'); button.type = 'button';
@@ -318,9 +330,11 @@ function renderExplanation() {
       setClip(sentence.start, sentence.end, '听原声线索');
     });
     header.append(node('strong', stageLabels[step.stage], 'step-label'), button);
-    box.append(header, node('blockquote', sentence.text), node('p', step.text, 'step-note'));
+    box.append(header, node('blockquote', sentence.text));
+    if (step.text) box.append(node('p', step.text, 'step-note'));
     evidence.append(box);
   }
+  if (!evidence.querySelector('.quote')) evidence.append(node('p', '这道题的原声定位待核对。', 'step-note'));
 
   const options = node('section', '', 'option-panel');
   options.append(node('h3', '逐项排除'), node('p', '先看中文，再点 A–D。核对三件事：题目问的是谁或什么；原声有没有这个意思；你听到的词是在说同一件事。', 'option-help'));
@@ -364,7 +378,7 @@ function renderExplanation() {
       evidence.append(evidenceHead, node('blockquote', review.evidence.text));
       if (review.evidence.explanation) evidence.append(node('p', review.evidence.explanation, 'option-evidence-note'));
       detail.append(evidence);
-    } else if (review.sourceType === '未提及') {
+    } else if (['未提及', '原声没提'].includes(review.sourceType)) {
       detail.append(node('p', '这一项在录音里没有对应内容。', 'option-evidence-empty'));
     }
     detail.append(explanation);
@@ -395,6 +409,7 @@ function renderExplanation() {
   const spoken = node('p', current.spokenQuestion || notes.spoken || current.stem);
   spoken.lang = 'en';
   confirm.append(node('summary', '确认题意'), spoken);
+  if (notes.stemZh) confirm.append(node('p', notes.stemZh));
   root.append(summary, evidence, options, confirm);
 }
 function selectQuestion(number, autoplay = true) {
@@ -402,7 +417,7 @@ function selectQuestion(number, autoplay = true) {
   document.querySelectorAll('.number').forEach(button => button.setAttribute('aria-current', String(Number(button.dataset.number) === current.number)));
   setNumberFocus(!document.querySelector('.number-focus.is-visible'));
   $('question-title').textContent = `第 ${current.number} 题`;
-  const part = current.number <= 8 ? '长对话' : current.number <= 15 ? '听力篇章' : '讲话 / 讲座'; $('part').textContent = part;
+  $('part').textContent = paperSections().find(([, first, last]) => first <= current.number && current.number <= last)[0];
   const passage = paper.passagePractice?.find(({range: [first, last]}) => first <= current.number && current.number <= last);
   if (passage) $('passage').value = passage.range[0];
   $('previous').disabled = current.number === 1; $('next').disabled = current.number === paper.questions.length;
@@ -416,7 +431,7 @@ function selectQuestion(number, autoplay = true) {
 }
 function renderGrid() {
   const grid = $('grid'); grid.replaceChildren();
-  for (const [label, start, end] of [['长对话',1,8], ['听力篇章',9,15], ['讲话 / 讲座',16,25]]) {
+  for (const [label, start, end] of paperSections()) {
     const group = node('div', '', 'group'), numbers = node('div', '', 'numbers'); group.append(node('p', label, 'group-label'), numbers);
     for (let n = start; n <= end; n++) { const b = node('button', n, 'number'); b.dataset.number = n; b.setAttribute('aria-label', `第 ${n} 题`); b.addEventListener('click', () => withPageTransition(() => selectQuestion(n), {content: true, direction: n - current.number})); numbers.append(b); }
     grid.append(group);
@@ -456,6 +471,9 @@ async function loadPaper(id, restore = false) {
     const response = await fetch(`data/${encodeURIComponent(id)}.json`); if (!response.ok) throw new Error('data');
     const data = await response.json(); if (version !== loadVersion) return; paper = data;
     audio.src = paper.audio; $('paper-title').textContent = paper.title; $('paper').href = paper.paper; $('source').href = paper.source;
+    $('audio-source').hidden = !paper.audioSource;
+    if (paper.audioSource) $('audio-source').href = paper.audioSource;
+    $('brand-title').textContent = levelNames[paperLevel(paper)] ? `${levelNames[paperLevel(paper)]}听力` : '四六级听力';
     const passages = paper.passagePractice ?? [];
     $('passage').replaceChildren(...passages.map(passage => {
       const [first, last] = passage.range;
@@ -548,7 +566,7 @@ $('transcript-toggle').addEventListener('click', () => {
   withPageTransition(() => setTranscriptOpen(!transcriptOpen), {layout: true});
 });
 $('full').addEventListener('click', () => {
-  message(paper.id.startsWith('2024-12') ? '这套录音开头的考试说明重复了一次。' : '');
+  message(paper.audioNotice || (paper.id.startsWith('2024-12') ? '这套录音开头的考试说明重复了一次。' : ''));
   clip = null;
   audio.pause();
   audio.currentTime = 0;
@@ -556,18 +574,39 @@ $('full').addEventListener('click', () => {
   audio.play().catch(() => message('请点击播放按钮开始播放'));
   update();
 });
+async function loadCatalog(path) {
+  const response = await fetch(path);
+  if (response.status === 404) return [];
+  if (!response.ok) throw new Error('index');
+  return response.json();
+}
 try {
-  const response = await fetch('data/index.json');
-  if (response.status === 404) {
+  papers = (await Promise.all([loadCatalog('data/index.json'), loadCatalog('data/index-cet4.json')])).flat();
+  if (!papers.length) {
     papers = [{id: 'demo', title: '原创演示卷'}];
     $('hint').textContent = '先听原创演示录音，或选题体验回听。';
     document.querySelector('.notice').textContent = '原创演示卷 · 录音为合成语音。';
-  } else {
-    if (!response.ok) throw new Error('index');
-    papers = await response.json();
   }
-  $('set').replaceChildren(...papers.map(p => { const option = node('option', p.title); option.value = p.id; return option; })); $('set').disabled = false;
-  await loadPaper(papers.some(p => p.id === saved.paper) ? saved.paper : papers[0].id, true);
+  const groups = new Map();
+  for (const item of papers) {
+    const level = paperLevel(item);
+    if (!groups.has(level)) {
+      const group = document.createElement('optgroup');
+      group.label = levelNames[level] || '演示';
+      groups.set(level, group);
+    }
+    const option = node('option', item.title);
+    option.value = item.id;
+    groups.get(level).append(option);
+  }
+  $('set').replaceChildren(...groups.values()); $('set').disabled = false;
+  const params = new URLSearchParams(location.search);
+  const linkedPaper = papers.find(item => item.id === params.get('paper'));
+  const levelPaper = papers.find(item => String(paperLevel(item)) === params.get('level'));
+  const savedPaper = papers.find(item => item.id === saved.paper);
+  const useLinkedLevel = levelPaper && (!savedPaper || paperLevel(levelPaper) !== paperLevel(savedPaper));
+  const initialPaper = linkedPaper || (useLinkedLevel ? levelPaper : savedPaper) || papers[0];
+  await loadPaper(initialPaper.id, true);
 } catch { message('资料加载失败，请刷新后重试。'); }
 let resizeFrame = null;
 addEventListener('resize', () => {

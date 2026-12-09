@@ -139,6 +139,7 @@ input[type="range"] { width: 100%; margin: 7px 0 0; accent-color: var(--blue); }
 .confirm-question[open] p { animation: motion-enter .2s ease-out both; }
 footer { margin-top: 16px; font-size: 12px; max-height: 40px; overflow: hidden; transition: max-height .26s ease, margin .26s ease, opacity .18s ease; }
 footer a { color: var(--muted); }
+footer a + a { margin-inline-start: 12px; }
 .motion-shift { animation: motion-shift .3s cubic-bezier(.22,.78,.24,1) both; }
 .motion-enter { animation: motion-enter .26s cubic-bezier(.22,.78,.24,1) both; }
 .motion-content-left { animation: motion-content-left .28s cubic-bezier(.22,.78,.24,1) both; }

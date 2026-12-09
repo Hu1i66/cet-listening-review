@@ -114,9 +114,9 @@ def apply_word_times(row, words):
     ]
 
 
-def build_paper(paper):
+def build_paper(paper, word_windows=None, audio_words=None):
     source = json.loads((ROOT / 'work' / f"{paper['id']}.source.json").read_text())['pieces']
-    words = read_words(ROOT / 'work' / f"{paper['id']}.words.json")
+    words = audio_words if audio_words is not None else read_words(ROOT / 'work' / f"{paper['id']}.words.json")
     recognized, recognized_word_positions = tokenize(words)
     source_tokens = []
     sentence_rows = []
@@ -131,11 +131,22 @@ def build_paper(paper):
             rows.append(row)
             sentence_rows.append(row)
         paper.setdefault('_transcript_groups', []).append({'range': [first, last], 'rows': rows})
-    matcher = SequenceMatcher(None, source_tokens, recognized, autojunk=False)
     mapping = {}
-    for source_start, audio_start, size in matcher.get_matching_blocks():
-        for offset in range(size):
-            mapping[source_start + offset] = recognized_word_positions[audio_start + offset]
+    ranges = [(0, len(source_tokens), 0, len(recognized))]
+    if word_windows is not None:
+        ranges = []
+        for group, (start, end) in zip(paper['_transcript_groups'], word_windows, strict=True):
+            rows = group['rows']
+            audio_start = next(i for i, position in enumerate(recognized_word_positions) if words[position].start >= start)
+            audio_end = next((i for i in range(audio_start, len(recognized))
+                              if words[recognized_word_positions[i]].start >= end), len(recognized))
+            ranges.append((rows[0]['sourceStart'], rows[-1]['sourceEnd'] + 1, audio_start, audio_end))
+    for source_left, source_right, audio_left, audio_right in ranges:
+        matcher = SequenceMatcher(None, source_tokens[source_left:source_right],
+                                  recognized[audio_left:audio_right], autojunk=False)
+        for source_start, audio_start, size in matcher.get_matching_blocks():
+            for offset in range(size):
+                mapping[source_left + source_start + offset] = recognized_word_positions[audio_left + audio_start + offset]
     for row in sentence_rows:
         row['matches'] = [mapping[i] for i in range(row['sourceStart'], row['sourceEnd'] + 1) if i in mapping]
         row['wordMappings'] = [mapping.get(i) for i in range(row['sourceStart'], row['sourceEnd'] + 1)]
