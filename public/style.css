@@ -96,6 +96,12 @@ input[type="range"] { width: 100%; margin: 7px 0 0; accent-color: var(--blue); }
 .question-preview-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 18px; margin: 7px 0 0; padding: 0; list-style: none; }
 .question-preview-options li { display: flex; gap: 6px; font-size: 13px; }
 .question-preview-options .option-letter { flex: 0 0 13px; font-weight: 650; }
+.word-locator { padding: 1px 2px; border-radius: 3px; background: #fff0bf; box-shadow: inset 0 -1px 0 #d6a52a; }
+.word-equivalent { padding: 1px 2px; border-radius: 3px; color: #643a9b; background: #efe4ff; box-shadow: inset 0 -1px 0 #aa83d3; }
+.word-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 8px; color: var(--muted); font-size: 11px; }
+.word-legend[hidden] { display: none; }
+.word-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.word-legend i { display: block; width: 13px; height: 9px; padding: 0; border-radius: 2px; }
 .transcript-toggle { gap: 8px; }
 .switch-track { width: 30px; height: 17px; padding: 2px; border-radius: 999px; background: #c8d2e3; transition: background .18s ease; }
 .switch-thumb { display: block; width: 13px; height: 13px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px #18253d38; transition: transform .18s ease; }
@@ -114,6 +120,8 @@ input[type="range"] { width: 100%; margin: 7px 0 0; accent-color: var(--blue); }
 .transcript-line:hover { background: rgba(235,241,250,.72); }
 .transcript-line.is-active { color: #193764; background: transparent; box-shadow: none; }
 .transcript-word { position: relative; z-index: 1; padding: 1px; transition: color .14s ease; }
+.transcript-word.word-locator { font-weight: 600; }
+.transcript-word.word-equivalent { font-weight: 650; }
 .transcript-word.is-word-active { color: #193d73; }
 .transcript-empty { margin: 8px; color: var(--muted); font-size: 14px; }
 .explanation { border-top: 1px solid var(--line); margin-top: 21px; padding-top: 18px; line-height: 1.68; overflow-wrap: anywhere; }

@@ -14,7 +14,7 @@ const levelNames = {4: '四级', 6: '六级'};
 const paperLevel = item => item.level ?? (item.id === 'demo' ? 0 : 6);
 const paperSections = () => sections[paperLevel(paper)] ?? sections[6];
 const progressByLevel = {...saved.byLevel};
-const dataVersion = '20261210-5';
+const dataVersion = '20261210-6';
 const sourceVersion = '20261210-5';
 const onlineTextReady = import(`./online-text.js?v=${dataVersion}`).then(
   module => ({module}),
@@ -168,7 +168,8 @@ function renderTranscript() {
   }
   $('transcript-meta').textContent = `${transcriptGroupName(group)} · ${group.sentences.length} 句`;
   transcriptState = group.sentences;
-  for (const sentence of group.sentences) {
+  const marks = questionWordHighlights();
+  group.sentences.forEach((sentence, sentenceIndex) => {
     const line = node('button', '', 'transcript-line');
     line.type = 'button';
     line.title = '播放这一句';
@@ -177,14 +178,17 @@ function renderTranscript() {
     let cursor = 0, wordIndex = 0;
     for (const match of sentence.text.matchAll(wordPattern)) {
       if (match.index > cursor) line.append(document.createTextNode(sentence.text.slice(cursor, match.index)));
-      const word = node('span', match[0], 'transcript-word');
+      const className = marks.evidenceLines.has(sentenceIndex)
+        ? highlightedWordClass(englishWordKey(match[0]), 'source')
+        : '';
+      const word = node('span', match[0], `transcript-word${className ? ` ${className}` : ''}`);
       word.dataset.word = wordIndex++;
       line.append(word);
       cursor = match.index + match[0].length;
     }
     if (cursor < sentence.text.length) line.append(document.createTextNode(sentence.text.slice(cursor)));
     root.append(line);
-  }
+  });
 }
 function setTranscriptFocus(word, immediate = false) {
   const lines = $('transcript-lines'), focus = lines?.querySelector('.transcript-focus');
@@ -279,6 +283,118 @@ function review() { if (!current?.review) return; message(''); setClip(...curren
 function normaliseEnglish(text) {
   return text.toLocaleLowerCase().replaceAll('’', "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 }
+const WORD_PATTERN = /[A-Za-z]+(?:['’][A-Za-z]+)?|\d+(?:st|nd|rd|th)?/g;
+const WORD_STOPWORDS = new Set([
+  'a', 'about', 'after', 'all', 'also', 'an', 'and', 'any', 'are', 'as', 'at', 'be', 'been', 'before',
+  'being', 'both', 'but', 'by', 'can', 'could', 'did', 'do', 'does', 'during', 'each', 'every', 'for',
+  'from', 'had', 'has', 'have', 'he', 'her', 'here', 'his', 'how', 'i', 'if', 'in', 'into', 'is', 'it',
+  'its', 'just', 'may', 'more', 'most', 'not', 'of', 'on', 'only', 'or', 'other', 'our', 'she', 'should',
+  'so', 'some', 'such', 'than', 'that', 'the', 'their', 'them', 'then', 'there', 'they', 'this', 'those',
+  'to', 'very', 'was', 'we', 'were', 'what', 'when', 'where', 'which', 'who', 'why', 'will', 'with',
+  'would', 'you', 'your',
+]);
+let wordHighlightCache = null;
+
+function englishWordKey(value) {
+  return value.toLocaleLowerCase().replaceAll('’', "'");
+}
+
+function contentWordKeys(text) {
+  return new Set((text.match(WORD_PATTERN) || [])
+    .map(englishWordKey)
+    .filter(key => !WORD_STOPWORDS.has(key)));
+}
+
+function paraphrasePairs(text) {
+  return [...(text || '').matchAll(/↔/g)].flatMap(arrow => {
+    const source = text.slice(0, arrow.index).match(/[A-Za-z][^\u3400-\u9fff]*$/)?.[0].trim();
+    const target = text.slice(arrow.index + 1).match(/^[^\u3400-\u9fff]+/)?.[0].trim();
+    return source && target ? [{source, target}] : [];
+  });
+}
+
+function optionForParaphrase(target) {
+  const targetKeys = contentWordKeys(target);
+  if (!targetKeys.size) return null;
+  let best = null;
+  for (const [letter, text] of Object.entries(current.options || {})) {
+    const optionKeys = contentWordKeys(text);
+    const shared = [...targetKeys].filter(key => optionKeys.has(key)).length;
+    const score = shared / targetKeys.size;
+    if (!best || score > best.score) best = {letter, score};
+  }
+  return best?.score >= .45 ? best.letter : current.answer;
+}
+
+function questionWordHighlights() {
+  const cacheKey = `${paper?.id}:${current?.number}`;
+  if (wordHighlightCache?.key === cacheKey) return wordHighlightCache.value;
+  const notes = current?.reviewNotes;
+  const group = currentTranscriptGroup();
+  const sentences = group?.sentences || [];
+  const evidenceLines = new Set((notes?.steps || []).map(step => step.line));
+  const allGroupKeys = new Set(sentences.flatMap(sentence => [...contentWordKeys(sentence.text)]));
+  const contextKeys = new Set([
+    ...contentWordKeys(current?.stem || ''),
+    ...Object.values(current?.options || {}).flatMap(text => [...contentWordKeys(text)]),
+  ]);
+  const exactKeys = new Set([...contextKeys].filter(key => allGroupKeys.has(key)));
+  const equivalentSourceKeys = new Set();
+  const equivalentOptionKeys = {A: new Set(), B: new Set(), C: new Set(), D: new Set()};
+  for (const pair of paraphrasePairs(current?.paraphrase || '')) {
+    const sourceKeys = contentWordKeys(pair.source);
+    const targetKeys = contentWordKeys(pair.target);
+    for (const key of sourceKeys) {
+      if (!targetKeys.has(key)) equivalentSourceKeys.add(key);
+    }
+    const letter = optionForParaphrase(pair.target);
+    if (letter) {
+      for (const key of targetKeys) {
+        equivalentOptionKeys[letter].add(key);
+      }
+    }
+  }
+  const value = {
+    evidenceLines,
+    exactKeys,
+    equivalentSourceKeys,
+    equivalentOptionKeys,
+    hasLocator: evidenceLines.size > 0 && exactKeys.size > 0,
+    hasEquivalent: equivalentSourceKeys.size > 0,
+  };
+  wordHighlightCache = {key: cacheKey, value};
+  return value;
+}
+
+function highlightedWordClass(key, scope, letter = null) {
+  const marks = questionWordHighlights();
+  if (scope === 'option' && marks.evidenceLines.size && marks.equivalentOptionKeys[letter]?.has(key)) {
+    return 'word-equivalent';
+  }
+  if (marks.evidenceLines.size && marks.exactKeys.has(key)) return 'word-locator';
+  if (scope === 'source' && marks.evidenceLines.size && marks.equivalentSourceKeys.has(key)) {
+    return 'word-equivalent';
+  }
+  return '';
+}
+
+function renderHighlightedEnglish(root, text, scope, letter = null) {
+  root.replaceChildren();
+  let cursor = 0;
+  for (const match of (text || '').matchAll(WORD_PATTERN)) {
+    if (match.index > cursor) root.append(document.createTextNode(text.slice(cursor, match.index)));
+    const className = highlightedWordClass(englishWordKey(match[0]), scope, letter);
+    if (className) {
+      const mark = node('span', match[0], className);
+      mark.title = className === 'word-equivalent' ? '同义替换' : '原声定位词';
+      root.append(mark);
+    } else {
+      root.append(document.createTextNode(match[0]));
+    }
+    cursor = match.index + match[0].length;
+  }
+  if (cursor < text.length) root.append(document.createTextNode(text.slice(cursor)));
+}
 function englishFragments(text) {
   const fragments = text.match(/[A-Za-z][A-Za-z'’-]*(?:[ ,;:“”"']+[A-Za-z][A-Za-z'’-]*){1,14}/g) || [];
   return [...new Set(fragments.map(normaliseEnglish))]
@@ -346,13 +462,17 @@ function optionReview(letter) {
   };
 }
 function renderQuestionPreview() {
-  $('question-stem').textContent = current.stem || current.spokenQuestion || current.reviewNotes?.spoken || '';
+  renderHighlightedEnglish($('question-stem'), current.stem || current.spokenQuestion || current.reviewNotes?.spoken || '', 'stem');
   const options = Object.entries(current.options || {}).map(([letter, text]) => {
     const item = node('li', '');
-    item.append(node('span', letter, 'option-letter'), node('span', text));
+    const label = node('span', text, '');
+    renderHighlightedEnglish(label, text, 'option', letter);
+    item.append(node('span', letter, 'option-letter'), label);
     return item;
   });
   $('question-options').replaceChildren(...options);
+  const marks = questionWordHighlights();
+  $('word-legend').hidden = !marks.hasLocator && !marks.hasEquivalent;
   $('question-preview').hidden = !$('question-stem').textContent && options.length === 0;
 }
 function renderExplanation() {
@@ -388,7 +508,9 @@ function renderExplanation() {
       setClip(sentence.start, sentence.end, '听原声线索');
     });
     header.append(node('strong', stageLabels[step.stage], 'step-label'), button);
-    box.append(header, node('blockquote', sentence.text));
+    const quote = node('blockquote');
+    renderHighlightedEnglish(quote, sentence.text, 'source');
+    box.append(header, quote);
     if (step.text) box.append(node('p', step.text, 'step-note'));
     evidence.append(box);
   }
@@ -416,7 +538,9 @@ function renderExplanation() {
     detail.replaceChildren();
     const head = node('div', '', 'option-detail-head');
     const title = node('div', '', 'option-detail-title');
-    title.append(node('span', letter, 'option-letter'), node('span', current.options[letter], 'option-text'));
+    const optionText = node('span', '', 'option-text');
+    renderHighlightedEnglish(optionText, current.options[letter], 'option', letter);
+    title.append(node('span', letter, 'option-letter'), optionText);
     head.append(title, node('span', review.verdict, `option-verdict${review.correct ? ' is-correct' : ''}`));
     const meaning = node('p', '', 'option-meaning');
     meaning.append(node('strong', '中文：'), document.createTextNode(review.translation));
@@ -433,7 +557,9 @@ function renderExplanation() {
         setClip(review.evidence.start, review.evidence.end, `听 ${letter} 项线索`);
       });
       evidenceHead.append(node('strong', '对应原声'), listen);
-      evidence.append(evidenceHead, node('blockquote', review.evidence.text));
+      const quote = node('blockquote');
+      renderHighlightedEnglish(quote, review.evidence.text, 'source');
+      evidence.append(evidenceHead, quote);
       if (review.evidence.explanation) evidence.append(node('p', review.evidence.explanation, 'option-evidence-note'));
       detail.append(evidence);
     } else if (['未提及', '原声没提'].includes(review.sourceType)) {
@@ -464,7 +590,8 @@ function renderExplanation() {
   showOption(current.answer);
 
   const confirm = node('details', '', 'confirm-question');
-  const spoken = node('p', current.spokenQuestion || notes.spoken || current.stem);
+  const spoken = node('p');
+  renderHighlightedEnglish(spoken, current.spokenQuestion || notes.spoken || current.stem, 'stem');
   spoken.lang = 'en';
   confirm.append(node('summary', '确认题意'), spoken);
   if (notes.stemZh) confirm.append(node('p', notes.stemZh));
@@ -547,6 +674,7 @@ function rememberLevelInLink() {
   history.replaceState(null, '', url);
 }
 function expectedTextSource(item) {
+  if (!item) return null;
   if (paperLevel(item) === 4 && item.id.startsWith('cet4-')) {
     return `source/${item.id.slice('cet4-'.length)}?v=${sourceVersion}`;
   }

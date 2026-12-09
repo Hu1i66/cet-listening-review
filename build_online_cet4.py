@@ -87,6 +87,7 @@ def online_paper(paper, recordings):
         item = {
             'number': number,
             'answer': question['answer'],
+            'paraphrase': question.get('paraphrase', ''),
             'review': question['review'],
             'reviewNotes': notes,
         }
