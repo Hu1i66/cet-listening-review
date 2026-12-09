@@ -62,7 +62,7 @@ def apply_word_times(row, words):
     displays = WORD_SPAN.findall(row['text'])
     mapped = row.get('wordMappings', [])
     if len(displays) != len(mapped):
-        raise ValueError(f"word mismatch: {row['text']!r}")
+        raise ValueError(f"词级时间戳与原句不匹配：{row['text']!r}")
     times = [None] * len(displays)
     if row.get('anchored'):
         weights = [max(1, len(word)) for word in displays]

@@ -57,10 +57,11 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser()
-    parser.add_argument('--host', default='127.0.0.1')
-    parser.add_argument('--port', type=int, default=8765)
+    parser = argparse.ArgumentParser(description='启动六级听力复盘网页。', add_help=False)
+    parser.add_argument('-h', '--help', action='help', help='显示此帮助并退出')
+    parser.add_argument('--host', default='127.0.0.1', help='监听地址，默认 127.0.0.1')
+    parser.add_argument('--port', type=int, default=8765, help='监听端口，默认 8765')
     args = parser.parse_args()
     server = ThreadingHTTPServer((args.host, args.port), partial(Handler, directory=str(ROOT)))
-    print(f'Listening on http://{args.host}:{args.port}', flush=True)
+    print(f'六级听力复盘已启动，请在浏览器打开 http://{args.host}:{server.server_port}/', flush=True)
     server.serve_forever()

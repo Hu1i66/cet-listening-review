@@ -18,7 +18,7 @@ for path in sorted((ROOT / 'work').glob('*.aligned.json')):
     paper['transcripts'] = transcripts.get(paper['id'], [])
     reviews = json.loads((review_dir / f"{paper['id']}.json").read_text())
     if set(reviews) != {str(q['number']) for q in paper['questions']}:
-        raise ValueError(f"{paper['id']}: review notes must cover every question")
+        raise ValueError(f"{paper['id']} 的复盘笔记必须覆盖全部题目")
     paper['passagePractice'] = [
         {'range': question_range, 'start': start, 'end': end}
         for question_range, (start, end) in zip(paper['passages'], practice_windows[paper['id']], strict=True)
@@ -44,7 +44,7 @@ for path in sorted((ROOT / 'work').glob('*.aligned.json')):
                    or step['stage'] not in ('mark', 'decide', 'hold')
                    or not step['text'].strip() for step in steps)
         ):
-            raise ValueError(f"{paper['id']} Q{number}: invalid review notes")
+            raise ValueError(f"{paper['id']} 第 {number} 题的复盘笔记格式不正确")
         question['reviewNotes'] = notes
         correction = corrections.get(paper['id'], {}).get(key)
         spoken = spoken_questions.get(paper['id'], {}).get(key)

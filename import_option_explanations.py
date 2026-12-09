@@ -35,10 +35,10 @@ def main():
             options = dict(re.findall(r'<span data-pdh-letter="([ABCD])"[^>]*>(.*?)</span>', block, re.S))
             for letter, text in options.items():
                 if ratio(clean(text).casefold(), question['options'][letter].casefold()) < 80:
-                    raise ValueError(f'{paper["id"]} #{number} {letter}: option mismatch')
+                    raise ValueError(f'{paper["id"]} 第 {number} 题 {letter} 项与题库不一致')
             choices = re.search(r'<ul class="lqp-trans-choices"[^>]*>(.*?)</ul>', block, re.S)
             if not choices:
-                raise ValueError(f'{paper["id"]} #{number}: missing translations')
+                raise ValueError(f'{paper["id"]} 第 {number} 题缺少选项译文')
             translations = {}
             for item in re.findall(r'<li\b[^>]*>(.*?)</li>', choices.group(1), re.S):
                 letter = span(item, 'lqp-trans-letter').rstrip(')')
@@ -52,9 +52,9 @@ def main():
                     'reason': span(item, 'rp-verdict-reason'),
                 }
             if set(translations) != set('ABCD') or set(verdicts) != set('ABCD') - {answer}:
-                raise ValueError(f'{paper["id"]} #{number}: incomplete option analysis')
+                raise ValueError(f'{paper["id"]} 第 {number} 题的选项解析不完整')
             if any(not entry['reason'] for entry in verdicts.values()):
-                raise ValueError(f'{paper["id"]} #{number}: empty explanation')
+                raise ValueError(f'{paper["id"]} 第 {number} 题有选项缺少排除理由')
             items[str(number)] = {'translations': translations, 'incorrect': verdicts}
         result[paper['id']] = items
         print(paper['id'], len(items), '题', flush=True)

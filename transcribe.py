@@ -24,9 +24,9 @@ def transcribe(path, ffmpeg):
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--ffmpeg", default="ffmpeg")
-    parser.add_argument("sets", nargs="*")
+    parser = argparse.ArgumentParser(description="转写套卷录音，生成逐词时间戳。")
+    parser.add_argument("--ffmpeg", default="ffmpeg", help="FFmpeg 命令或可执行文件路径")
+    parser.add_argument("sets", nargs="*", metavar="套卷编号", help="例如 2026-06-1，省略则处理全部套卷")
     args = parser.parse_args()
     sources = sorted(
         (path for path in (ROOT / "public/audio").iterdir()
@@ -39,10 +39,10 @@ def main():
         output = ROOT / "work" / f"{path.stem}.words.json"
         if output.exists():
             continue
-        print(f"Transcribing {path.name}", flush=True)
+        print(f"正在转写 {path.name}", flush=True)
         segments = transcribe(path, args.ffmpeg)
         output.write_text(json.dumps(segments, ensure_ascii=False), encoding="utf-8")
-        print(f"Saved {len(segments)} segments to {output.name}", flush=True)
+        print(f"已将 {len(segments)} 个转写片段保存到 {output.name}", flush=True)
 
 
 if __name__ == "__main__":

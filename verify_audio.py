@@ -14,8 +14,8 @@ MODEL = os.environ.get('CET_WHISPER_MODEL', 'mlx-community/whisper-small.en-mlx'
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument('sets', nargs='*')
+    parser = argparse.ArgumentParser(description='重新转写单题回听区间，核对是否覆盖答案依据。')
+    parser.add_argument('sets', nargs='*', metavar='套卷编号', help='例如 2026-06-1，省略则处理全部套卷')
     args = parser.parse_args()
     for path in sorted((ROOT / 'public/data').glob('202*.json'), reverse=True):
         paper = json.loads(path.read_text())
@@ -46,8 +46,8 @@ def main():
             with output.open('a', encoding='utf-8') as file:
                 file.write(json.dumps(record, ensure_ascii=False) + '\n')
             if not scores or min(scores) < .8:
-                print(paper['id'], q['number'], scores, flush=True)
-        print(paper['id'], 'done', flush=True)
+                print(paper['id'], f"第 {q['number']} 题待核对，匹配分", scores, flush=True)
+        print(paper['id'], '核对完成', flush=True)
 
 
 if __name__ == '__main__':

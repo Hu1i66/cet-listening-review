@@ -186,8 +186,8 @@ def align(paper, words):
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("sets", nargs="*")
+    parser = argparse.ArgumentParser(description="将答案依据与原声转写对齐，生成单题回听区间。")
+    parser.add_argument("sets", nargs="*", metavar="套卷编号", help="例如 2026-06-1，省略则处理全部套卷")
     args = parser.parse_args()
     for path in sorted((ROOT / "work").glob("*.words.json"), reverse=True):
         slug = path.name.split(".")[0]
@@ -199,7 +199,7 @@ def main():
             (ROOT / "work" / filename).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
         flagged = [(item["question"], [m["score"] for m in item["matches"]]) for item in report
                    if not item["matches"] or any(m["score"] < .82 or not m["inPassage"] for m in item["matches"])]
-        print(slug, "flagged:", flagged, flush=True)
+        print(slug, "待核对题目及匹配分", flagged, flush=True)
 
 
 if __name__ == "__main__":

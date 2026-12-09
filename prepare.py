@@ -88,10 +88,10 @@ def main():
             letter, kind, answer = answer_match.groups()
             options = extracted_options[number - 1]
             if answer and compact(answer).casefold().rstrip(".") != options[letter].casefold().rstrip("."):
-                print(f"{slug} #{number}: answer text differs: {letter} {answer!r} / {options[letter]!r}")
+                print(f"{slug} 第 {number} 题的答案文字与 {letter} 项不一致：{answer!r} / {options[letter]!r}")
             evidence = english_evidence(fields["定位"])
             if not evidence:
-                print(f"{slug} #{number}: no English evidence")
+                print(f"{slug} 第 {number} 题缺少英文依据")
             questions.append({
                 "number": number, "stem": compact(question), "options": options,
                 "answer": letter, "answerText": answer, "kind": kind or "",
