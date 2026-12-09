@@ -4,6 +4,7 @@ const $ = (id) => document.getElementById(id);
 const audio = $('audio');
 let papers = [], paper, current, clip = null, loadVersion = 0, transcriptOpen = false, transcriptState = null, activeTranscriptLine = -1, activeTranscriptWord = -1;
 let transcriptFrame = null, numberFocusSync = 0;
+let hls = null;
 const saved = (() => { try { return JSON.parse(localStorage.getItem('cet-listening-progress')) || {}; } catch { return {}; } })();
 const sections = {
   4: [['短篇新闻', 1, 7], ['长对话', 8, 15], ['听力篇章', 16, 25]],
@@ -73,11 +74,32 @@ function withPageTransition(action, options = {}) {
   return result;
 }
 function message(text) { $('status').textContent = text; $('status').hidden = !text; }
+const audioError = '录音加载失败，可检查网络或打开页底的录音出处。';
+function playAudio() {
+  audio.play().catch(error => {
+    if (error.name === 'AbortError') return;
+    message(error.name === 'NotAllowedError' ? '请点击播放按钮开始播放' : audioError);
+  });
+}
+function setAudio(url, Hls) {
+  hls?.destroy();
+  hls = null;
+  if (!Hls) {
+    audio.src = url;
+    return;
+  }
+  audio.removeAttribute('src');
+  audio.load();
+  hls = new Hls({maxBufferLength: 30, maxMaxBufferLength: 60});
+  hls.on(Hls.Events.ERROR, (_, error) => { if (error.fatal) message(audioError); });
+  hls.loadSource(url);
+  hls.attachMedia(audio);
+}
 function save() { try { localStorage.setItem('cet-listening-progress', JSON.stringify({paper: paper.id, number: current.number})); } catch {} }
 function setClip(start, end, label, autoplay = true, practice = false) {
   clip = {start, end, practice};
   audio.pause(); audio.currentTime = start; $('track-label').textContent = label; update();
-  if (autoplay) audio.play().catch(() => message('请点击播放按钮开始播放'));
+  if (autoplay) playAudio();
 }
 function update() {
   const start = clip?.start ?? 0, end = clip?.end ?? (Number.isFinite(audio.duration) ? audio.duration : 0);
@@ -214,9 +236,9 @@ audio.addEventListener('timeupdate', () => {
 });
 for (const event of ['seeking', 'seeked']) audio.addEventListener(event, updateTranscriptHighlight);
 for (const event of ['play', 'pause', 'loadedmetadata', 'ended']) audio.addEventListener(event, update);
-audio.addEventListener('error', () => message('录音加载失败，请检查网络后重试。'));
+audio.addEventListener('error', () => message(audioError));
 $('progress').addEventListener('input', e => { audio.currentTime = (clip?.start ?? 0) + Number(e.target.value); });
-$('toggle').addEventListener('click', () => { if (!audio.paused) return audio.pause(); if (clip && audio.currentTime >= clip.end - .1) { audio.currentTime = clip.start; message(''); } audio.play().catch(() => message('请点击播放按钮开始播放')); });
+$('toggle').addEventListener('click', () => { if (!audio.paused) return audio.pause(); if (clip && audio.currentTime >= clip.end - .1) { audio.currentTime = clip.start; message(''); } playAudio(); });
 function review() { if (!current?.review) return; message(''); setClip(...current.review, '重做本题'); }
 function normaliseEnglish(text) {
   return text.toLocaleLowerCase().replaceAll('’', "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -469,8 +491,26 @@ async function loadPaper(id, restore = false) {
   gradingPanel.inert = true;
   try {
     const response = await fetch(`data/${encodeURIComponent(id)}.json`); if (!response.ok) throw new Error('data');
-    const data = await response.json(); if (version !== loadVersion) return; paper = data;
-    audio.src = paper.audio; $('paper-title').textContent = paper.title; $('paper').href = paper.paper; $('source').href = paper.source;
+    let data = await response.json();
+    if (version !== loadVersion) return;
+    if (data.textSource) {
+      const [{hydratePaper}, source] = await Promise.all([
+        import('./online-text.js'),
+        fetch(data.textSource),
+      ]);
+      if (!source.ok) throw new Error('试卷原文暂时无法读取');
+      data = await hydratePaper(data, await source.text());
+      if (version !== loadVersion) return;
+    }
+    let Hls;
+    const audioURL = new URL(data.audio, location.href);
+    if (audioURL.pathname.endsWith('.m3u8') && !audio.canPlayType('application/vnd.apple.mpegurl')) {
+      ({default: Hls} = await import('./vendor/hls-1.7.5/hls.light.min.js'));
+    }
+    if (version !== loadVersion) return;
+    paper = data;
+    setAudio(paper.audio, Hls?.isSupported() ? Hls : null);
+    $('paper-title').textContent = paper.title; $('paper').href = paper.paper; $('source').href = paper.source;
     $('audio-source').hidden = !paper.audioSource;
     if (paper.audioSource) $('audio-source').href = paper.audioSource;
     $('brand-title').textContent = levelNames[paperLevel(paper)] ? `${levelNames[paperLevel(paper)]}听力` : '四六级听力';
@@ -486,8 +526,9 @@ async function loadPaper(id, restore = false) {
     selectQuestion(restore && saved.paper === id ? saved.number : 1, false);
     $('grade-return').hidden = true;
     grading.load(paper);
-  } catch {
+  } catch (error) {
     if (version !== loadVersion) return;
+    console.warn('套卷加载失败', id, error);
     if (paper) $('set').value = paper.id;
     if (!gradingPanel.hidden) $('grade-paper').textContent = '套卷加载失败，请重新选择。';
     message('套卷加载失败，请刷新后重试。');
@@ -571,7 +612,7 @@ $('full').addEventListener('click', () => {
   audio.pause();
   audio.currentTime = 0;
   $('track-label').textContent = '整套录音';
-  audio.play().catch(() => message('请点击播放按钮开始播放'));
+  playAudio();
   update();
 });
 async function loadCatalog(path) {
