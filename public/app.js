@@ -13,6 +13,7 @@ const sections = {
 const levelNames = {4: '四级', 6: '六级'};
 const paperLevel = item => item.level ?? (item.id === 'demo' ? 0 : 6);
 const paperSections = () => sections[paperLevel(paper)] ?? sections[6];
+const progressByLevel = {...saved.byLevel};
 const format = (seconds) => `${Math.floor(Math.max(0, seconds) / 60)}:${String(Math.floor(Math.max(0, seconds) % 60)).padStart(2, '0')}`;
 const node = (tag, text, className) => { const el = document.createElement(tag); el.textContent = text; if (className) el.className = className; return el; };
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -95,7 +96,11 @@ function setAudio(url, Hls) {
   hls.loadSource(url);
   hls.attachMedia(audio);
 }
-function save() { try { localStorage.setItem('cet-listening-progress', JSON.stringify({paper: paper.id, number: current.number})); } catch {} }
+function save() {
+  const progress = {paper: paper.id, number: current.number};
+  progressByLevel[paperLevel(paper)] = progress;
+  try { localStorage.setItem('cet-listening-progress', JSON.stringify({...progress, byLevel: progressByLevel})); } catch {}
+}
 function setClip(start, end, label, autoplay = true, practice = false) {
   clip = {start, end, practice};
   audio.pause(); audio.currentTime = start; $('track-label').textContent = label; update();
@@ -485,6 +490,31 @@ function syncNumberFocusForLayout() {
   };
   requestAnimationFrame(follow);
 }
+function renderPaperSelection(item) {
+  const level = paperLevel(item);
+  const options = papers.filter(candidate => paperLevel(candidate) === level).map(candidate => {
+    const option = node('option', candidate.title);
+    option.value = candidate.id;
+    return option;
+  });
+  const select = $('set');
+  select.replaceChildren(...options);
+  select.value = item.id;
+  select.disabled = false;
+  const levelSwitch = $('level-switch');
+  levelSwitch.dataset.level = level;
+  for (const button of levelSwitch.querySelectorAll('button')) {
+    button.setAttribute('aria-pressed', String(Number(button.dataset.level) === level));
+  }
+}
+function rememberLevelInLink() {
+  const level = paperLevel(paper);
+  if (!levelNames[level]) return;
+  const url = new URL(location.href);
+  url.searchParams.set('level', level);
+  if (url.searchParams.get('paper') !== paper.id) url.searchParams.delete('paper');
+  history.replaceState(null, '', url);
+}
 async function loadPaper(id, restore = false) {
   const version = ++loadVersion; audio.pause(); message('正在加载套卷…');
   $('grade-toggle').disabled = true;
@@ -522,10 +552,14 @@ async function loadPaper(id, restore = false) {
       return option;
     }));
     $('passage').disabled = $('practice').disabled = passages.length === 0;
-    $('full').disabled = false; $('set').value = id; renderGrid();
-    selectQuestion(restore && saved.paper === id ? saved.number : 1, false);
+    $('full').disabled = false;
+    renderPaperSelection(paper);
+    renderGrid();
+    const previous = progressByLevel[paperLevel(paper)] ?? saved;
+    selectQuestion(restore && previous.paper === id ? previous.number : 1, false);
     $('grade-return').hidden = true;
     grading.load(paper);
+    rememberLevelInLink();
   } catch (error) {
     if (version !== loadVersion) return;
     console.warn('套卷加载失败', id, error);
@@ -568,6 +602,12 @@ $('grade-return').addEventListener('click', () => {
   grading.focusAnswer(current.number);
 });
 $('set').addEventListener('change', e => withPageTransition(() => loadPaper(e.target.value)));
+$('level-switch').addEventListener('click', event => {
+  const level = Number(event.target.closest('button')?.dataset.level);
+  if (!levelNames[level] || (paper && paperLevel(paper) === level && !$('grade-toggle').disabled)) return;
+  const target = paperForLevel(level);
+  if (target) withPageTransition(() => loadPaper(target.id, true));
+});
 $('previous').addEventListener('click', () => withPageTransition(() => selectQuestion(current.number - 1), {content: true, direction: -1}));
 $('next').addEventListener('click', () => withPageTransition(() => selectQuestion(current.number + 1), {content: true, direction: 1}));
 $('replay').addEventListener('click', review);
@@ -621,6 +661,11 @@ async function loadCatalog(path) {
   if (!response.ok) throw new Error('index');
   return response.json();
 }
+function paperForLevel(level) {
+  const choices = papers.filter(item => paperLevel(item) === level);
+  const previous = progressByLevel[level] ?? saved;
+  return choices.find(item => item.id === previous.paper) ?? choices[0];
+}
 try {
   papers = (await Promise.all([loadCatalog('data/index.json'), loadCatalog('data/index-cet4.json')])).flat();
   if (!papers.length) {
@@ -628,25 +673,13 @@ try {
     $('hint').textContent = '先听原创演示录音，或选题体验回听。';
     document.querySelector('.notice').textContent = '原创演示卷 · 录音为合成语音。';
   }
-  const groups = new Map();
-  for (const item of papers) {
-    const level = paperLevel(item);
-    if (!groups.has(level)) {
-      const group = document.createElement('optgroup');
-      group.label = levelNames[level] || '演示';
-      groups.set(level, group);
-    }
-    const option = node('option', item.title);
-    option.value = item.id;
-    groups.get(level).append(option);
-  }
-  $('set').replaceChildren(...groups.values()); $('set').disabled = false;
+  $('level-switch').hidden = ![4, 6].every(level => papers.some(item => paperLevel(item) === level));
   const params = new URLSearchParams(location.search);
   const linkedPaper = papers.find(item => item.id === params.get('paper'));
-  const levelPaper = papers.find(item => String(paperLevel(item)) === params.get('level'));
+  const levelPaper = params.has('level') && paperForLevel(Number(params.get('level')));
   const savedPaper = papers.find(item => item.id === saved.paper);
-  const useLinkedLevel = levelPaper && (!savedPaper || paperLevel(levelPaper) !== paperLevel(savedPaper));
-  const initialPaper = linkedPaper || (useLinkedLevel ? levelPaper : savedPaper) || papers[0];
+  const initialPaper = linkedPaper || levelPaper || savedPaper || papers[0];
+  renderPaperSelection(initialPaper);
   await loadPaper(initialPaper.id, true);
 } catch { message('资料加载失败，请刷新后重试。'); }
 let resizeFrame = null;

@@ -5,13 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fc">
   <title>四六级听力 · 逐题复盘</title>
-  <link rel="stylesheet" href="style.css?v=20261209-18">
-  <script type="module" src="app.js?v=20261209-18"></script>
+  <link rel="stylesheet" href="style.css?v=20261210-1">
+  <script type="module" src="app.js?v=20261210-1"></script>
 </head>
 <body>
   <header class="top">
     <div class="top-inner">
       <div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14v4a2 2 0 0 0 2 2h2v-8H5a2 2 0 0 0-2 2Zm18 0v4a2 2 0 0 1-2 2h-2v-8h2a2 2 0 0 1 2 2Z"/></svg></span><span id="brand-title">四六级听力</span></div>
+      <div id="level-switch" class="level-switch" role="group" aria-label="切换考试级别" hidden>
+        <button type="button" data-level="4" aria-pressed="false">四级</button>
+        <button type="button" data-level="6" aria-pressed="false">六级</button>
+      </div>
       <label class="set-label"><span>套卷</span><select id="set" aria-label="选择套卷" disabled><option>载入套卷中…</option></select></label>
     </div>
   </header>

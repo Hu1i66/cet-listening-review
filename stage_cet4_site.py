@@ -1,4 +1,4 @@
-"""暂存四级公网版所需的网页和自写复盘数据。"""
+"""暂存四六级公网版所需的网页和自写复盘数据。"""
 
 import argparse
 from pathlib import Path

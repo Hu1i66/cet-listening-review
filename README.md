@@ -2,13 +2,17 @@
 
 **听完一套，挑错题重听，找出自己是在哪一句选偏的。**
 
+## 在线练习 · 已发布
+
+**[打开四六级听力练习站](https://cet4-listening-review.azure-swift-8125.chatgpt.site/)** · [直达四级](https://cet4-listening-review.azure-swift-8125.chatgpt.site/?level=4) · [直达六级](https://cet4-listening-review.azure-swift-8125.chatgpt.site/?level=6)
+
+打开链接即可练习。页面顶部可以切换四级和六级，各有 8 套真题。进度和答案草稿保存在当前浏览器。
+
 在纸上做题，回网页输一串选项，就能看到估分和错题号。点错题，从答案依据的上一句开始听，听完这题的最后一处依据自动停。想独立重做就先收起解析，想查漏听了哪个词，再打开逐词高亮。
 
 **4 个考次 · 四级与六级各 8 套 · 400 道逐题复盘**
 
 ## 四级真题
-
-**[打开四级听力网页版](https://cet4-listening-review.azure-swift-8125.chatgpt.site/?level=4)**。打开链接即可练习、判分、回听错题。进度和答案草稿按套卷保存在当前浏览器。
 
 2024 年 12 月至 2026 年 6 月共八套，每套 25 题。目录列出配对的 PDF 和整卷录音出处，做完可以按题号展开四项讲解。[打开四级真题目录](docs/四级真题.md)
 
