@@ -208,6 +208,75 @@ audio.addEventListener('error', () => message('录音加载失败，请检查网
 $('progress').addEventListener('input', e => { audio.currentTime = (clip?.start ?? 0) + Number(e.target.value); });
 $('toggle').addEventListener('click', () => { if (!audio.paused) return audio.pause(); if (clip && audio.currentTime >= clip.end - .1) { audio.currentTime = clip.start; message(''); } audio.play().catch(() => message('请点击播放按钮开始播放')); });
 function review() { if (!current?.review) return; message(''); setClip(...current.review, '重做本题'); }
+function normaliseEnglish(text) {
+  return text.toLocaleLowerCase().replaceAll('’', "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function englishFragments(text) {
+  const fragments = text.match(/[A-Za-z][A-Za-z'’-]*(?:[ ,;:“”"']+[A-Za-z][A-Za-z'’-]*){1,14}/g) || [];
+  return [...new Set(fragments.map(normaliseEnglish))]
+    .filter(fragment => fragment.split(' ').length >= 2 && fragment.length >= 9)
+    .sort((a, b) => b.length - a.length);
+}
+function optionEvidence(letter, correct, reason) {
+  const sentences = currentTranscriptGroup()?.sentences || [];
+  if (!sentences.length) return null;
+  if (correct) {
+    const step = [...current.reviewNotes.steps].reverse().find(item => ['decide', 'hold'].includes(item.stage));
+    if (step) return {...sentences[step.line], explanation: step.text};
+  }
+  const candidates = sentences.map(sentence => ({...sentence, normalised: normaliseEnglish(sentence.text)}));
+  const fragments = englishFragments(reason).find(fragment => candidates.some(sentence => sentence.normalised.includes(fragment)));
+  if (!fragments) return null;
+  return candidates.find(sentence => sentence.normalised.includes(fragments)) || null;
+}
+function learnerReason(reason, option) {
+  let text = reason.trim();
+  const optionText = option.trim();
+  for (const prefix of [`选项 ${optionText}`, optionText, optionText.replace(/[.。]$/, '')]) {
+    if (!prefix || !text.startsWith(prefix)) continue;
+    const rest = text.slice(prefix.length).replace(/^[.。\s]+/, '');
+    text = `这一项${rest}`;
+    break;
+  }
+  return text
+    .replace(/^选项\s*/, '')
+    .replace(/在\s*P\d+\s*段/g, '在后文')
+    .replace(/P\d+\s*段/g, '后文')
+    .replace(/第\s*\d+\s*段/g, '后文')
+    .replace(/P\d+/g, '录音')
+    .replace(/属原词陷阱|是典型原词陷阱/g, '原因是只抓到了熟词')
+    .replace(/属未提及/g, '原声里没有这项内容')
+    .replace(/属张冠李戴/g, '这一项把人物或事件对错了')
+    .replace(/属答非所问/g, '这一项答的不是题目问的内容')
+    .replace(/属偷换概念/g, '这一项把原意换了')
+    .replace(/属过度推断/g, '这一项超出了原声内容')
+    .replace(/与原文相反/g, '与原声方向相反');
+}
+function optionReview(letter) {
+  const correct = letter === current.answer;
+  const notes = current.reviewNotes;
+  const source = current.optionAnalysis || {};
+  const wrong = source.incorrect?.[letter];
+  const trapLabels = {
+    原词陷阱: '熟词误导',
+    偷换概念: '对象换了',
+    未提及: '原声没提',
+    与原文相反: '方向相反',
+    张冠李戴: '人物错位',
+    答非所问: '答错问题',
+    过度推断: '想多了',
+  };
+  const translation = source.translations?.[letter] || notes.choices[letter];
+  const reason = correct ? notes.reasons[letter] : wrong?.reason || notes.reasons[letter];
+  return {
+    correct,
+    translation,
+    sourceType: wrong?.type || '',
+    verdict: correct ? '正确项' : trapLabels[wrong?.type] || '原声不符',
+    reason: learnerReason(reason, current.options[letter]),
+    evidence: optionEvidence(letter, correct, reason),
+  };
+}
 function renderQuestionPreview() {
   $('question-stem').textContent = current.stem || current.spokenQuestion || current.reviewNotes?.spoken || '';
   const options = Object.entries(current.options || {}).map(([letter, text]) => {
@@ -254,18 +323,73 @@ function renderExplanation() {
   }
 
   const options = node('section', '', 'option-panel');
-  options.append(node('h3', '各选项解析'));
-  const list = node('div', '', 'option-list');
-  for (const letter of letters) {
-    const correct = letter === current.answer;
-    const card = node('section', '', `option-card${correct ? ' is-correct' : ''}`);
-    const title = node('div', '', 'option-title');
+  options.append(node('h3', '逐项排除'), node('p', '先看中文，再点 A–D。核对三件事：题目问的是谁或什么；原声有没有这个意思；你听到的词是在说同一件事。', 'option-help'));
+  const tabs = node('div', '', 'option-tabs');
+  tabs.setAttribute('role', 'tablist');
+  tabs.setAttribute('aria-label', '选择要查看的选项');
+  const detail = node('section', '', 'option-detail');
+  detail.id = 'option-detail';
+  detail.setAttribute('role', 'tabpanel');
+  detail.setAttribute('aria-live', 'polite');
+  let active = null;
+  const showOption = (letter, focus = false) => {
+    active = letter;
+    const review = optionReview(letter);
+    for (const button of tabs.querySelectorAll('[data-letter]')) {
+      const selected = button.dataset.letter === letter;
+      button.setAttribute('aria-selected', String(selected));
+      button.tabIndex = selected ? 0 : -1;
+    }
+    if (focus) tabs.querySelector(`[data-letter="${letter}"]`).focus({preventScroll: true});
+    detail.replaceChildren();
+    const head = node('div', '', 'option-detail-head');
+    const title = node('div', '', 'option-detail-title');
     title.append(node('span', letter, 'option-letter'), node('span', current.options[letter], 'option-text'));
-    if (correct) title.append(node('span', '正确', 'option-result'));
-    card.append(title, node('p', notes.reasons[letter], 'option-reason'));
-    list.append(card);
+    head.append(title, node('span', review.verdict, `option-verdict${review.correct ? ' is-correct' : ''}`));
+    const meaning = node('p', '', 'option-meaning');
+    meaning.append(node('strong', '中文：'), document.createTextNode(review.translation));
+    const explanation = node('p', '', 'option-reason');
+    explanation.append(node('strong', review.correct ? '怎么确定：' : '容易误听：'), document.createTextNode(review.reason));
+    detail.append(head, meaning);
+    if (review.evidence) {
+      const evidence = node('section', '', 'option-evidence');
+      const evidenceHead = node('div', '', 'option-evidence-head');
+      const listen = node('button', '听这句', 'button');
+      listen.type = 'button';
+      listen.addEventListener('click', () => {
+        message('');
+        setClip(review.evidence.start, review.evidence.end, `听 ${letter} 项线索`);
+      });
+      evidenceHead.append(node('strong', '对应原声'), listen);
+      evidence.append(evidenceHead, node('blockquote', review.evidence.text));
+      if (review.evidence.explanation) evidence.append(node('p', review.evidence.explanation, 'option-evidence-note'));
+      detail.append(evidence);
+    } else if (review.sourceType === '未提及') {
+      detail.append(node('p', '这一项在录音里没有对应内容。', 'option-evidence-empty'));
+    }
+    detail.append(explanation);
+    restartMotion(detail, 'motion-enter');
+  };
+  for (const letter of letters) {
+    const review = optionReview(letter);
+    const button = node('button', '', `option-tab${review.correct ? ' is-correct' : ''}`);
+    button.type = 'button';
+    button.dataset.letter = letter;
+    button.setAttribute('role', 'tab');
+    button.setAttribute('aria-controls', 'option-detail');
+    button.append(node('span', letter, 'option-letter'), node('span', review.translation, 'option-tab-text'));
+    button.addEventListener('click', () => showOption(letter));
+    button.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(event.key)) return;
+      event.preventDefault();
+      const direction = ['ArrowRight', 'ArrowDown'].includes(event.key) ? 1 : -1;
+      const next = letters[(letters.indexOf(active) + direction + letters.length) % letters.length];
+      showOption(next, true);
+    });
+    tabs.append(button);
   }
-  options.append(list);
+  options.append(tabs, detail);
+  showOption(current.answer);
 
   const confirm = node('details', '', 'confirm-question');
   const spoken = node('p', current.spokenQuestion || notes.spoken || current.stem);

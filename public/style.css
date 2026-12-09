@@ -108,15 +108,31 @@ input[type="range"] { width: 100%; margin: 7px 0 0; accent-color: var(--blue); }
 .quote blockquote { margin: 0; font-size: 14px; color: var(--muted); }
 .step-note { margin: 5px 0 0; font-size: 13px; }
 .quote .button { min-height: 32px; padding: 4px 9px; font-size: 12px; flex: none; }
-.option-list { display: grid; gap: 9px; margin: 0; }
-.option-card { padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; }
-.option-card.is-correct { background: #f3f7ff; border-color: #c3d3f8; }
+.option-help { margin: -3px 0 9px; color: var(--muted); font-size: 12px; line-height: 1.55; }
+.option-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+.option-tab { min-width: 0; min-height: 55px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); background: #fff; font-size: 13px; line-height: 1.4; text-align: left; display: flex; align-items: flex-start; gap: 7px; transition: background .16s, border-color .16s, transform .1s; }
+.option-tab:hover { border-color: #bccbf0; background: #f8faff; }
+.option-tab[aria-selected="true"] { border-color: #a4b9ee; background: #f2f6ff; box-shadow: inset 0 0 0 1px #d8e3ff; }
+.option-tab.is-correct { border-color: #c5d6fa; }
+.option-tab-text { min-width: 0; }
+.option-detail { margin-top: 9px; padding: 11px 13px; border: 1px solid #d5e0f5; border-radius: 10px; background: #fbfcff; font-size: 13px; line-height: 1.6; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); grid-template-areas: "head head" "meaning meaning" "evidence reason"; gap: 5px 13px; align-items: start; }
+.option-detail-head { grid-area: head; display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.option-detail-title { min-width: 0; display: flex; align-items: baseline; gap: 8px; }
+.option-detail-title .option-text { font-weight: 650; }
+.option-verdict { flex: none; padding: 2px 7px; border-radius: 999px; color: #7b4a16; background: #fff2df; font-size: 11px; font-weight: 650; }
+.option-verdict.is-correct { color: #1748b9; background: #e9f0ff; }
+.option-meaning { grid-area: meaning; margin: 0; }
+.option-reason { grid-area: reason; margin: 0; }
+.option-detail p strong { color: var(--muted); font-weight: 650; }
+.option-evidence { grid-area: evidence; margin: 0; padding: 8px 10px; border-radius: 8px; background: #f1f5fc; }
+.option-evidence-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.option-evidence blockquote { margin: 5px 0 0; color: var(--ink); font-size: 13px; }
+.option-evidence-note { margin: 5px 0 0; color: var(--muted); font-size: 12px; }
+.option-evidence .button { min-height: 30px; padding: 3px 8px; font-size: 12px; }
+.option-evidence-empty { grid-area: evidence; color: var(--muted); font-size: 12px; }
 .option-title { display: flex; align-items: baseline; gap: 9px; font-size: 14px; font-weight: 650; }
 .option-letter { flex: 0 0 20px; color: var(--blue); }
 .option-text { flex: 1; }
-.option-result { color: var(--blue); font-size: 12px; white-space: nowrap; }
-.option-card p { margin: 6px 0 0 29px; font-size: 14px; }
-.option-reason { line-height: 1.7; }
 .confirm-question { margin-top: 12px; font-size: 13px; color: var(--muted); }
 .confirm-question summary { cursor: pointer; width: fit-content; padding: 5px 0; }
 .confirm-question p { margin: 4px 0 0; color: var(--ink); }
@@ -195,10 +211,9 @@ footer a { color: var(--muted); }
   .review-open .evidence-panel { grid-area: evidence; }
   .review-open .option-panel { grid-area: options; }
   .review-open .confirm-question { grid-area: confirm; margin: 0; }
-  .review-open .option-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .review-open .option-card { padding: 9px 11px; }
-  .review-open .option-title { font-size: 13px; }
-  .review-open .option-card p { margin-top: 4px; font-size: 13px; line-height: 1.55; }
+  .review-open .option-tab { min-height: 49px; padding: 7px 9px; }
+  .review-open .option-detail { margin-top: 7px; padding: 9px 11px; }
+  .review-open .option-evidence { margin-top: 6px; padding: 7px 9px; }
   .review-open .quote { padding: 9px 11px; margin-bottom: 7px; }
   .review-open .quote blockquote { font-size: 13px; line-height: 1.5; }
 }
@@ -235,6 +250,7 @@ footer a { color: var(--muted); }
   :is(.review-open,.transcript-open) .question { padding: 14px; }
   .review-open .review-summary { padding: 10px 11px; }
   .choice-preview { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .option-detail { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "meaning" "evidence" "reason"; }
   .option-panel { margin-top: 14px; }
   .transcript-panel { margin-top: 12px; }
   .transcript-lines { max-height: 46vh; }
