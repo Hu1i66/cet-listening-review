@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fc">
   <title>四六级听力 · 逐题复盘</title>
-  <link rel="stylesheet" href="style.css?v=20261210-1">
-  <script type="module" src="app.js?v=20261210-1"></script>
+  <link rel="stylesheet" href="style.css?v=20261210-5">
+  <script type="module" src="app.js?v=20261210-5"></script>
 </head>
 <body>
   <header class="top">
@@ -28,6 +28,15 @@
         <button id="grade-toggle" class="button primary" aria-controls="grading" disabled>整套判分</button>
       </div>
     </div>
+    <section id="loading-panel" class="loading-panel" role="status" aria-live="polite" aria-busy="true">
+      <span class="loading-spinner" aria-hidden="true"></span>
+      <div class="loading-copy">
+        <strong id="loading-title">正在打开套卷</strong>
+        <span id="loading-detail">正在读取题库信息…</span>
+        <span class="loading-track" aria-hidden="true"><span id="loading-progress"></span></span>
+      </div>
+      <button id="loading-retry" class="button" type="button" hidden>重新加载</button>
+    </section>
     <p class="notice">试用版 · 播放位置由录音自动匹配，逐题核对正在进行。</p>
     <section id="grading" aria-labelledby="grade-title" hidden>
       <div class="grade-heading">

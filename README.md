@@ -6,7 +6,7 @@
 
 **[打开四六级听力练习站](https://cet4-listening-review.azure-swift-8125.chatgpt.site/)** · [直达四级](https://cet4-listening-review.azure-swift-8125.chatgpt.site/?level=4) · [直达六级](https://cet4-listening-review.azure-swift-8125.chatgpt.site/?level=6)
 
-打开链接即可练习。页面顶部可以切换四级和六级，各有 8 套真题。进度和答案草稿保存在当前浏览器。
+打开链接即可练习。页面顶部可以切换四级和六级，各有 8 套真题。首次打开会显示加载进度，再次进入会复用本地缓存。进度和答案草稿保存在当前浏览器。
 
 在纸上做题，回网页输一串选项，就能看到估分和错题号。点错题，从答案依据的上一句开始听，听完这题的最后一处依据自动停。想独立重做就先收起解析，想查漏听了哪个词，再打开逐词高亮。
 

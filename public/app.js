@@ -14,11 +14,19 @@ const levelNames = {4: '四级', 6: '六级'};
 const paperLevel = item => item.level ?? (item.id === 'demo' ? 0 : 6);
 const paperSections = () => sections[paperLevel(paper)] ?? sections[6];
 const progressByLevel = {...saved.byLevel};
+const dataVersion = '20261210-5';
+const sourceVersion = '20261210-5';
+const onlineTextReady = import(`./online-text.js?v=${dataVersion}`).then(
+  module => ({module}),
+  error => ({error}),
+);
 const format = (seconds) => `${Math.floor(Math.max(0, seconds) / 60)}:${String(Math.floor(Math.max(0, seconds) % 60)).padStart(2, '0')}`;
 const node = (tag, text, className) => { const el = document.createElement(tag); el.textContent = text; if (className) el.className = className; return el; };
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const gradingPanel = $('grading');
 const workspace = document.querySelector('.workspace');
+const loadingPanel = $('loading-panel');
+let lastLoad = null;
 const grading = setupGrading(number => {
   const direction = number - current.number;
   withPageTransition(() => {
@@ -75,6 +83,29 @@ function withPageTransition(action, options = {}) {
   return result;
 }
 function message(text) { $('status').textContent = text; $('status').hidden = !text; }
+function setLoading(title, detail, progress, state = 'loading') {
+  loadingPanel.hidden = false;
+  loadingPanel.classList.toggle('is-slow', state === 'slow');
+  loadingPanel.classList.toggle('is-error', state === 'error');
+  loadingPanel.setAttribute('aria-busy', String(state !== 'error'));
+  $('loading-title').textContent = title;
+  $('loading-detail').textContent = detail;
+  $('loading-progress').style.width = `${progress}%`;
+  $('loading-retry').hidden = state !== 'error';
+  document.body.classList.toggle('is-loading', state !== 'error');
+}
+function finishLoading() {
+  loadingPanel.hidden = true;
+  loadingPanel.setAttribute('aria-busy', 'false');
+  document.body.classList.remove('is-loading');
+}
+$('loading-retry').addEventListener('click', () => {
+  if (!lastLoad?.id) {
+    location.reload();
+    return;
+  }
+  loadPaper(lastLoad.id, lastLoad.restore);
+});
 const audioError = '录音加载失败，可检查网络或打开页底的录音出处。';
 function playAudio() {
   audio.play().catch(error => {
@@ -515,22 +546,58 @@ function rememberLevelInLink() {
   if (url.searchParams.get('paper') !== paper.id) url.searchParams.delete('paper');
   history.replaceState(null, '', url);
 }
+function expectedTextSource(item) {
+  if (paperLevel(item) === 4 && item.id.startsWith('cet4-')) {
+    return `source/${item.id.slice('cet4-'.length)}?v=${sourceVersion}`;
+  }
+  if (paperLevel(item) === 6 && /^\d{4}-\d{2}-[12]$/.test(item.id)) {
+    return `source/cet6/${item.id}?v=${sourceVersion}`;
+  }
+  return null;
+}
+function startSourceRequest(url) {
+  return fetch(url, {signal: AbortSignal.timeout(26000)}).then(
+    response => ({response}),
+    error => ({error}),
+  );
+}
 async function loadPaper(id, restore = false) {
-  const version = ++loadVersion; audio.pause(); message('正在加载套卷…');
+  const version = ++loadVersion;
+  lastLoad = {id, restore};
+  const sourceURL = expectedTextSource(papers.find(item => item.id === id));
+  const sourcePrefetch = sourceURL ? startSourceRequest(sourceURL) : null;
+  audio.pause();
+  message('');
+  setLoading('正在打开套卷', '正在读取题库信息…', 18);
+  const startedAt = performance.now();
+  const slowTimer = setTimeout(() => {
+    if (version === loadVersion) setLoading(
+      '试卷来源响应较慢',
+      `已等待 ${Math.round((performance.now() - startedAt) / 1000)} 秒，正在继续读取，请稍候…`,
+      48,
+      'slow',
+    );
+  }, 6000);
   $('grade-toggle').disabled = true;
   gradingPanel.inert = true;
   try {
-    const response = await fetch(`data/${encodeURIComponent(id)}.json`); if (!response.ok) throw new Error('data');
+    const response = await fetch(`data/${encodeURIComponent(id)}.json?v=${dataVersion}`); if (!response.ok) throw new Error('data');
     let data = await response.json();
     if (version !== loadVersion) return;
     if (data.textSource) {
-      const [{hydratePaper}, source] = await Promise.all([
-        import('./online-text.js'),
-        fetch(data.textSource),
+      setLoading('正在读取题目', '题库已载入，正在获取题面、原文和录音定位…', 52);
+      const [onlineText, sourceResult] = await Promise.all([
+        onlineTextReady,
+        sourcePrefetch ? sourcePrefetch : startSourceRequest(data.textSource),
       ]);
+      if (onlineText.error) throw onlineText.error;
+      if (sourceResult.error) throw sourceResult.error;
+      const {hydratePaper} = onlineText.module;
+      const {response: source} = sourceResult;
       if (!source.ok) throw new Error('试卷原文暂时无法读取');
       data = await hydratePaper(data, await source.text());
       if (version !== loadVersion) return;
+      setLoading('正在整理套卷', '题面与录音已载入，正在准备播放器和逐题解析…', 82);
     }
     let Hls;
     const audioURL = new URL(data.audio, location.href);
@@ -538,6 +605,7 @@ async function loadPaper(id, restore = false) {
       ({default: Hls} = await import('./vendor/hls-1.7.5/hls.light.min.js'));
     }
     if (version !== loadVersion) return;
+    setLoading('正在准备复盘', '正在恢复上次进度并整理题目导航…', 93);
     paper = data;
     setAudio(paper.audio, Hls?.isSupported() ? Hls : null);
     $('paper-title').textContent = paper.title; $('paper').href = paper.paper; $('source').href = paper.source;
@@ -560,13 +628,23 @@ async function loadPaper(id, restore = false) {
     $('grade-return').hidden = true;
     grading.load(paper);
     rememberLevelInLink();
+    finishLoading();
   } catch (error) {
     if (version !== loadVersion) return;
     console.warn('套卷加载失败', id, error);
     if (paper) $('set').value = paper.id;
     if (!gradingPanel.hidden) $('grade-paper').textContent = '套卷加载失败，请重新选择。';
-    message('套卷加载失败，请刷新后重试。');
+    setLoading(
+      '这次没有载入成功',
+      error?.name === 'TimeoutError'
+        ? '试卷来源超过 26 秒仍未返回。点「重新加载」再试一次。'
+        : '试卷来源暂时没有响应。点「重新加载」再试一次。',
+      100,
+      'error',
+    );
+    message('');
   } finally {
+    clearTimeout(slowTimer);
     if (version === loadVersion) {
       $('grade-toggle').disabled = !paper;
       gradingPanel.inert = false;
@@ -667,7 +745,10 @@ function paperForLevel(level) {
   return choices.find(item => item.id === previous.paper) ?? choices[0];
 }
 try {
-  papers = (await Promise.all([loadCatalog('data/index.json'), loadCatalog('data/index-cet4.json')])).flat();
+  papers = (await Promise.all([
+    loadCatalog(`data/index.json?v=${dataVersion}`),
+    loadCatalog(`data/index-cet4.json?v=${dataVersion}`),
+  ])).flat();
   if (!papers.length) {
     papers = [{id: 'demo', title: '原创演示卷'}];
     $('hint').textContent = '先听原创演示录音，或选题体验回听。';
@@ -681,7 +762,10 @@ try {
   const initialPaper = linkedPaper || levelPaper || savedPaper || papers[0];
   renderPaperSelection(initialPaper);
   await loadPaper(initialPaper.id, true);
-} catch { message('资料加载失败，请刷新后重试。'); }
+} catch {
+  setLoading('题库载入失败', '题库索引暂时没有返回。点「重新加载」再试一次。', 100, 'error');
+  lastLoad = {id: papers[0]?.id, restore: true};
+}
 let resizeFrame = null;
 addEventListener('resize', () => {
   cancelAnimationFrame(resizeFrame);

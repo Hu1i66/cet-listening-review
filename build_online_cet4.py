@@ -9,6 +9,7 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent
 LETTERS = 'ABCD'
+SOURCE_VERSION = '20261210-5'
 
 
 def cet6_assets(paper):
@@ -24,7 +25,7 @@ def cet6_assets(paper):
         audio_source = audio
     return {
         'paper': f'https://downloads.lazynote.cn/cet6/{identifier}/{pdf}',
-        'textSource': f'source/cet6/{identifier}',
+        'textSource': f'source/cet6/{identifier}?v={SOURCE_VERSION}',
         'audio': audio,
         'audioSource': audio_source,
         **({'audioNotice': '末段部分答题停顿较短，保留原录音节奏。'} if identifier == '2026-06-1' else {}),
@@ -54,7 +55,7 @@ def online_paper(paper, recordings):
         audio = recordings[identifier]
         assets = {
             'paper': paper['pdfSource'],
-            'textSource': f"source/{identifier.removeprefix('cet4-')}",
+            'textSource': f"source/{identifier.removeprefix('cet4-')}?v={SOURCE_VERSION}",
             'audio': audio['source'],
             'audioSource': paper['audioSource'],
             **({'audioNotice': paper['audioNotice']} if 'audioNotice' in paper else {}),
