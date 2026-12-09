@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fc">
   <title>六级听力 · 逐题复盘</title>
-  <link rel="stylesheet" href="style.css?v=20261209-14">
-  <script type="module" src="app.js?v=20261209-15"></script>
+  <link rel="stylesheet" href="style.css?v=20261209-16">
+  <script type="module" src="app.js?v=20261209-16"></script>
 </head>
 <body>
   <header class="top">
@@ -85,6 +85,10 @@
         <div class="passage-controls">
           <select id="passage" aria-label="选择听力段落" disabled><option>载入段落中…</option></select>
           <button id="practice" class="button passage-start" disabled>做本段</button>
+        </div>
+        <div id="question-preview" class="question-preview" lang="en" hidden>
+          <p id="question-stem"></p>
+          <ul id="question-options" class="question-preview-options"></ul>
         </div>
         <section id="transcript-panel" class="transcript-panel" aria-labelledby="transcript-title" hidden>
           <div class="transcript-head">

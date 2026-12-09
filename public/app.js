@@ -21,7 +21,7 @@ const grading = setupGrading(number => {
   $('question-title').focus({preventScroll: true});
   document.querySelector('.question-top').scrollIntoView({block: 'nearest'});
 });
-const layoutMotionElements = ['.intro', '.notice', '.navigator', '.question-top', '.player', '.passage-controls', '.review-actions', 'footer'];
+const layoutMotionElements = ['.intro', '.notice', '.navigator', '.question-top', '.player', '.passage-controls', '.question-preview', '.review-actions', 'footer'];
 function cancelLayoutMotion() {
   for (const element of document.querySelectorAll('.motion-shift, .motion-enter, .motion-content-left, .motion-content-right')) {
     element.classList.remove('motion-shift', 'motion-enter', 'motion-content-left', 'motion-content-right');
@@ -208,6 +208,16 @@ audio.addEventListener('error', () => message('录音加载失败，请检查网
 $('progress').addEventListener('input', e => { audio.currentTime = (clip?.start ?? 0) + Number(e.target.value); });
 $('toggle').addEventListener('click', () => { if (!audio.paused) return audio.pause(); if (clip && audio.currentTime >= clip.end - .1) { audio.currentTime = clip.start; message(''); } audio.play().catch(() => message('请点击播放按钮开始播放')); });
 function review() { if (!current?.review) return; message(''); setClip(...current.review, '重做本题'); }
+function renderQuestionPreview() {
+  $('question-stem').textContent = current.stem || current.spokenQuestion || current.reviewNotes?.spoken || '';
+  const options = Object.entries(current.options || {}).map(([letter, text]) => {
+    const item = node('li', '');
+    item.append(node('span', letter, 'option-letter'), node('span', text));
+    return item;
+  });
+  $('question-options').replaceChildren(...options);
+  $('question-preview').hidden = !$('question-stem').textContent && options.length === 0;
+}
 function renderExplanation() {
   const root = $('explanation'); root.replaceChildren();
   const letters = ['A', 'B', 'C', 'D'];
@@ -258,7 +268,9 @@ function renderExplanation() {
   options.append(list);
 
   const confirm = node('details', '', 'confirm-question');
-  confirm.append(node('summary', '确认题意'), node('p', current.spokenQuestion || notes.spoken || current.stem));
+  const spoken = node('p', current.spokenQuestion || notes.spoken || current.stem);
+  spoken.lang = 'en';
+  confirm.append(node('summary', '确认题意'), spoken);
   root.append(summary, evidence, options, confirm);
 }
 function selectQuestion(number, autoplay = true) {
@@ -272,7 +284,7 @@ function selectQuestion(number, autoplay = true) {
   $('previous').disabled = current.number === 1; $('next').disabled = current.number === paper.questions.length;
   setExplanationOpen(false);
   $('replay').disabled = !current.review; $('reveal').disabled = false; $('toggle').disabled = !current.review; $('progress').disabled = !current.review;
-  renderExplanation(); save();
+  renderQuestionPreview(); renderExplanation(); save();
   if (transcriptOpen) renderTranscript(); else { transcriptState = null; activeTranscriptLine = activeTranscriptWord = -1; }
   if (!current.review) { clip = null; message('该题的录音位置正在校对'); update(); }
   else if (autoplay) review();
@@ -393,6 +405,7 @@ $('reveal').addEventListener('click', () => {
 });
 function setExplanationOpen(showing) {
   $('explanation').hidden = !showing;
+  $('question-options').hidden = showing && Boolean(current.reviewNotes);
   if (!showing) $('explanation').querySelector('details')?.removeAttribute('open');
   document.body.classList.toggle('review-open', showing);
   $('reveal').setAttribute('aria-expanded', String(showing));

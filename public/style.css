@@ -67,6 +67,12 @@ input[type="range"] { width: 100%; margin: 7px 0 0; accent-color: var(--blue); }
 .passage-controls { display: flex; gap: 8px; align-items: center; margin: 0 0 16px; }
 .passage-controls select { max-width: 100%; min-width: 0; }
 .passage-start { color: var(--blue); flex-shrink: 0; }
+.question-preview { min-width: 0; margin-bottom: 15px; padding: 11px 14px; border: 1px solid var(--line); border-radius: 10px; line-height: 1.55; overflow-wrap: anywhere; }
+.question-preview p { margin: 0; font-size: 15px; font-weight: 650; }
+.question-preview p:empty { display: none; }
+.question-preview-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 18px; margin: 7px 0 0; padding: 0; list-style: none; }
+.question-preview-options li { display: flex; gap: 6px; font-size: 13px; }
+.question-preview-options .option-letter { flex: 0 0 13px; font-weight: 650; }
 .transcript-toggle { gap: 8px; }
 .switch-track { width: 30px; height: 17px; padding: 2px; border-radius: 999px; background: #c8d2e3; transition: background .18s ease; }
 .switch-thumb { display: block; width: 13px; height: 13px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px #18253d38; transition: transform .18s ease; }
@@ -170,7 +176,7 @@ footer a { color: var(--muted); }
   :is(.review-open,.transcript-open) .navigator h2 { margin-bottom: 10px; }
   :is(.review-open,.transcript-open) .numbers { gap: 5px; }
   :is(.review-open,.transcript-open) .number { min-height: 36px; }
-  :is(.review-open,.transcript-open) .question { display: grid; grid-template-columns: minmax(155px, 190px) minmax(0, 1fr) auto; grid-template-areas: "head player actions" "practice practice practice" "explanation explanation explanation"; align-items: center; gap: 13px 18px; padding: 16px 20px 18px; }
+  :is(.review-open,.transcript-open) .question { display: grid; grid-template-columns: minmax(155px, 190px) minmax(0, 1fr) auto; grid-template-areas: "head player actions" "practice practice practice" "preview preview preview" "explanation explanation explanation"; align-items: center; gap: 13px 18px; padding: 16px 20px 18px; }
   :is(.review-open,.transcript-open) .question-top { grid-area: head; }
   :is(.review-open,.transcript-open) .question h2 { font-size: 23px; }
   :is(.review-open,.transcript-open) .hint { display: none; }
@@ -179,10 +185,11 @@ footer a { color: var(--muted); }
   :is(.review-open,.transcript-open) .review-actions { grid-area: actions; justify-content: flex-end; flex-wrap: nowrap; }
   :is(.review-open,.transcript-open) .review-actions .button { padding-inline: 10px; white-space: nowrap; }
   :is(.review-open,.transcript-open) .passage-controls { grid-area: practice; margin: 0; }
+  :is(.review-open,.transcript-open) .question-preview { grid-area: preview; margin: 0; padding-block: 7px; }
   .transcript-open .transcript-panel { grid-area: transcript; margin: 0; }
-  .transcript-open:not(.review-open) .question { grid-template-areas: "head player actions" "practice practice practice" "transcript transcript transcript"; }
+  .transcript-open:not(.review-open) .question { grid-template-areas: "head player actions" "practice practice practice" "preview preview preview" "transcript transcript transcript"; }
   .transcript-open:not(.review-open) .transcript-panel { max-height: 560px; }
-  .review-open.transcript-open .question { grid-template-columns: minmax(270px, 340px) minmax(0, 1fr) auto; grid-template-areas: "head player actions" "practice practice practice" "transcript explanation explanation"; }
+  .review-open.transcript-open .question { grid-template-columns: minmax(270px, 340px) minmax(0, 1fr) auto; grid-template-areas: "head player actions" "practice practice practice" "preview preview preview" "transcript explanation explanation"; }
   .review-open .explanation { grid-area: explanation; display: grid; grid-template-columns: minmax(290px, 1.15fr) minmax(0, 1.35fr); grid-template-rows: auto auto 1fr; grid-template-areas: "summary summary" "evidence options" "evidence confirm"; align-content: start; align-items: start; gap: 10px 16px; margin-top: 0; padding-top: 11px; line-height: 1.55; }
   .review-open .review-summary { grid-area: summary; margin: 0; padding: 9px 12px; }
   .review-open .evidence-panel { grid-area: evidence; }
@@ -221,6 +228,7 @@ footer a { color: var(--muted); }
   .group-label { font-size: 11px; margin: 0 0 3px; }
   .numbers { gap: 4px; }
   .number { min-height: 38px; }
+  .question-preview-options { grid-template-columns: minmax(0, 1fr); }
   :is(.review-open,.transcript-open) .intro, :is(.review-open,.transcript-open) .notice, :is(.review-open,.transcript-open) footer, :is(.review-open,.transcript-open) .navigator { display: none; }
   :is(.review-open,.transcript-open) main { padding-top: 14px; }
   :is(.review-open,.transcript-open) .workspace { grid-template-columns: 1fr; }
