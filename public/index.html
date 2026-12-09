@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <title>六级听力 · 逐题复盘</title>
+  <link rel="stylesheet" href="style.css?v=20261209-14">
+  <script type="module" src="app.js?v=20261209-15"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14v4a2 2 0 0 0 2 2h2v-8H5a2 2 0 0 0-2 2Zm18 0v4a2 2 0 0 1-2 2h-2v-8h2a2 2 0 0 1 2 2Z"/></svg></span><span>六级听力</span></div>
+      <label class="set-label"><span>套卷</span><select id="set" aria-label="选择套卷" disabled><option>载入套卷中…</option></select></label>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <div><h1>逐题复盘</h1><p id="paper-title">近两年六级听力真题</p></div>
+      <div class="actions">
+        <a class="button" id="paper" target="_blank" rel="noopener">打开练习卷 <span aria-hidden="true">↗</span></a>
+        <button id="full" class="button" disabled><span aria-hidden="true">▷</span> 播放整套</button>
+        <button id="grade-toggle" class="button primary" aria-controls="grading" disabled>整套判分</button>
+      </div>
+    </div>
+    <p class="notice">试用版 · 播放位置由录音自动匹配，逐题核对正在进行。</p>
+    <section id="grading" aria-labelledby="grade-title" hidden>
+      <div class="grade-heading">
+        <div><h1 id="grade-title" tabindex="-1">整套判分</h1><p id="grade-paper"></p></div>
+        <button type="button" id="grade-close" class="button">返回逐题复盘</button>
+      </div>
+      <div class="grade-layout">
+        <form id="grade-form" class="card" novalidate>
+          <div class="grade-input-label">
+            <label for="grade-input">按题号顺序输入答案</label>
+            <span id="grade-count"></span>
+          </div>
+          <input id="grade-input" type="text" placeholder="aabda…" autocapitalize="off" autocorrect="off" spellcheck="false" autocomplete="off" enterkeyhint="done" aria-describedby="grade-input-hint">
+          <p id="grade-input-hint" class="grade-feedback" aria-live="polite"></p>
+          <div id="grade-grid" role="group" aria-label="逐题修改已录入的选项"></div>
+          <div id="grade-editor" class="grade-editor" role="group" aria-labelledby="grade-editor-label" hidden>
+            <span id="grade-editor-label"></span>
+            <div id="grade-choices" class="grade-choices"></div>
+          </div>
+          <button id="grade-submit" type="submit" class="button primary" disabled>判分</button>
+        </form>
+        <section class="card grade-result" aria-labelledby="grade-result-title">
+          <h2 id="grade-result-title" tabindex="-1">听力练习估分</h2>
+          <p id="grade-empty" class="grade-meta">提交答案后，这里会显示分数和错题。</p>
+          <div id="grade-result-body" hidden>
+            <p class="grade-score"><strong id="grade-score"></strong><span> / 249</span></p>
+            <p id="grade-summary" class="grade-meta" role="status"></p>
+            <p id="grade-pending" class="grade-pending" role="status" hidden>答案已修改，待重新判分</p>
+            <div id="grade-missed" class="grade-missed" aria-label="错题回听"></div>
+          </div>
+          <p class="grade-method">第 1–15 题按 1 倍、第 16–25 题按 2 倍计入练习估分。正式成绩采用<a href="https://cet.neea.edu.cn/html1/folder/19081/5124-1.htm" target="_blank" rel="noopener">官方换算</a>。</p>
+        </section>
+      </div>
+    </section>
+    <div class="workspace">
+      <nav class="card navigator" aria-label="题号导航">
+        <h2>选择题号</h2>
+        <div id="grid"></div>
+      </nav>
+      <section class="card question" aria-labelledby="question-title">
+        <div class="question-top">
+          <div><p class="eyebrow" id="part"></p><h2 id="question-title" tabindex="-1">选择一道题</h2>
+            <button type="button" id="grade-return" class="grade-return" hidden>← 返回判分，修改答案</button>
+          </div>
+          <div class="stepper">
+            <button id="previous" title="上一题" aria-label="上一题" disabled>←</button>
+            <button id="next" title="下一题" aria-label="下一题" disabled>→</button>
+          </div>
+        </div>
+        <p id="hint" class="hint">做完纸卷后，选一道题重听。</p>
+        <div class="player" aria-label="片段播放器">
+          <button class="play" id="toggle" aria-label="播放" disabled><span aria-hidden="true">▶</span></button>
+          <div class="track">
+            <div class="track-label"><span id="track-label">重做本题</span><span id="time">0:00 / 0:00</span></div>
+            <input id="progress" type="range" min="0" max="1" step="0.1" value="0" aria-label="播放进度" disabled>
+          </div>
+        </div>
+        <p id="status" class="status" role="status" hidden></p>
+        <div class="passage-controls">
+          <select id="passage" aria-label="选择听力段落" disabled><option>载入段落中…</option></select>
+          <button id="practice" class="button passage-start" disabled>做本段</button>
+        </div>
+        <section id="transcript-panel" class="transcript-panel" aria-labelledby="transcript-title" hidden>
+          <div class="transcript-head">
+            <h3 id="transcript-title">听力原文</h3>
+            <span id="transcript-meta"></span>
+          </div>
+          <div id="transcript-lines" class="transcript-lines"></div>
+        </section>
+        <div class="review-actions">
+          <button id="replay" class="button" disabled><span aria-hidden="true">↻</span> 重听本题</button>
+          <button id="transcript-toggle" class="button transcript-toggle" aria-controls="transcript-panel" aria-pressed="false">
+            <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+            <span>听力原文</span>
+          </button>
+          <button id="reveal" class="button primary" aria-controls="explanation" aria-expanded="false" disabled>看原文和讲解</button>
+        </div>
+        <div id="explanation" class="explanation" hidden></div>
+      </section>
+    </div>
+    <footer><a id="source" target="_blank" rel="noopener">本套资料来源 ↗</a></footer>
+  </main>
+  <audio id="audio" preload="metadata" playsinline></audio>
+</body>
+</html>
