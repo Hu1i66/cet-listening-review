@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="../style.css?v=20261211-1">
   <link rel="stylesheet" href="../selection-translate.css?v=20261210-3">
   <link rel="stylesheet" href="reading.css?v=20261211-1">
-  <script type="module" src="app.js?v=20261211-5"></script>
+  <script type="module" src="app.js?v=20261211-6"></script>
   <script type="module" src="../selection-translate.js?v=20261211-3"></script>
 </head>
 <body>
@@ -36,7 +36,7 @@
     <section id="workspace" class="reading-workspace" hidden>
       <div class="reading-sidebar">
         <div class="reading-workspace-toolbar">
-          <button id="grade-toggle" class="button primary" type="button">整套判分</button>
+          <button id="grade-toggle" class="button primary" type="button">阅读估分</button>
           <button id="analysis-toggle" class="button" type="button" aria-controls="analysis" aria-expanded="false">看解析</button>
         </div>
         <aside class="card reading-navigator" aria-label="阅读题号">
@@ -162,7 +162,15 @@
       </header>
       <div class="grading-layout">
         <form id="grading-form" class="score-entry" novalidate>
-          <label for="answer-input">按 26–55 题顺序输入 30 个答案</label>
+          <label for="score-scope">估分范围</label>
+          <select id="score-scope">
+            <option value="all">整套阅读 · 26–55</option>
+            <option value="26">选词填空 · 26–35</option>
+            <option value="36">长篇匹配 · 36–45</option>
+            <option value="46">仔细阅读第一篇 · 46–50</option>
+            <option value="51">仔细阅读第二篇 · 51–55</option>
+          </select>
+          <label id="answer-label" for="answer-input">按 26–55 题顺序输入 30 个答案</label>
           <input id="answer-input" type="text" placeholder="ABCDE FGHIJ KLMNO ABCDE ABCDE" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false">
           <p id="answer-feedback" class="field-feedback" aria-live="polite"></p>
           <div class="section-rules">
@@ -175,9 +183,9 @@
         </form>
         <section class="score-result" aria-labelledby="score-result-title">
           <h2 id="score-result-title" tabindex="-1">练习结果</h2>
-          <p id="score-empty" class="score-empty">输入完整答案后计算。</p>
+          <p id="score-empty" class="score-empty">选好范围，按题号输入该范围的答案。</p>
           <div id="score-body" hidden>
-            <p class="score-number"><strong id="score-total"></strong><span> / 249</span></p>
+            <p class="score-number"><strong id="score-total"></strong><span id="score-max"> / 249</span></p>
             <p id="score-summary"></p>
             <div id="section-breakdown" class="section-breakdown"></div>
             <div id="missed-questions" class="missed-questions"></div>

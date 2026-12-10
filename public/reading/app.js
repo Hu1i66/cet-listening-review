@@ -3,7 +3,6 @@ import {clozeVocabulary} from './cloze-vocabulary.js?v=1';
 import {preloadReadingReferences} from '../selection-translate.js?v=20261211-3';
 import {updateNextMissed} from '../missed-navigation.js?v=1';
 import {
-  READING_TOTAL,
   SECTION_WEIGHTS,
   allowedLetters,
   parseReadingAnswers,
@@ -35,6 +34,32 @@ let activeArticleKey = '';
 let analysisOpen = false;
 let decisionOpen = false;
 let submittedAnswers = '';
+let scoredQuestions = [];
+const scoreScope = $('score-scope');
+
+function scoreStorageKey() {
+  const suffix = scoreScope.value === 'all' ? '' : ':' + scoreScope.value;
+  return 'cet6-reading-score:' + paper.id + suffix;
+}
+
+function submittedByNumber() {
+  const answers = [];
+  scoredQuestions.forEach((q, index) => { answers[q.number - 26] = submittedAnswers[index]; });
+  return answers;
+}
+
+function loadScoreScope() {
+  const start = Number(scoreScope.value);
+  scoredQuestions = scoreScope.value === 'all' ? questions
+    : questions.filter(q => q.number >= start && q.number < start + (start < 46 ? 10 : 5));
+  $('answer-label').textContent = `按 ${scoredQuestions[0].number}–${scoredQuestions.at(-1).number} 题顺序输入 ${scoredQuestions.length} 个答案`;
+  answerInput.placeholder = scoreScope.value === 'all' ? '按题序输入 30 个字母' : '按本篇题序输入答案';
+  [...document.querySelector('.section-rules').children].forEach((rule, index) => {
+    rule.hidden = scoreScope.value !== 'all' && 'ABC'[index] !== scoredQuestions[0].section;
+  });
+  setupScoreGrid();
+  restoreScoreDraft();
+}
 let fontScaleIndex = 2;
 
 const setSelect = $('set');
@@ -171,7 +196,7 @@ function restoreFontScale() {
 
 function saveScoreDraft() {
   try {
-    localStorage.setItem(`cet6-reading-score:${paper.id}`, JSON.stringify({
+    localStorage.setItem(scoreStorageKey(), JSON.stringify({
       draft: answerInput.value,
       submitted: submittedAnswers,
     }));
@@ -180,10 +205,10 @@ function saveScoreDraft() {
 
 function restoreScoreDraft() {
   let stored;
-  try { stored = JSON.parse(localStorage.getItem(`cet6-reading-score:${paper.id}`)); } catch {}
+  try { stored = JSON.parse(localStorage.getItem(scoreStorageKey())); } catch {}
   answerInput.value = typeof stored?.draft === 'string' ? stored.draft : '';
   const submitted = parseReadingAnswers(stored?.submitted);
-  submittedAnswers = readingAnswerError(questions, submitted) ? '' : submitted.join('');
+  submittedAnswers = readingAnswerError(scoredQuestions, submitted) ? '' : submitted.join('');
   renderScoreDraft();
   renderScoreResult();
 }
@@ -417,7 +442,7 @@ function renderClozeReview() {
     row.append(node('strong', `${letter} · ${text}`), node('span', clozeVocabulary[text] || ''));
     return row;
   }));
-  const chosen = submittedAnswers[current.number - 26];
+  const chosen = submittedByNumber()[current.number - 26];
   $('cloze-verdict').textContent = chosen && chosen !== current.answer
     ? `你选了 ${choiceLabel(chosen)}（${clozeVocabulary[bank.get(chosen)]}）　｜　答案 ${choiceLabel(current.answer)}`
     : `答案 ${choiceLabel(current.answer)}`;
@@ -481,7 +506,7 @@ function renderStudyPreview() {
 
 function renderEvidence() {
   const fallback = currentSection === 'C' ? {label: '原文', sentence: current.locatingSentence} : null;
-  renderRouteProof(current, analysisOpen && (current.routeEvidence || fallback), submittedAnswers, decisionOpen);
+  renderRouteProof(current, analysisOpen && (current.routeEvidence || fallback), submittedByNumber(), decisionOpen);
 }
 
 function renderAnalysis() {
@@ -581,30 +606,30 @@ function selectQuestion(number, focus = true) {
 function renderScoreDraft() {
   const answers = parseReadingAnswers(answerInput.value);
   let error = '';
-  if (answers.length > questions.length) {
-    error = `多输入了 ${answers.length - questions.length} 个答案。`;
+  if (answers.length > scoredQuestions.length) {
+    error = `多输入了 ${answers.length - scoredQuestions.length} 个答案。`;
   } else {
-    const invalid = questions.find((question, index) => (
+    const invalid = scoredQuestions.find((question, index) => (
       answers[index] && !allowedLetters(question.section, question).includes(answers[index])
     ));
     if (invalid) error = `第 ${invalid.number} 题需填写 ${allowedLetters(invalid.section, invalid).split('').join('、')} 中的一项。`;
   }
-  const complete = answers.length === questions.length;
+  const complete = answers.length === scoredQuestions.length;
   const changed = submittedAnswers && answers.join('') !== submittedAnswers;
   $('score-result-title').textContent = changed ? '上次判分结果' : '练习结果';
   $('score-submit').textContent = submittedAnswers ? '重新判分' : '计算阅读分';
   $('answer-feedback').textContent = error
     || (changed && complete ? '答案已修改，重新判分后更新错题。' : '')
-    || (complete ? '已录满 30 题，可开始计算。' : `已录 ${answers.length} 题，还差 ${questions.length - answers.length} 题。`);
+    || (complete ? `已录满 ${scoredQuestions.length} 题，可开始计算。` : `已录 ${answers.length} 题，还差 ${scoredQuestions.length - answers.length} 题。`);
   $('answer-feedback').classList.toggle('is-error', Boolean(error));
   answerInput.setAttribute('aria-invalid', String(Boolean(error)));
   $('score-submit').disabled = Boolean(error) || !complete;
   scoreSlots.forEach((slot, index) => {
     const answer = answers[index] || '';
     slot.letter.textContent = answer || '–';
-    const valid = !answer || allowedLetters(questions[index].section, questions[index]).includes(answer);
+    const valid = !answer || allowedLetters(scoredQuestions[index].section, scoredQuestions[index]).includes(answer);
     slot.button.classList.toggle('is-invalid', !valid);
-    slot.letter.setAttribute('title', valid ? '' : `第 ${questions[index].number} 题不能使用 ${answer}`);
+    slot.letter.setAttribute('title', valid ? '' : `第 ${scoredQuestions[index].number} 题不能使用 ${answer}`);
   });
 }
 
@@ -614,16 +639,21 @@ function renderScoreResult() {
   $('score-body').hidden = !hasResult;
   if (!hasResult) {
     scoreResult = null;
+    renderQuestionGrid();
     return;
   }
   const answers = parseReadingAnswers(submittedAnswers);
-  scoreResult = scoreReading(questions, answers);
-  const correct = questions.length - scoreResult.missed.length;
+  scoreResult = scoreReading(scoredQuestions, answers);
+  const correct = scoredQuestions.length - scoreResult.missed.length;
   $('score-total').textContent = scoreResult.estimate.toFixed(1);
-  $('score-summary').textContent = `答对 ${correct} / ${questions.length} 题 · 阅读练习分 ${scoreResult.estimate.toFixed(1)} / ${READING_TOTAL.toFixed(1)}`;
+  const max = scoreReading(scoredQuestions, scoredQuestions.map(q => q.answer)).estimate;
+  $('score-max').textContent = ' / ' + max.toFixed(1);
+  const scopeName = scoreScope.value === 'all' ? '整套阅读' : '本篇';
+  $('score-summary').textContent = `答对 ${correct} / ${scoredQuestions.length} 题 · ${scopeName}练习估分`;
   const breakdown = $('section-breakdown');
   breakdown.replaceChildren();
   for (const [section, result] of Object.entries(scoreResult.bySection)) {
+    if (!result.total) continue;
     const weight = SECTION_WEIGHTS[section];
     breakdown.append(node('span', `${section} ${result.correct}/${result.total} · 权重分 ${result.correct * weight}/${result.total * weight}`));
   }
@@ -641,7 +671,7 @@ function renderScoreResult() {
       missed.append(button);
     }
   } else {
-    missed.append(node('p', '阅读部分全部正确。', 'status'));
+    missed.append(node('p', `${scopeName}全部正确。`, 'status'));
   }
   renderQuestionGrid();
 }
@@ -669,7 +699,7 @@ function setupScoreGrid() {
   const root = $('score-grid');
   root.replaceChildren();
   scoreSlots.length = 0;
-  for (const [index, question] of questions.entries()) {
+  for (const [index, question] of scoredQuestions.entries()) {
     const button = node('button', '', 'score-slot');
     button.type = 'button';
     const number = node('span', question.number);
@@ -754,8 +784,9 @@ async function loadPaper(id) {
     $('verified-badge').textContent = paper.verified === false ? '含待核验项' : '解析已核验';
     $('verified-badge').classList.toggle('is-unverified', paper.verified === false);
     renderSectionRules();
-    setupScoreGrid();
-    restoreScoreDraft();
+    scoreScope.value = localStorage.getItem('cet6-reading-scope:' + paper.id) || 'all';
+    if (!scoreScope.value) scoreScope.value = 'all';
+    loadScoreScope();
     const savedNumber = Number(localStorage.getItem(`cet6-reading-progress:${paper.id}`));
     $('loading').hidden = true;
     $('workspace').hidden = false;
@@ -772,6 +803,12 @@ async function loadPaper(id) {
 }
 
 function setupInput() {
+  scoreScope.addEventListener('change', () => {
+    try { localStorage.setItem('cet6-reading-scope:' + paper.id, scoreScope.value); } catch {}
+    loadScoreScope();
+    refreshNextMissed();
+    if (analysisOpen) renderAnalysis();
+  });
   answerInput.addEventListener('input', () => {
     answerInput.value = answerInput.value.toUpperCase().replace(/[^A-Z\s]/g, '');
     renderScoreDraft();
@@ -780,7 +817,7 @@ function setupInput() {
   $('grading-form').addEventListener('submit', event => {
     event.preventDefault();
     const answers = parseReadingAnswers(answerInput.value);
-    const error = readingAnswerError(questions, answers);
+    const error = readingAnswerError(scoredQuestions, answers);
     if (error) {
       renderScoreDraft();
       return;
