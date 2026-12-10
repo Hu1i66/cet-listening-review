@@ -1,6 +1,6 @@
 import {findEvidence, markPhrases, matchLabel, renderOverview, renderRouteProof} from './study-route.js?v=1';
 import {clozeVocabulary} from './cloze-vocabulary.js?v=1';
-import {preloadReadingReferences} from '../selection-translate.js?v=20261210-7';
+import {preloadReadingReferences} from '../selection-translate.js?v=20261210-8';
 import {updateNextMissed} from '../missed-navigation.js?v=1';
 import {
   READING_TOTAL,

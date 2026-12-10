@@ -107,7 +107,7 @@ const readingReferences = new Map();
 export function preloadReadingReferences(id) {
   if (readingReferences.has(id)) return;
   readingReferences.set(id, {});
-  fetch(`../dictionary/reading/${encodeURIComponent(id)}.json?v=1`)
+  fetch(`../dictionary/reading/${encodeURIComponent(id)}.json?v=2`)
     .then(response => response.ok ? response.json() : {})
     .then(entries => readingReferences.set(id, entries))
     .catch(() => readingReferences.delete(id));
@@ -124,7 +124,7 @@ function referenceTranslation(text) {
 const sentenceSegments = new Intl.Segmenter('en', {granularity: 'sentence'});
 
 function markedSentence(range, block, word) {
-  if (!block || block.closest('.word-bank') || !/^[A-Za-z]+(?:['’-][A-Za-z]+)*$/.test(word)) return '';
+  if (!block || block.closest('.word-bank') || word.includes('\n')) return '';
   const prefix = range.cloneRange();
   prefix.selectNodeContents(block);
   prefix.setEnd(range.startContainer, range.startOffset);
@@ -197,8 +197,11 @@ function selectedTextAndRect() {
   const rect = rects.at(-1) || range.getBoundingClientRect();
   if (!rect || (!rect.width && !rect.height)) return null;
   const context = first === last ? markedSentence(range, first, text) : '';
+  const phrase = /\s/.test(text);
+  const sentence = context.replace(/[【】]/g, '');
+  const reference = phrase && context && (referenceTranslation(sentence) || referenceTranslation(first.textContent.slice(first.firstElementChild?.matches('.paragraph-label') ? first.firstElementChild.textContent.length : 0).trim()));
   const key = context ? JSON.stringify([text, context]) : text;
-  return {text, rect, context, key};
+  return {text, rect, context, key, reference};
 }
 
 function placePopover(rect) {
@@ -243,7 +246,7 @@ function setResult(data) {
     list.append(item);
   }
   list.hidden = extra.length === 0;
-  const sourceLabel = data.source === 'reference' ? '真题段落对照 · 懒笔记'
+  const sourceLabel = data.source === 'context-gloss' ? '本句短语释义' : data.source === 'reference' ? '真题段落对照 · 懒笔记'
     : data.source === 'google' ? 'Google 机器翻译'
     : data.source === 'local'
     ? '本地 CET 词库'
@@ -267,23 +270,29 @@ function setError(message = '暂时无法翻译，请稍后重试') {
 }
 
 async function requestTranslation(text, signal) {
-  const response = await fetch(`/api/translate?q=${encodeURIComponent(text)}`, {
-    signal, headers: {Accept: 'application/json'},
-  });
-  if (response.status === 404 || (response.ok && !response.headers.get('content-type')?.includes('application/json'))) {
-    return translateSentence(text, signal);
+  try {
+    const response = await fetch(`/api/translate?q=${encodeURIComponent(text)}`, {
+      signal: AbortSignal.any([signal, AbortSignal.timeout(4500)]), headers: {Accept: 'application/json'},
+    });
+    if (response.ok) {
+      const data = await response.json();
+      if (data.translation || data.definitions?.length) return data;
+    }
+  } catch (error) {
+    if (signal.aborted) throw error;
   }
-  if (!response.ok) throw new Error(`Translation ${response.status}`);
-  return response.json();
+  return translateSentence(text, signal);
 }
 
-async function fetchTranslation(text, key, signal) {
+async function fetchTranslation(text, key, signal, reference) {
   try {
     const data = await requestTranslation(text, signal);
     cacheTranslation(text, data);
     if (currentKey === key) setResult(data);
   } catch {
-    if (!signal.aborted && currentKey === key) setError();
+    if (signal.aborted || currentKey !== key) return;
+    if (reference) setResult({query: text, translation: '原文对照 · ' + reference.translation, source: 'reference'});
+    else setError();
   }
 }
 
@@ -325,7 +334,7 @@ async function showContext(context, key, signal) {
   }
 }
 
-function showTranslation({text, rect, context, key}) {
+function showTranslation({text, rect, context, key, reference}) {
   buildPopover();
   lastRect = rect;
   activeRequest?.abort();
@@ -333,7 +342,8 @@ function showTranslation({text, rect, context, key}) {
   const signal = activeRequest.signal;
   currentText = text;
   currentKey = key;
-  popover.querySelector('.selection-translate-context').hidden = !context;
+  const singleWord = /^[A-Za-z]+(?:['’-][A-Za-z]+)*$/.test(text);
+  popover.querySelector('.selection-translate-context').hidden = !(singleWord && context);
   popover.querySelector('.selection-translate-query strong').textContent = text;
   popover.scrollTop = 0;
   const phonetic = popover.querySelector('.selection-translate-query span');
@@ -350,12 +360,18 @@ function showTranslation({text, rect, context, key}) {
     setError('每次最多翻译 4000 个字符，请缩短选区。');
     return;
   }
-  if (context) showContext(context, key, signal);
+  const gloss = context && referenceTranslation(context);
+  if (gloss) {
+    setResult({query: text, translation: gloss.translation, source: 'context-gloss'});
+    return;
+  }
+  if (singleWord && context) showContext(context, key, signal);
   const local = referenceTranslation(text) || translationCache.get(text) || localTranslation(text);
   if (local) {
     setResult(local);
   } else {
-    fetchTranslation(text, key, signal);
+    if (reference) setResult({query: text, translation: '原文对照 · ' + reference.translation, source: 'reference'});
+    fetchTranslation(text, key, signal, reference);
   }
 }
 

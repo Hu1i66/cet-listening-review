@@ -33,5 +33,8 @@ for path in sorted((ROOT / 'public/reading/data').glob('20*.json')):
         translations = re.findall(r'[^。]+。', entries[paragraph])
         assert len(sentences) == len(translations) == 5
         entries.update(zip(sentences, translations))
+        phrase = 'people of all ages find'
+        assert phrase in sentences[0]
+        entries[sentences[0].replace(phrase, f'【{phrase}】')] = '各个年龄段的人所获得的'
     (DEST / path.name).write_text(json.dumps(entries, ensure_ascii=False, separators=(',', ':')))
     print(path.stem, len(entries))
