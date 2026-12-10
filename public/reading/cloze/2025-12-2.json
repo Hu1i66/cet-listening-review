@@ -1,0 +1,116 @@
+[
+  {
+    "number": 26,
+    "answer": "I",
+    "frame": "People ___ thought that humans",
+    "pos": "thought 已是谓语，空里优先试副词。除了 -ly 词，once 也可表示时间。",
+    "candidates": [
+      "I",
+      "N"
+    ],
+    "decision": "后面的 but science has shown 表示后来有了新发现。与现在对照，要选表示「曾经」的 once。tentatively 是「试探性地」。"
+  },
+  {
+    "number": 27,
+    "answer": "B",
+    "frame": "claims that ___ tasks require a human brain",
+    "pos": "tasks 是名词，前面找形容词。cognitive 和 intuitive 都以 -ive 结尾，先别急着二选一。",
+    "candidates": [
+      "B",
+      "D",
+      "H"
+    ],
+    "decision": "看 a human brain 和下句 adding machine（加法机）。计算是动脑的任务，选 cognitive（认知的）。intuitive 强调凭直觉。"
+  },
+  {
+    "number": 28,
+    "answer": "M",
+    "frame": "computers meet and ___ human intelligence",
+    "pos": "and 两边共用复数主语 computers，找能像 meet 一样直接接宾语的动词原形。",
+    "candidates": [
+      "J",
+      "M"
+    ],
+    "decision": "meet 是「达到」，空后是 human intelligence。下句又说机器变得 smarter，所以第二步是 surpass（超过）。"
+  },
+  {
+    "number": 29,
+    "answer": "C",
+    "frame": "In some ___, people still value humans",
+    "pos": "in some 后需要名词，词库里先圈 -s 结尾的两个复数名词。",
+    "candidates": [
+      "C",
+      "L"
+    ],
+    "decision": "直接找下一段开头 In other fields（在其他领域），反推这里也是「领域」domains。stances 是「立场」。"
+  },
+  {
+    "number": 30,
+    "answer": "K",
+    "frame": "human skill will seem costly and ___",
+    "pos": "seem 后已有形容词 costly，and 后找并列的形容词。",
+    "candidates": [
+      "D",
+      "H",
+      "K"
+    ],
+    "decision": "紧接着说读者不在乎图片由人还是电脑画。人工既贵，又显得多余，选 redundant。entertaining 是「有趣的」。"
+  },
+  {
+    "number": 31,
+    "answer": "A",
+    "frame": "the graphic ___ a magazine article was drawn",
+    "pos": "was drawn 已是谓语。空后直接接 a magazine article，先圈三个 -ing 词来修饰前面的 graphic。",
+    "candidates": [
+      "A",
+      "D",
+      "E"
+    ],
+    "decision": "一幅图与杂志文章的关系是「随文刊登」，accompanying 就是「伴随……的」。evoking 是「唤起」，常接感受或记忆。"
+  },
+  {
+    "number": 32,
+    "answer": "D",
+    "frame": "relevant, new and perhaps ___",
+    "pos": "and 把空与 relevant、new 并列，找形容词。-ing 结尾的 entertaining 也能作形容词。",
+    "candidates": [
+      "D",
+      "H",
+      "K"
+    ],
+    "decision": "读者想要配图切题、新颖，或许还「有趣」，用 entertaining。redundant 是「多余的」，与读者想要的效果相反。"
+  },
+  {
+    "number": 33,
+    "answer": "F",
+    "frame": "Many fields will be a ___, where",
+    "pos": "a 后直接到逗号，这里必须有单数名词，也能作名词的词要保留。",
+    "candidates": [
+      "F"
+    ],
+    "decision": "后面说一部分人和电脑共同完成工作，所以是 a hybrid（一种混合形式）。impetus（推动力）开头是元音音素，要用 an。"
+  },
+  {
+    "number": 34,
+    "answer": "J",
+    "frame": "must be there to ___ the machines",
+    "pos": "to 后找动词原形，还要能直接接 the machines 作宾语。",
+    "candidates": [
+      "J",
+      "M"
+    ],
+    "decision": "前面说机器人完成大量工作，人留在那里「监督」机器，所以选 oversee。surpass 是「超过」。"
+  },
+  {
+    "number": 35,
+    "answer": "O",
+    "frame": "cause more jobs to ___, that creative workers",
+    "pos": "cause … to 后找动词原形。空后是逗号，这个动作由 jobs 发出，后面没有宾语。",
+    "candidates": [
+      "J",
+      "M",
+      "O"
+    ],
+    "decision": "vanish（消失）可以独立用，jobs vanish 就是「岗位消失」。oversee 和 surpass 在这里都还缺宾语。"
+  }
+]

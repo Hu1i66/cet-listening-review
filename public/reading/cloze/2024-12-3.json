@@ -1,0 +1,126 @@
+[
+  {
+    "number": 26,
+    "answer": "J",
+    "frame": "a high infant ___ rate",
+    "pos": "rate 已是中心词，空格补出统计哪一种率。mortality 的 -ity 提示名词，casualty 本身也是名词。",
+    "candidates": [
+      "B",
+      "J"
+    ],
+    "decision": "infant mortality rate 是「婴儿死亡率」，跟前面的 low life expectancy 同属健康指标。casualty 常指事故或战争的伤亡者，文中在谈公共卫生。"
+  },
+  {
+    "number": 27,
+    "answer": "H",
+    "frame": "live ___ wealthy and luxurious lives",
+    "pos": "wealthy 修饰 lives，空格贴在 wealthy 前，两个 -ly 副词都可先圈。",
+    "candidates": [
+      "H",
+      "N"
+    ],
+    "decision": "上一句写极端贫困，这里转向另一端，incredibly wealthy 就是「富得惊人」。sceptically 表示怀疑的态度，无法给 wealthy 加深程度。"
+  },
+  {
+    "number": 28,
+    "answer": "O",
+    "frame": "the wealth is distributed in a very ___ manner",
+    "pos": "very 后、manner 前要形容词，moderate 虽然也能当动词，在这里仍可按形容词看。",
+    "candidates": [
+      "F",
+      "I",
+      "O"
+    ],
+    "decision": "一边是 absolute poverty，一边是 wealthy and luxurious，直接推出 unequal（不均）。hierarchical 表示有等级层次，原文给出的证据是贫富差距。"
+  },
+  {
+    "number": 29,
+    "answer": "A",
+    "frame": "We all ___ when very rich people pledge",
+    "pos": "We 后缺谓语，when 引出新从句；这里的动词要能独立表示一种反应。",
+    "candidates": [
+      "A",
+      "I",
+      "M"
+    ],
+    "decision": "富人承诺捐钱时，人们会 applaud（鼓掌称赞）。probe 是探查，句中也没有说明要调查什么。"
+  },
+  {
+    "number": 30,
+    "answer": "I",
+    "frame": "Even comparatively ___ salaries in the west",
+    "pos": "comparatively 修饰空格，空格再修饰 salaries，找表示程度或水平的形容词。",
+    "candidates": [
+      "F",
+      "I",
+      "O"
+    ],
+    "decision": "Even 提示反差。在西方只算中等的薪水，放在全球仍很高。moderate 表示中等，unequal 强调多份薪水彼此不平等。"
+  },
+  {
+    "number": 31,
+    "answer": "L",
+    "frame": "giving to charity is morally ___",
+    "pos": "morally 修饰 is 后的形容词，看到 -worthy 可先想到「值得……的」。",
+    "candidates": [
+      "I",
+      "K",
+      "L"
+    ],
+    "decision": "后面说慈善超出应尽义务，多数人仍给它正面评价，morally praiseworthy 即「在道德上值得称赞」。overt 只是公开的。"
+  },
+  {
+    "number": 32,
+    "answer": "G",
+    "frame": "giving time within one's ___ community",
+    "pos": "one's 和 community 之间缺修饰社区的词，先看形容词。",
+    "candidates": [
+      "F",
+      "G",
+      "O"
+    ],
+    "decision": "poorer nations 在远方，within one’s immediate community 则是给自己身边的社区出力。immediate 在这里指「紧邻的」，hierarchical 描写的是层级结构。"
+  },
+  {
+    "number": 33,
+    "answer": "C",
+    "frame": "and ___ entirely people who are merely making ends meet",
+    "pos": "and 连接两个谓语，跟在复数主语 Arguments 后，空格和 place 一样用原形。",
+    "candidates": [
+      "A",
+      "C",
+      "E",
+      "I",
+      "M"
+    ],
+    "decision": "making ends meet 就是勉强维持生计。前面按收入提出捐赠要求，到这一档便整个免除，选 exclude。group 是把人归在一起。"
+  },
+  {
+    "number": 34,
+    "answer": "E",
+    "frame": "I will ___ together all those arguments",
+    "pos": "will 后接动词原形，别漏掉 group、probe 这两个既能当名词也能当动词的选项。",
+    "candidates": [
+      "A",
+      "C",
+      "E",
+      "I",
+      "M"
+    ],
+    "decision": "下文说这些论点都主张人有捐赠义务，作者把它们归为一类，正是 group together。probe 说的是深入探究，没表达归类。"
+  },
+  {
+    "number": 35,
+    "answer": "D",
+    "frame": "the ___ of that moral requirement",
+    "pos": "the 后接名词，of 引出所讨论的那项道德义务。",
+    "candidates": [
+      "B",
+      "D",
+      "E",
+      "J",
+      "M"
+    ],
+    "decision": "前文谈不同收入的人该给多少、是否该拿出固定比例，争议落在义务「有多大」。the extent of 表示「……的程度」。group 表示一组。"
+  }
+]

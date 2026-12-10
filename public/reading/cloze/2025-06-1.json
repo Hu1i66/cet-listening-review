@@ -1,0 +1,122 @@
+[
+  {
+    "number": 26,
+    "answer": "J",
+    "frame": "They were ___.",
+    "pos": "were 后先找描述人状态的词，尤其是受某事影响后的感受，两个 -ed 形式都可先圈。",
+    "candidates": [
+      "C",
+      "J",
+      "K"
+    ],
+    "decision": "往前一步，她们刚 discovered 一个校园行动。往后，她找到了想投入的方向。intrigued 表示「被吸引、产生兴趣」，contaminated 则是受了污染。"
+  },
+  {
+    "number": 27,
+    "answer": "B",
+    "frame": "a ___ fear of a climate catastrophe",
+    "pos": "a 和 fear 中间缺修饰 fear 的词，先找形容词。",
+    "candidates": [
+      "A",
+      "B",
+      "K"
+    ],
+    "decision": "破折号后在解释 climate anxiety，chronic fear 就是长期挥之不去的恐惧。juvenile 指年少的或幼稚的，句中没有年龄比较。"
+  },
+  {
+    "number": 28,
+    "answer": "L",
+    "frame": "looking for an ___",
+    "pos": "an 后接以元音音素开头的单数可数名词，outlet、environment、infringement 等都过得了这一关。",
+    "candidates": [
+      "A",
+      "F",
+      "I",
+      "L"
+    ],
+    "decision": "下一句说她终于找到了一件能投入的事。an outlet 是排解焦虑的途径，an environment 是一种环境。若两个名词都陌生，先保留，等有把握的名词用掉再回看。"
+  },
+  {
+    "number": 29,
+    "answer": "F",
+    "frame": "a healthier, safer, cleaner ___ for all",
+    "pos": "a 和三个并列的形容词共同修饰后面的单数名词。",
+    "candidates": [
+      "F",
+      "I",
+      "L"
+    ],
+    "decision": "cleaner 和 for all 合起来看，这些学生想为大家争取更洁净的环境，选 environment。outlet 是个人找到的行动途径，符合上一空。"
+  },
+  {
+    "number": 30,
+    "answer": "A",
+    "frame": "to achieve ___ goals",
+    "pos": "goals 是名词，优先看前面哪些词能作形容词，aesthetic 和 chronic 都有 -ic 词尾。",
+    "candidates": [
+      "A",
+      "B",
+      "K"
+    ],
+    "decision": "下一句马上解释什么叫 a “beautiful” campus，修剪齐整的草坪是为了美观，选 aesthetic。chronic 表示长期持续，多形容病症或问题。"
+  },
+  {
+    "number": 31,
+    "answer": "D",
+    "frame": "these ___ managed campuses",
+    "pos": "managed 已修饰 campuses，说明怎样管理，要在两个 -ly 副词里选。",
+    "candidates": [
+      "D",
+      "H"
+    ],
+    "decision": "前面说 Most institutions 都靠合成药剂维护校园，这是常规做法，选 conventionally。incidentally 意为顺带地或偶然地。"
+  },
+  {
+    "number": 32,
+    "answer": "C",
+    "frame": "___ waterways, poisoned wildlife and lifeless soil",
+    "pos": "waterways 前缺修饰语，旁边有 poisoned，可先圈同样以 -ed 结尾的词。",
+    "candidates": [
+      "B",
+      "C",
+      "J"
+    ],
+    "decision": "后面的野生动物中毒、土壤失去生机，说明这几项都在写农药的危害。水道会受污染，选 contaminated。intrigued 表示产生兴趣。"
+  },
+  {
+    "number": 33,
+    "answer": "E",
+    "frame": "can increase indirect ___",
+    "pos": "indirect 后缺名词，又没有冠词，先看带复数 -s 的 emissions、vibrations，也留意不可数名词。",
+    "candidates": [
+      "E",
+      "I",
+      "N"
+    ],
+    "decision": "连起来读 climate crisis 和 petroleum-based，用石油衍生原料会带来间接排放，即 indirect emissions。vibrations 也是复数名词，文中没有振动源。"
+  },
+  {
+    "number": 34,
+    "answer": "G",
+    "frame": "___ the ability of soils to absorb carbon",
+    "pos": "空格紧跟逗号，后有宾语 the ability，末尾又与 reducing 并列，找 -ing 形式。",
+    "candidates": [
+      "G",
+      "M",
+      "O"
+    ],
+    "decision": "土壤里的生物减少，吸碳、保水的能力跟着受影响，hampering the ability 就是「妨碍这种能力」。rotating 表示轮换或旋转，搭不上 ability。"
+  },
+  {
+    "number": 35,
+    "answer": "O",
+    "frame": "help out with ___ the campus grounds",
+    "pos": "with 是介词，后面又有宾语 the campus grounds，空格填动词的 -ing 形式。",
+    "candidates": [
+      "G",
+      "M",
+      "O"
+    ],
+    "decision": "Instead of using toxic chemicals 点明要替代除草剂，学生帮忙的活自然是 weeding（除草）。rotating 常跟 crops 搭配，表示轮作。"
+  }
+]

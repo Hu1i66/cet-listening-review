@@ -1,0 +1,119 @@
+[
+  {
+    "number": 26,
+    "answer": "B",
+    "frame": "has significant ___ for all the policies",
+    "pos": "significant 是形容词，后面跟名词。词库中 consequences 和 credentials 都是 -s 结尾的复数名词。",
+    "candidates": [
+      "B",
+      "C",
+      "J"
+    ],
+    "decision": "has consequences for 是「对……有影响」，正好说明女性议员人数影响政策。credentials 指个人资历。"
+  },
+  {
+    "number": 27,
+    "answer": "E",
+    "frame": "policies that governments ___",
+    "pos": "governments 是复数主语，空里找动词原形。先圈 enact、prioritize。lavish 除了形容词也可作动词。",
+    "candidates": [
+      "E",
+      "K",
+      "L"
+    ],
+    "decision": "下一句的 pass policies（通过政策）指向 enact（制定、颁布）。prioritize 强调先后，lavish 作动词指大量给予。"
+  },
+  {
+    "number": 28,
+    "answer": "F",
+    "frame": "pay ___ and gender-based violence",
+    "pos": "前后在列举政策议题，pay 在这里是「薪酬」，后面找名词。",
+    "candidates": [
+      "C",
+      "F"
+    ],
+    "decision": "上文有 equality（平等），pay equity 正好是「薪酬公平」。credentials 指个人资历。"
+  },
+  {
+    "number": 29,
+    "answer": "A",
+    "frame": "it ___ women's sense",
+    "pos": "it 作主语，与后面的 inspires 并列，找带 -s 的动词。",
+    "candidates": [
+      "A",
+      "M"
+    ],
+    "decision": "空后直接接 women's sense（女性的感受）。bolsters 是「增强」，suffices 表示「足够」，通常单独用或接 to do。"
+  },
+  {
+    "number": 30,
+    "answer": "I",
+    "frame": "a particularly ___ problem",
+    "pos": "particularly 是副词，problem 是名词，中间先找形容词，含可作形容词的 -ed 项。",
+    "candidates": [
+      "I",
+      "K",
+      "N"
+    ],
+    "decision": "下句列出美国只排第 73，说明问题棘手，选 formidable。lavish 指奢华，sustained 强调持续时间。"
+  },
+  {
+    "number": 31,
+    "answer": "D",
+    "frame": "women are so ___ underrepresented",
+    "pos": "underrepresented 已表示「代表人数不足」，空里修饰程度。先圈三个 -ly 副词。",
+    "candidates": [
+      "D",
+      "G",
+      "H"
+    ],
+    "decision": "so dramatically underrepresented 指人数少得很明显。evasively 是「躲闪地」，especially 通常直接修饰后面的词，前面很少再加 so。"
+  },
+  {
+    "number": 32,
+    "answer": "C",
+    "frame": "male politicians with similar ___",
+    "pos": "similar 是形容词，with similar 后缺名词，说明拿什么条件作比较。",
+    "candidates": [
+      "B",
+      "C"
+    ],
+    "decision": "两组候选人在条件相近时筹款和胜选表现相当。人的「资历」用 credentials，consequences 指结果。"
+  },
+  {
+    "number": 33,
+    "answer": "G",
+    "frame": "more women need to run, ___ on Republican tickets",
+    "pos": "逗号后紧跟 on 短语，词库里先看三个 -ly 副词，找能强调这部分的。",
+    "candidates": [
+      "D",
+      "G",
+      "H"
+    ],
+    "decision": "上句数字是民主党 107 人、共和党 42 人。这里从「更多女性参选」缩小到「尤其是代表共和党参选」，用 especially。"
+  },
+  {
+    "number": 34,
+    "answer": "L",
+    "frame": "as a whole to ___ recruiting women",
+    "pos": "require … to 后找动词原形，后面直接接 recruiting women（招募女性）。",
+    "candidates": [
+      "E",
+      "K",
+      "L"
+    ],
+    "decision": "prioritize doing 是「优先做某事」。enact 接政策或法律。lavish 虽也能作动词，常说 lavish praise on（大加赞扬）。"
+  },
+  {
+    "number": 35,
+    "answer": "N",
+    "frame": "but in a ___ way",
+    "pos": "a 和 way 之间找形容词，sustained 这样的 -ed 词也能作形容词。",
+    "candidates": [
+      "I",
+      "K",
+      "N"
+    ],
+    "decision": "前面说 not just for one election cycle（不止一个选举周期），提示要「持续」招募，选 sustained。"
+  }
+]

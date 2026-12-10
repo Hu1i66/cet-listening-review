@@ -1,0 +1,117 @@
+[
+  {
+    "number": 26,
+    "answer": "H",
+    "frame": "But is it ___ too late to start?",
+    "pos": "too late 已经完整，空里优先找副词。除两个 -ly 词，还要圈出没有 -ly 的 ever。",
+    "candidates": [
+      "B",
+      "H",
+      "K"
+    ],
+    "decision": "把 ever 放进问句，读作「究竟会不会有开始得太晚的时候？」下一句就去考察中年才开始运动的人。"
+  },
+  {
+    "number": 27,
+    "answer": "J",
+    "frame": "their risk of early ___",
+    "pos": "of 后还要有名词。mortality 的 -ity 是名词线索，drop 也能作名词。",
+    "candidates": [
+      "G",
+      "J"
+    ],
+    "decision": "risk of early mortality 是「早逝风险」。drop 若作「下降」讲，通常说 a drop，此处也没有说什么东西会过早下降。"
+  },
+  {
+    "number": 28,
+    "answer": "G",
+    "frame": "This was a ___ of 32% to 35%",
+    "pos": "a 后缺单数可数名词，留意能兼作名词的 drop 和 maneuver。",
+    "candidates": [
+      "G",
+      "I"
+    ],
+    "decision": "上句 declines（下降）直接给了方向。a drop of 32% to 35% 就是「下降了 32% 到 35%」。"
+  },
+  {
+    "number": 29,
+    "answer": "C",
+    "frame": "incidence of ___ diseases",
+    "pos": "diseases 是名词，前面找形容词。先圈 -ic 结尾的 chronic 和 -ive 结尾的 cognitive。",
+    "candidates": [
+      "C",
+      "D",
+      "O"
+    ],
+    "decision": "such as 后举了 heart disease 和 cancer，二者都可能长期持续。chronic diseases 是「慢性病」，cognitive 指认知方面的。"
+  },
+  {
+    "number": 30,
+    "answer": "E",
+    "frame": "The authors of the study ___ that",
+    "pos": "先略过 of the study，主语是复数 authors。空里用动词原形，接 that 引出一句话。",
+    "candidates": [
+      "E",
+      "M"
+    ],
+    "decision": "先看 but this would be a mistake。作者先「承认」有人可能这样理解，再指出问题，选 concede。两个动词都陌生就先跳过。"
+  },
+  {
+    "number": 31,
+    "answer": "F",
+    "frame": "we should not ___",
+    "pos": "should not 后用动词原形，动作的对象是前面的 benefits（益处）。",
+    "candidates": [
+      "E",
+      "F",
+      "M"
+    ],
+    "decision": "下句开始列举运动的益处，提醒我们别「忽视」它们，选 disregard。refute 是「反驳」，通常针对说法。"
+  },
+  {
+    "number": 32,
+    "answer": "D",
+    "frame": "better ___ functioning",
+    "pos": "functioning 在这里指「机能」，前面找形容词说明是哪种机能。",
+    "candidates": [
+      "C",
+      "D",
+      "O"
+    ],
+    "decision": "上句 mental and physical 提示身心两方面，后面体重对应身体，这里 cognitive functioning 对应认知功能。vocal 指发声的。"
+  },
+  {
+    "number": 33,
+    "answer": "K",
+    "frame": "The latter is ___ important",
+    "pos": "important 是形容词，空里先看两个 -ly 副词。ever 也能作副词。",
+    "candidates": [
+      "B",
+      "H",
+      "K"
+    ],
+    "decision": "后面说全球肥胖流行，所以控制体重「尤其」重要。particularly important 是现成搭配。"
+  },
+  {
+    "number": 34,
+    "answer": "L",
+    "frame": "keep up those ___ later in life",
+    "pos": "those 提示复数，先圈 -s 结尾的两个名词，再找 those 指回什么。",
+    "candidates": [
+      "A",
+      "L"
+    ],
+    "decision": "同句有 make a habit of exercising（养成运动习惯），keep up those patterns 就是把那些习惯延续下去。adolescents 指人。"
+  },
+  {
+    "number": 35,
+    "answer": "A",
+    "frame": "they are children or ___",
+    "pos": "or 两边并列，children 是复数名词，找同样指人的复数名词。",
+    "candidates": [
+      "A",
+      "L"
+    ],
+    "decision": "children 是儿童，adolescents 是青少年，都是可以开始锻炼的年龄段。"
+  }
+]

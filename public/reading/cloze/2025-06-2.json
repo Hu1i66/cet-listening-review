@@ -1,0 +1,116 @@
+[
+  {
+    "number": 26,
+    "answer": "K",
+    "frame": "It can ___ being frozen",
+    "pos": "can 后用动词原形，先划掉 -ed 和 -ing 项。being frozen 是这个动作的对象。",
+    "candidates": [
+      "K",
+      "L",
+      "M"
+    ],
+    "decision": "盯住 frozen（冻住）和下句 endure（忍受）。三项里只有 survive 表示「挺过」。"
+  },
+  {
+    "number": 27,
+    "answer": "B",
+    "frame": "being ___ with 500 times the dose of X-rays",
+    "pos": "与 being frozen、being exposed 并列，找过去分词。词库里先圈两个 -ed 词。",
+    "candidates": [
+      "B",
+      "D"
+    ],
+    "decision": "X-rays 指射线。be blasted with X-rays 表示受到强烈照射，evolved 表示「进化了」。"
+  },
+  {
+    "number": 28,
+    "answer": "I",
+    "frame": "handle the ___ of space travel",
+    "pos": "the 和 of 之间缺名词。rigors 虽然以 -s 结尾，复数照样能填。",
+    "candidates": [
+      "E",
+      "I",
+      "M"
+    ],
+    "decision": "对 handle（应对）而言，太空中的低温、真空和辐射都是严酷条件，选 rigors。若几个名词都陌生，先做第 30、34 空。"
+  },
+  {
+    "number": 29,
+    "answer": "A",
+    "frame": "stems from its ___ to its environment",
+    "pos": "its 后缺名词。adaptations 的 -tion 提示名词，末尾 -s 是复数。",
+    "candidates": [
+      "A",
+      "H"
+    ],
+    "decision": "看搭配 adaptation to an environment（对环境的适应）。recurrence 表示「再次发生」，通常接 of 说明何事复发。"
+  },
+  {
+    "number": 30,
+    "answer": "J",
+    "frame": "lives in ___ comfortable places",
+    "pos": "comfortable 已是形容词，空里找修饰它的副词。词库中两个 -ly 词先圈出。",
+    "candidates": [
+      "J",
+      "N"
+    ],
+    "decision": "下段说这些地方每年都会干透，说明这里是「看起来」舒适。seemingly 表示「看似」，unanimously 表示「一致地」。"
+  },
+  {
+    "number": 31,
+    "answer": "C",
+    "frame": "Drying is pretty ___ for most living things.",
+    "pos": "pretty 在这里是「相当」，is pretty 后找形容词。",
+    "candidates": [
+      "C",
+      "F"
+    ],
+    "decision": "下句有 damage to cells（损伤细胞）。catastrophic 表示「灾难性的」，interior 作形容词表示「内部的」。"
+  },
+  {
+    "number": 32,
+    "answer": "D",
+    "frame": "have ___ special strategies",
+    "pos": "have 后既有空又有宾语 special strategies，先试 have + 过去分词，圈两个 -ed 词。",
+    "candidates": [
+      "B",
+      "D"
+    ],
+    "decision": "evolve strategies 是「逐渐形成策略」。blasted 指猛烈冲击，更适合第 27 空的射线。"
+  },
+  {
+    "number": 33,
+    "answer": "F",
+    "frame": "fill the cell's ___",
+    "pos": "cell's 表示「细胞的」，后面找名词作 fill 的宾语。",
+    "candidates": [
+      "E",
+      "F",
+      "H"
+    ],
+    "decision": "fill 是「填满」，要找能被填满的空间。interior 作名词就是「内部」。"
+  },
+  {
+    "number": 34,
+    "answer": "O",
+    "frame": "from breaking or ___",
+    "pos": "from 后面有 breaking，or 把两项并列。直接从词库找另外两个 -ing 词。",
+    "candidates": [
+      "G",
+      "O"
+    ],
+    "decision": "纤维保护蛋白质，防止它们断裂或展开。unfolding 可表示「展开」，probing 是「探查」。"
+  },
+  {
+    "number": 35,
+    "answer": "E",
+    "frame": "they may accomplish this ___",
+    "pos": "this 后缺单数名词，作 accomplish（完成）的宾语。",
+    "candidates": [
+      "E",
+      "H",
+      "M"
+    ],
+    "decision": "reaching the stars 是一项非凡成就。accomplish this feat 就是「完成这项壮举」。"
+  }
+]

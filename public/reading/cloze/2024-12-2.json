@@ -1,0 +1,126 @@
+[
+  {
+    "number": 26,
+    "answer": "L",
+    "frame": "cast a ___ over your efforts",
+    "pos": "a 后缺单数名词，shadow 和 halt 虽然也能当动词，这里都可先按名词看。",
+    "candidates": [
+      "G",
+      "K",
+      "L"
+    ],
+    "decision": "cast a shadow over 是“给……蒙上阴影”。negative energy 破坏沟通，正合这个搭配；halt 是停止，通常说 come to a halt。"
+  },
+  {
+    "number": 27,
+    "answer": "A",
+    "frame": "appreciation, ___ smiles, and warm comments",
+    "pos": "smiles 是与 comments 并列的名词，找形容词，也保留 flattered 这类能作修饰语的 -ed 形式。",
+    "candidates": [
+      "A",
+      "E",
+      "H",
+      "O"
+    ],
+    "decision": "warm comments 是温暖的话，紧挨着的 affectionate smiles 就是亲切的微笑。flattered 指人受到恭维时的感受，句中写的是向对方表达善意。"
+  },
+  {
+    "number": 28,
+    "answer": "F",
+    "frame": "the dialogue ___ from collaborative to adversarial",
+    "pos": "the dialogue 是单数主语，句子缺一般现在时谓语，找 -s 形式。",
+    "candidates": [
+      "C",
+      "F",
+      "I"
+    ],
+    "decision": "from 和 to 两端是合作与对抗。怒气爆发，对话一下翻了个面，选 flips。elapses 说的是时间流逝。"
+  },
+  {
+    "number": 29,
+    "answer": "G",
+    "frame": "progress is likely to come to an immediate ___",
+    "pos": "an immediate 后缺单数名词，halt 虽然常见作动词，也能在这里当名词。",
+    "candidates": [
+      "G",
+      "K",
+      "L"
+    ],
+    "decision": "双方从合作转为对抗，进展随即停下。come to a halt 是「停下来」，immediate 插在中间仍是这个搭配。"
+  },
+  {
+    "number": 30,
+    "answer": "N",
+    "frame": "The silent partner ___ tires of only listening",
+    "pos": "The silent partner 是主语，tires 是谓语，中间可放 -ly 副词表示频率或方式。",
+    "candidates": [
+      "B",
+      "M",
+      "N"
+    ],
+    "decision": "下一句用 Usually 总结双方通常都有的感受，这里也在说经常发生的事，选 typically。tentatively 是「试探地」，说不出听久了常会厌烦。"
+  },
+  {
+    "number": 31,
+    "answer": "H",
+    "frame": "while the talker can feel ___",
+    "pos": "feel 后缺描述感受的形容词，flattered 和 overburdened 这两个 -ed 形式都合词形。",
+    "candidates": [
+      "A",
+      "E",
+      "H",
+      "O"
+    ],
+    "decision": "一方厌倦光听，另一方独力撑起对话，觉得 overburdened（负担太重）。flattered 表示受宠若惊，和下一句双方都想轮流说话接不上。"
+  },
+  {
+    "number": 32,
+    "answer": "D",
+    "frame": "can ___ symmetry as well",
+    "pos": "can 后接动词原形，halt、shadow 都有动词用法，和 erode、propagate 一起保留。",
+    "candidates": [
+      "D",
+      "G",
+      "J",
+      "L"
+    ],
+    "decision": "下一句说语速快的人逐渐占去更多发言时间，对话的平衡被一点点削弱，选 erode。halt 更像让正在进行的活动停下。"
+  },
+  {
+    "number": 33,
+    "answer": "O",
+    "frame": "their style of expression is more ___",
+    "pos": "空格跟在 is more 后，用形容词说明表达风格。",
+    "candidates": [
+      "A",
+      "E",
+      "H",
+      "O"
+    ],
+    "decision": "前面说这人的话 carry more sway（更有分量），vigorous 形容表达有力。affectionate 的重点是亲切，解释不了谁更占上风。"
+  },
+  {
+    "number": 34,
+    "answer": "M",
+    "frame": "it is expressed more ___",
+    "pos": "is expressed 已是完整的被动形式，more 后找 -ly 副词，说明观点怎样被表达。",
+    "candidates": [
+      "B",
+      "M",
+      "N"
+    ],
+    "decision": "get lost 说明这个观点容易被淹没，tentatively 是「试探地、犹疑地」，正好解释原因。typically 表示「通常」，回答的是频率。"
+  },
+  {
+    "number": 35,
+    "answer": "I",
+    "frame": "either partner fairly consistently ___ or evaporates",
+    "pos": "either partner 是单数，和 evaporates 并列的谓语也用第三人称单数。",
+    "candidates": [
+      "C",
+      "F",
+      "I"
+    ],
+    "decision": "evaporates 把一方在对话里「消失」写得很形象，另一个极端就是 predominates（占主导）。flips 要表达前文那种转变，还需交代转成什么。"
+  }
+]

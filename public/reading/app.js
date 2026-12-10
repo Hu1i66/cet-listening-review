@@ -1,3 +1,4 @@
+import {clozeVocabulary} from './cloze-vocabulary.js?v=1';
 import {preloadReadingReferences} from '../selection-translate.js?v=20261210-6';
 import {updateNextMissed} from '../missed-navigation.js?v=1';
 import {
@@ -334,7 +335,7 @@ function renderPassage() {
     }
     container.append(articleNode);
   }
-  if (analysisOpen) scrollToMark();
+  if (analysisOpen && (currentSection !== 'A' || matchMedia('(min-width: 761px)').matches)) scrollToMark();
 }
 
 function renderOptions() {
@@ -383,11 +384,55 @@ function optionNotes() {
   return Object.entries(notes).map(([letter, text]) => ({letter, text: typeof text === 'string' ? text : text?.reason || text?.text || ''}));
 }
 
+function renderClozeReview() {
+  const note = analysisOpen && currentSection === 'A' && current.clozeNote;
+  $('cloze-review').hidden = !note;
+  $('analysis').classList.toggle('cloze-compact', Boolean(note));
+  if (!note) return;
+  const bank = new Map(current.options.map(option => [option.letter, option.text]));
+  const choiceLabel = letter => `${letter} · ${bank.get(letter)}`;
+  $('cloze-frame').textContent = note.frame;
+  $('cloze-pos').textContent = note.pos;
+  $('cloze-candidates').replaceChildren(...note.candidates.map(letter =>
+    node('span', `${choiceLabel(letter)}　${clozeVocabulary[bank.get(letter)] || ''}`, 'cloze-choice')));
+  $('cloze-bank-guide').open = false;
+  $('cloze-bank-list').replaceChildren(...current.options.map(({letter, text}) => {
+    const row = node('div');
+    row.append(node('strong', `${letter} · ${text}`), node('span', clozeVocabulary[text] || ''));
+    return row;
+  }));
+  $('cloze-decision').textContent = note.decision;
+  const chosen = submittedAnswers[current.number - 26];
+  $('cloze-verdict').textContent = chosen && chosen !== current.answer
+    ? `你选了 ${choiceLabel(chosen)}（${clozeVocabulary[bank.get(chosen)]}）　｜　答案 ${choiceLabel(current.answer)}`
+    : `答案 ${choiceLabel(current.answer)}`;
+  $('cloze-more').setAttribute('aria-expanded', 'false');
+  $('cloze-more').textContent = '展开原句与完整解析';
+}
+
+async function loadClozeNotes(data) {
+  try {
+    const response = await fetch(`cloze/${encodeURIComponent(data.id)}.json?v=1`);
+    if (!response.ok) return;
+    const notes = await response.json();
+    if (paper !== data) return;
+    for (const note of notes) {
+      const question = data.questions.find(item => item.number === note.number && item.section === 'A');
+      if (question && question.answer === note.answer) question.clozeNote = note;
+    }
+    if (analysisOpen && currentSection === 'A') renderClozeReview();
+  } catch (error) {
+    console.warn('选词速解未载入', error);
+  }
+}
+
 function renderAnalysis() {
   $('analysis').hidden = !analysisOpen;
+  renderClozeReview();
   document.body.classList.toggle('is-analyzing', analysisOpen && $('grading').hidden);
   $('analysis-toggle').setAttribute('aria-expanded', String(analysisOpen));
-  $('analysis-toggle').textContent = analysisOpen ? '收起解析' : '看定位与解析';
+  $('analysis-toggle').textContent = analysisOpen ? '收起解析'
+    : currentSection === 'A' ? '看选词解析' : '看定位与解析';
   $('answer-cue').hidden = analysisOpen;
   if (!analysisOpen) {
     $('clear-marks').hidden = true;
@@ -435,6 +480,11 @@ function renderQuestion() {
   refreshNextMissed();
   currentSection = current.section;
   const meta = sectionMeta[currentSection];
+  const cloze = currentSection === 'A';
+  $('answer-cue').querySelector('strong').textContent = cloze ? '五分钟怎么分' : '先自己定位';
+  $('answer-cue').querySelector('span').textContent = cloze
+    ? '前 40 秒给词库粗分词性；接着用 3 分钟填有把握的空；最后 80 秒划掉确定用过的词。两个候选都陌生，先记字母跳过。'
+    : '在原文中找题目关键词，再判断哪一句改变了选项之间的可能性。';
   $('section-kicker').textContent = `${currentSection} / ${meta.title} / ${meta.weight}`;
   $('section-title').textContent = sectionData(currentSection)?.title || meta.title;
   $('section-instructions').textContent = sectionData(currentSection)?.instructions || '';
@@ -644,6 +694,7 @@ async function loadPaper(id) {
     $('loading').hidden = true;
     $('workspace').hidden = false;
     selectQuestion(questions.some(question => question.number === savedNumber) ? savedNumber : 26, false);
+    loadClozeNotes(data);
     prefetchNeighbourPapers();
   } catch (error) {
     if (request !== paperRequest) return;
@@ -671,6 +722,7 @@ function setupInput() {
     saveScoreDraft();
     renderScoreDraft();
     renderScoreResult();
+    if (analysisOpen && currentSection === 'A') renderClozeReview();
     $('score-result-title').focus();
   });
 }
@@ -712,6 +764,11 @@ async function boot() {
   }
 }
 
+$('cloze-more').addEventListener('click', () => {
+  const compact = $('analysis').classList.toggle('cloze-compact');
+  $('cloze-more').setAttribute('aria-expanded', String(!compact));
+  $('cloze-more').textContent = compact ? '展开原句与完整解析' : '收起完整解析';
+});
 $('analysis-toggle').addEventListener('click', () => {
   analysisOpen = !analysisOpen;
   renderAnalysis();

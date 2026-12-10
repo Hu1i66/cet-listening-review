@@ -1,0 +1,124 @@
+[
+  {
+    "number": 26,
+    "answer": "O",
+    "frame": "Being ___ is no longer a virtue",
+    "pos": "Being 后要填描述人的形容词，可先圈 -ous 结尾的 malicious、-y 结尾的 thrifty，以及 shrewd、majestic。",
+    "candidates": [
+      "G",
+      "H",
+      "N",
+      "O"
+    ],
+    "decision": "后面一边说花钱，一边说存钱。跟「少花多存」对应的是 thrifty（节俭的），shrewd（精明的）只说人会判断。"
+  },
+  {
+    "number": 27,
+    "answer": "B",
+    "frame": "some spend ___, some accumulate",
+    "pos": "spend 已作谓语，空格交代怎样花钱，词库里三个 -ly 副词都可先圈。",
+    "candidates": [
+      "B",
+      "C",
+      "F"
+    ],
+    "decision": "accumulate 是把钱攒起来，另一端就是 spend extravagantly（大手大脚地花）。literally 只表示「按字面说、确实」，没说钱怎么花。"
+  },
+  {
+    "number": 28,
+    "answer": "A",
+    "frame": "loses its ___ to me",
+    "pos": "its 后缺名词，appeal、rage 平时能作动词，在这里也值得当名词看。",
+    "candidates": [
+      "A",
+      "D",
+      "L"
+    ],
+    "decision": "lose its appeal to me 就是「对我失去吸引力」。原句的 seldom 说明作者依然喜爱乡村生活。irony 是讽刺，跟这里的喜爱接不上。"
+  },
+  {
+    "number": 29,
+    "answer": "J",
+    "frame": "an opportunity to ___ with the newly rich",
+    "pos": "opportunity to 后接动词原形，appeal 和 scrape 虽然也能作名词，这里仍可先圈作动词。",
+    "candidates": [
+      "A",
+      "J",
+      "L",
+      "M"
+    ],
+    "decision": "the newly rich 是一群人，mingle with them 就是和他们交往。appeal 表示「吸引某人」时接 to，原句给的是 with。"
+  },
+  {
+    "number": 30,
+    "answer": "L",
+    "frame": "in a ___ to borrow and to spend",
+    "pos": "a 后需要单数名词，先把可作名词的词留着。",
+    "candidates": [
+      "A",
+      "L",
+      "M"
+    ],
+    "decision": "with the USA leading the trend 把借钱消费写成席卷各地的热潮，rage 有「狂热」这个意思。若只记得 rage 是「愤怒」，先跳过，做完 appeal、scrape 两空再回看。"
+  },
+  {
+    "number": 31,
+    "answer": "D",
+    "frame": "but the ___ is that they borrow money from us",
+    "pos": "the 和 is 之间缺作主语的名词，that 从句补出具体的事。",
+    "candidates": [
+      "A",
+      "D",
+      "L"
+    ],
+    "decision": "盯住 but，两头分别是「全世界最富」和「向我们借钱」。这件事出人意料又带点讽刺，填 irony。appeal 说的是吸引力。"
+  },
+  {
+    "number": 32,
+    "answer": "E",
+    "frame": "Though a ___ of economics, at least I know",
+    "pos": "a 后接单数名词，主句的 I 指向人的身份，可先看 -man 结尾的 layman 和 -or 结尾的 predator。",
+    "candidates": [
+      "E",
+      "K"
+    ],
+    "decision": "Though 和 at least 连起来是「我虽然是经济学外行，至少还懂……」。layman 正指外行。predator 指掠夺者。"
+  },
+  {
+    "number": 33,
+    "answer": "K",
+    "frame": "the borrower into the ___ rather than the decent and kind lender",
+    "pos": "the 后缺名词，跟 lender 对照，优先找表示角色的词。",
+    "candidates": [
+      "E",
+      "K"
+    ],
+    "decision": "rather than 后专门写「正派、厚道的放贷人」，前面要填形象相反的角色。predator 是掠夺者，layman 只交代是否内行。"
+  },
+  {
+    "number": 34,
+    "answer": "N",
+    "frame": "Those who are ___ and have got loans",
+    "pos": "who are 后用形容词描述这些借款人的特点。",
+    "candidates": [
+      "G",
+      "H",
+      "N",
+      "O"
+    ],
+    "decision": "看到后面的 selling 和 higher 就够了。贷款买房再高价卖出，说的是有投资眼光，选 shrewd。thrifty 描述的是少花钱。"
+  },
+  {
+    "number": 35,
+    "answer": "M",
+    "frame": "they have to ___ a living",
+    "pos": "have to 后接动词原形，a living 紧跟在后作宾语。",
+    "candidates": [
+      "A",
+      "J",
+      "L",
+      "M"
+    ],
+    "decision": "poor parents 给了生活拮据的线索，scrape a living 就是「勉强维持生计」。mingle 常接 with 加人，在这里接不上 a living。"
+  }
+]

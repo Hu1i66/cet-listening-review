@@ -1,0 +1,112 @@
+[
+  {
+    "number": 26,
+    "answer": "D",
+    "frame": "The ___ crisis of 2008",
+    "pos": "The 和 crisis 之间找修饰危机的形容词。",
+    "candidates": [
+      "C",
+      "D"
+    ],
+    "decision": "看到 2008 和 US real estate 就试 global crisis（全球性危机）。fragile 常形容容易受冲击的体系，放在 crisis 前语义不顺。"
+  },
+  {
+    "number": 27,
+    "answer": "O",
+    "frame": "another ___ cause",
+    "pos": "another 和单数 cause 之间需要修饰语，-ing 词也能放这里。",
+    "candidates": [
+      "A",
+      "O"
+    ],
+    "decision": "破折号揭开表面现象下的原因，押 underlying（深层的）。若也想到 behavioural，先做下一空，看到过度自信的例子再回来。"
+  },
+  {
+    "number": 28,
+    "answer": "A",
+    "frame": "the ___ biases that permeate decision-making",
+    "pos": "the 和复数 biases 之间找能说明偏差类型的修饰语。",
+    "candidates": [
+      "A",
+      "O"
+    ],
+    "decision": "紧接着举了过度自信、过度冒险的例子，选 behavioural biases（行为偏差）。underlying 和上一空的 cause 更贴。"
+  },
+  {
+    "number": 29,
+    "answer": "N",
+    "frame": "with certain personality ___",
+    "pos": "personality 在此修饰空格，certain 后应补名词，优先看复数。",
+    "candidates": [
+      "K",
+      "N"
+    ],
+    "decision": "过度自信、爱冒险都是性格特征，固定搭配 personality traits。prototypes 指原型或典型范例。"
+  },
+  {
+    "number": 30,
+    "answer": "E",
+    "frame": "the ___ of that complexity for the stability",
+    "pos": "the 后找名词，同时看右边连着的 of 和 for。",
+    "candidates": [
+      "E",
+      "N"
+    ],
+    "decision": "the implications of X for Y 是“X 对 Y 的影响”。traits of 只能说明 X 自身的特征，解释不了后面的系统稳定性。"
+  },
+  {
+    "number": 31,
+    "answer": "F",
+    "frame": "to ___ their bonuses",
+    "pos": "to 表目的，后接原形动词，their bonuses 是宾语。",
+    "candidates": [
+      "B",
+      "F"
+    ],
+    "decision": "前面说银行从业者为自己谋利，所以是 maximise their bonuses（让奖金尽可能多）。eliminate 会变成取消自己的奖金。"
+  },
+  {
+    "number": 32,
+    "answer": "J",
+    "frame": "be ___ to risk",
+    "pos": "be 后找形容词，连右边 to risk 一起试搭配。",
+    "candidates": [
+      "C",
+      "J"
+    ],
+    "decision": "be prone to risk 是“容易面临风险”。fragile 意为脆弱，常单独跟在 be 后；看到 to 优先押 prone。"
+  },
+  {
+    "number": 33,
+    "answer": "I",
+    "frame": "because they ___ that",
+    "pos": "they 后需要原形谓语；先跳过两逗号之间的插入语，直接看 that governments…。",
+    "candidates": [
+      "I",
+      "L"
+    ],
+    "decision": "presume that… 是“想当然地认为……”，指银行家相信政府总会救助。reassure 常先接被安慰的人。"
+  },
+  {
+    "number": 34,
+    "answer": "B",
+    "frame": "virtually impossible to ___",
+    "pos": "impossible to 后接动词原形，句首 Gaming 是这个动作针对的对象。",
+    "candidates": [
+      "B",
+      "F"
+    ],
+    "decision": "下一句直接改写为 to end it，选 eliminate（消除）。maximise 会把意思变成尽量扩大这种行为。"
+  },
+  {
+    "number": 35,
+    "answer": "H",
+    "frame": "make bankers ___ liable for losses",
+    "pos": "liable 已是形容词，前面缺修饰它的副词。",
+    "candidates": [
+      "H",
+      "M"
+    ],
+    "decision": "personally liable for losses 是“由个人对损失负责”。skeptically 表示怀疑的态度，与法律责任搭不上。"
+  }
+]

@@ -822,3 +822,43 @@ body.is-analyzing .reading-footer {
     flex-direction: column;
   }
 }
+
+.cloze-review {
+  grid-column: 1 / -1;
+  min-width: 0;
+  font-size: calc(14px * var(--reading-text-scale));
+  line-height: 1.55;
+}
+.cloze-review h3 { margin: 0; font-size: 1em; }
+.cloze-review blockquote {
+  margin: 7px 0 12px;
+  padding: 7px 10px;
+  border-left: 3px solid #d4ad62;
+  background: #fffaf0;
+  font: 1.1em/1.45 Georgia, serif;
+}
+.cloze-review dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 8px 12px;
+  margin: 0;
+}
+.cloze-review dt { color: var(--muted); font-weight: 600; }
+.cloze-review dd { margin: 0; overflow-wrap: anywhere; }
+#cloze-candidates { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.cloze-choice { padding: 1px 6px; border-radius: 4px; background: #eff3fb; }
+.cloze-verdict { margin: 10px 0 7px; font-weight: 650; }
+.cloze-compact > :not(.cloze-review) { display: none; }
+
+#cloze-bank-guide { margin: 7px 0; color: var(--muted); }
+#cloze-bank-guide summary { cursor: pointer; font-size: .92em; }
+.cloze-key { margin: 6px 0; font-size: .9em; }
+#cloze-bank-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11em), 1fr));
+  gap: 6px 10px;
+  margin: 9px 0;
+}
+#cloze-bank-list strong, #cloze-bank-list span { display: block; }
+#cloze-bank-list strong { color: var(--ink); }
+#cloze-bank-list span { font-size: .92em; }

@@ -7,8 +7,8 @@
   <title>六级阅读 · 定位复盘</title>
   <link rel="stylesheet" href="../style.css?v=20261210-9">
   <link rel="stylesheet" href="../selection-translate.css?v=20261210-3">
-  <link rel="stylesheet" href="reading.css?v=20261210-8">
-  <script type="module" src="app.js?v=20261210-15"></script>
+  <link rel="stylesheet" href="reading.css?v=20261210-9">
+  <script type="module" src="app.js?v=20261210-16"></script>
   <script type="module" src="../selection-translate.js?v=20261210-6"></script>
 </head>
 <body>
@@ -98,6 +98,22 @@
             <span>在原文中找题目关键词，再判断哪一句改变了选项之间的可能性。</span>
           </div>
           <section id="analysis" class="reading-analysis" hidden>
+            <section id="cloze-review" class="cloze-review" aria-label="五分钟选词解析" hidden>
+              <h3>五分钟选词</h3>
+              <blockquote id="cloze-frame" lang="en"></blockquote>
+              <dl>
+                <dt>判词形</dt><dd id="cloze-pos"></dd>
+                <dt>圈候选</dt><dd id="cloze-candidates"></dd>
+                <dt>做取舍</dt><dd id="cloze-decision"></dd>
+              </dl>
+              <p id="cloze-verdict" class="cloze-verdict"></p>
+              <details id="cloze-bank-guide">
+                <summary>查看本套 15 个词的常见词性与词义</summary>
+                <p class="cloze-key">名复＝复数名词，三单＝动词第三人称单数。遇到 -ing 或 -ed，回到空格看它作动作还是修饰语。</p>
+                <div id="cloze-bank-list"></div>
+              </details>
+              <button id="cloze-more" type="button" class="button compact-button" aria-expanded="false">展开原句与完整解析</button>
+            </section>
             <div class="analysis-block locating-block">
               <p class="analysis-label"><i class="sentence-locator"></i>定位句</p>
               <blockquote id="locating-sentence" lang="en"></blockquote>

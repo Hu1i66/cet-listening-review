@@ -1,0 +1,114 @@
+[
+  {
+    "number": 26,
+    "answer": "N",
+    "frame": "a ___ for dialect",
+    "pos": "a 后缺单数名词，再用 for dialect 筛一遍。",
+    "candidates": [
+      "B",
+      "N"
+    ],
+    "decision": "synonym for 是“……的同义词”。correlate 也能作名词（相关物），常接 of；下一句说口音只是方言的一部分，选 synonym。"
+  },
+  {
+    "number": 27,
+    "answer": "G",
+    "frame": "Many ___ presume that",
+    "pos": "many 后缺复数名词，它还得能作 presume（认为）的主语。",
+    "candidates": [
+      "D",
+      "G",
+      "I"
+    ],
+    "decision": "谁会有这种看法？后面的 but linguists 转到语言学家，前面押 laymen（外行人）。domains 和 properties 都指事物。"
+  },
+  {
+    "number": 28,
+    "answer": "F",
+    "frame": "is ___ the best form of speech",
+    "pos": "the best form 已经是完整名词短语，空格可放副词修饰 best。",
+    "candidates": [
+      "F",
+      "K"
+    ],
+    "decision": "inherently the best 是“本身就是最好的”，符合人们对标准口音的看法。reciprocally 要有双方相互作用。"
+  },
+  {
+    "number": 29,
+    "answer": "J",
+    "frame": "an ideal rather than a ___",
+    "pos": "rather than 连接两项，右侧 a 后也缺单数名词。",
+    "candidates": [
+      "J",
+      "L"
+    ],
+    "decision": "ideal（理想）和 reality（现实）相对。下一句说标准英语只存在于书里，直接押 J。"
+  },
+  {
+    "number": 30,
+    "answer": "H",
+    "frame": "there have been ___ supposed standards",
+    "pos": "supposed standards 已是复数名词短语，前面可再加表示数量或性质的词。",
+    "candidates": [
+      "E",
+      "H",
+      "O"
+    ],
+    "decision": "抓前面的 no one true standard，再看后面不同时地标准不同，押 multiple（多个）。unanimous 指意见一致，方向相反。"
+  },
+  {
+    "number": 31,
+    "answer": "M",
+    "frame": "broadcast outlets across the ___",
+    "pos": "across the 后缺名词，表示这些媒体分布的范围。",
+    "candidates": [
+      "D",
+      "M"
+    ],
+    "decision": "across the spectrum 指“涵盖各类”，呼应美英媒体的例子。这个短语陌生就先做别的空，最后用剩下的名词回填。"
+  },
+  {
+    "number": 32,
+    "answer": "E",
+    "frame": "this idea of a standard accent is ___ and many",
+    "pos": "is 后暂收住这一分句，找能描述 this idea 的形容词。",
+    "candidates": [
+      "E",
+      "O"
+    ],
+    "decision": "接着说职场和学校都在延续这种观念，说明它有影响力，选 influential。unanimous 常说一群人意见一致。"
+  },
+  {
+    "number": 33,
+    "answer": "C",
+    "frame": "accents that ___ from the current standard",
+    "pos": "that 代替复数 accents 作主语，空格用原形动词，紧盯 from。",
+    "candidates": [
+      "B",
+      "C"
+    ],
+    "decision": "from 是这一空最值钱的词。deviate from 表示“偏离”；若只认得 correlate with，就用眼前的 from 排掉它。"
+  },
+  {
+    "number": 34,
+    "answer": "D",
+    "frame": "in ___ such as government, law and service-oriented workplaces",
+    "pos": "in 后缺名词，such as 后列举的是政府、法律和服务业等领域。",
+    "candidates": [
+      "D",
+      "I"
+    ],
+    "decision": "domains 可统称这些行业领域；properties 是事物具有的属性。读到 law 就能定 D。"
+  },
+  {
+    "number": 35,
+    "answer": "B",
+    "frame": "may ___ with differences in class and culture",
+    "pos": "情态动词 may 后接原形，空后 with 提示搭配。",
+    "candidates": [
+      "B",
+      "C"
+    ],
+    "decision": "correlate with 表示接受程度“与……有关”。deviate 通常接 from，第 33 题正好出现过。"
+  }
+]

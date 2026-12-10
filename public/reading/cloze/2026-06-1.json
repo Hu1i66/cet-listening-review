@@ -1,0 +1,111 @@
+[
+  {
+    "number": 26,
+    "answer": "J",
+    "frame": "The proposals ___ caps on rent increases",
+    "pos": "前文用现在时介绍提案；复数主语 proposals 后，impose 和 presume 都符合原形要求。",
+    "candidates": [
+      "J",
+      "M"
+    ],
+    "decision": "impose caps on 是“给……设上限”；presume 是“假定”。两个原形都能放在主语后，认出 caps 就押 impose；连这个搭配也陌生，记 J/M 先走，别在这里耗时间。"
+  },
+  {
+    "number": 27,
+    "answer": "I",
+    "frame": "a hardship ___",
+    "pos": "a 后的 hardship 可作名词修饰语，空格要补这个短语的中心名词。",
+    "candidates": [
+      "I",
+      "N"
+    ],
+    "decision": "回看句首 exceptions（例外），hardship exemption 就是“因困难获得的豁免”。rehabilitation 指康复或修复。"
+  },
+  {
+    "number": 28,
+    "answer": "D",
+    "frame": "is ___ to a 9% rise in homelessness",
+    "pos": "is 后接过去分词可表示两组数字之间的关系，注意紧跟的 to。",
+    "candidates": [
+      "D",
+      "K"
+    ],
+    "decision": "前后是“租金每涨 100 美元”和“无家可归现象增加 9%”，选 correlated（相关）。notified 表示某人收到通知。"
+  },
+  {
+    "number": 29,
+    "answer": "C",
+    "frame": "the story of a ___ struggling to live in the community",
+    "pos": "a 后缺单数名词，struggling to live 提示这个名词指人。",
+    "candidates": [
+      "C"
+    ],
+    "decision": "constituent 也可以指某个选区的居民。看见 Representative（议员）讲居民的故事就押 C。"
+  },
+  {
+    "number": 30,
+    "answer": "F",
+    "frame": "the ___ effect of double-digit rent increases",
+    "pos": "the 和 effect 之间找形容词，-ing 形式也能修饰名词。",
+    "candidates": [
+      "E",
+      "F"
+    ],
+    "decision": "前一段已有 detrimental effect（有害影响），两位数的涨幅还逼走居民，故选 devastating（破坏性极大的）。determining 偏向“起决定作用的”。"
+  },
+  {
+    "number": 31,
+    "answer": "K",
+    "frame": "his landlord ___ him that his rent was going to go up",
+    "pos": "landlord 后缺谓语，was 提示过去时。先从词库圈 -ed，再看哪个能接 him that…。",
+    "candidates": [
+      "D",
+      "G",
+      "K"
+    ],
+    "decision": "notify someone that… 是“通知某人……”。enacted 后常接 law 或 policy，correlated 常接 with；房东通知的是人，押 notified。"
+  },
+  {
+    "number": 32,
+    "answer": "B",
+    "frame": "The association ___ that the policy",
+    "pos": "association 作单数主语，找带 -s、可接 that 从句的谓语。",
+    "candidates": [
+      "B",
+      "H"
+    ],
+    "decision": "协会在陈述自己的立场，asserts that 是“主张……”。entails that 表示某个事实在逻辑上意味着什么。"
+  },
+  {
+    "number": 33,
+    "answer": "G",
+    "frame": "it has been ___ in this county",
+    "pos": "it 指政策，has been 后优先找过去分词，表示政策受到的动作。",
+    "candidates": [
+      "G",
+      "K"
+    ],
+    "decision": "enact a policy 是颁布或实施政策；放进被动结构就用 enacted。notified 通常是人收到通知。"
+  },
+  {
+    "number": 34,
+    "answer": "A",
+    "frame": "has not fixed one housing problem ___",
+    "pos": "fixed 已有宾语 one housing problem，句末可补说明地点的副词。",
+    "candidates": [
+      "A"
+    ],
+    "decision": "前一句 everywhere 说各地都失败，这里 not … anywhere 就是“在任何地方都没解决”。地点副词直接押 A。"
+  },
+  {
+    "number": 35,
+    "answer": "E",
+    "frame": "when ___ who gets the benefits of rent control",
+    "pos": "when 后省略主语，找 -ing 形式；who gets… 整段作它的宾语。",
+    "candidates": [
+      "E",
+      "O"
+    ],
+    "decision": "determining who gets… 是“决定谁能获得……”。reproaching 是责备某人，与分配福利的动作不合。"
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "number": 26,
+    "answer": "B",
+    "frame": "a ___ zone you prefer",
+    "pos": "a 和 zone 之间可放形容词，也可放作修饰语的名词。",
+    "candidates": [
+      "B",
+      "I"
+    ],
+    "decision": "开头问和陌生人坐多近，buffer zone 指两人之间留出的缓冲区。potential zone 只能读作“可能的区域”。"
+  },
+  {
+    "number": 27,
+    "answer": "A",
+    "frame": "researchers sought to ___ how our personality may be linked",
+    "pos": "先只看 sought to：to 后接动词原形。buffer 也能当动词，先别因为它像名词就划掉。",
+    "candidates": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "O"
+    ],
+    "decision": "往右多看一个词 how，后面是一整句。ascertain how… 是“查明……是怎样的”，正好是研究者要做的事。crave 常直接接想要的东西。若几个原形都陌生，先做带 with 的第 34 空，再回来。"
+  },
+  {
+    "number": 28,
+    "answer": "N",
+    "frame": "scored higher in the ___ of agreeableness",
+    "pos": "the 后缺名词，of agreeableness 说明所测的是哪一种东西。",
+    "candidates": [
+      "N",
+      "L"
+    ],
+    "decision": "agreeableness（宜人性）是能打分的人格特质，选 trait。statistics 指统计数据，和这项性格本身有别。"
+  },
+  {
+    "number": 29,
+    "answer": "D",
+    "frame": "how much personal space we ___",
+    "pos": "we 后缺原形谓语，前面的 how much personal space 作宾语。",
+    "candidates": [
+      "B",
+      "D"
+    ],
+    "decision": "下一句把它改写成 prefer more physical distance。crave 是“想要”，buffer 则是缓冲某种冲击。"
+  },
+  {
+    "number": 30,
+    "answer": "E",
+    "frame": "our personality and ___",
+    "pos": "and 连接两个并列名词，空格和 personality 一起作 reflecting 的宾语。",
+    "candidates": [
+      "E",
+      "L"
+    ],
+    "decision": "回看上一段的 gender and age，两个例子都属于 demographics（人口特征）。statistics 泛指统计数据。"
+  },
+  {
+    "number": 31,
+    "answer": "M",
+    "frame": "personal space varied ___",
+    "pos": "varied 本身已作谓语，句末用副词说明差异有多大。",
+    "candidates": [
+      "G",
+      "M"
+    ],
+    "decision": "后面举例一国四英尺多，另一国约一半，押 substantially（大幅度地）。legitimately 谈的是是否正当。"
+  },
+  {
+    "number": 32,
+    "answer": "O",
+    "frame": "What might ___ this variation?",
+    "pos": "might 后接原形，What 作主语，this variation 是宾语。",
+    "candidates": [
+      "F",
+      "O"
+    ],
+    "decision": "下一句开始找原因，选 underlie（是……的根源）。entail 更偏向会带来什么后果；两个动词都陌生时先跳，后面的 with 更好认。"
+  },
+  {
+    "number": 33,
+    "answer": "I",
+    "frame": "a number of ___ factors",
+    "pos": "a number of 已修饰复数 factors，空格再放描述因素的形容词或分词。",
+    "candidates": [
+      "C",
+      "I"
+    ],
+    "decision": "but the only one 提示先考察多个可能因素，再挑出相关的一项，故选 potential。correlated 放进来会提前认定它们已经相关。"
+  },
+  {
+    "number": 34,
+    "answer": "C",
+    "frame": "was significantly ___ with preferred interpersonal distance",
+    "pos": "was 后可接过去分词，副词 significantly 修饰它，再看后面的 with。",
+    "candidates": [
+      "C",
+      "H"
+    ],
+    "decision": "be correlated with 是“与……相关”，这里连起气温和偏好的社交距离。mandated 指被规定，和测量结果无关。"
+  },
+  {
+    "number": 35,
+    "answer": "J",
+    "frame": "our chosen physical ___ also appears to reflect",
+    "pos": "physical 修饰名词，单数谓语 appears 提示主语是单数或不可数。",
+    "candidates": [
+      "J",
+      "N"
+    ],
+    "decision": "下一句 the closer they sat 就在解释 physical proximity（身体距离上的接近）。physical trait 是身体特征，解释不了坐得远近。"
+  }
+]
