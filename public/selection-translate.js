@@ -1,3 +1,4 @@
+import {annotatedSense, bilingualSense, constructionSense} from './context-sense.js?v=1';
 import {firstTranslation, translateSentence} from './sentence-translation.js?v=2';
 
 const MAX_SELECTION_LENGTH = 4000;
@@ -207,12 +208,27 @@ function selectedTextAndRect() {
   const phrase = /\s/.test(text);
   const sentence = context.replace(/[【】]/g, '');
   const reference = phrase && context && (referenceTranslation(sentence) || referenceTranslation(first.textContent.slice(first.firstElementChild?.matches('.paragraph-label') ? first.firstElementChild.textContent.length : 0).trim()));
-  const key = context ? JSON.stringify([text, context]) : text;
+
   const option = node?.closest('[data-choice-meaning]') || (first === last && first?.querySelector('[data-choice-meaning]'));
   if (option && text === first?.textContent.trim()) text = option.textContent.trim();
   const withoutStop = value => value.trim().replace(/[.!?]+$/, '');
   const choiceMeaning = option && withoutStop(option.textContent) === withoutStop(text) ? option.dataset.choiceMeaning : '';
-  return {text, rect, context, key, reference, choiceMeaning};
+  const key = context ? JSON.stringify([text, context]) : text;
+  let localSense = '';
+  if (context && /^[a-z]+(?:['’-][a-z]+)*$/i.test(text)) {
+    localSense = annotatedSense(context) || constructionSense(context);
+    if (!localSense && siteDictionary) {
+      let original = sentence;
+      let translation = referenceTranslation(sentence)?.translation;
+      if (!translation && option?.textContent.trim() === sentence) translation = option.dataset.choiceMeaning;
+      if (!translation && first?.matches('.passage-paragraph')) {
+        original = first.textContent.slice(first.firstElementChild?.matches('.paragraph-label') ? first.firstElementChild.textContent.length : 0).trim();
+        translation = referenceTranslation(original)?.translation;
+      }
+      localSense = bilingualSense(text, sentence, original, translation, siteDictionary);
+    }
+  }
+  return {text, rect, context, key, reference, choiceMeaning, localSense};
 }
 
 function placePopover(rect) {
@@ -267,7 +283,7 @@ function setResult(data) {
     : data.source === 'youdao' ? '有道词典'
       : data.source === 'mymemory' ? 'MyMemory 机器翻译' : '';
   popover.querySelector('.selection-translate-meta').textContent = [
-    popover.querySelector('.selection-translate-context').hidden ? '' : '语境翻译为机译', sourceLabel,
+    popover.querySelector('.selection-translate-context').hidden ? '' : popover.querySelector('.selection-translate-context').dataset.source, sourceLabel,
   ].filter(Boolean).join(' · ');
   placePopover(lastRect);
 }
@@ -316,28 +332,40 @@ function alignedSense(translation, pattern) {
   return /\p{Script=Han}/u.test(sense) && sense.length <= 28 && !/[。！？]/.test(sense) ? sense : '';
 }
 
-async function showContext(context, key, signal) {
+async function showContext(context, key, signal, localSense) {
   const line = popover.querySelector('.selection-translate-context');
   line.hidden = false;
+  line.dataset.source = localSense ? '语境依据 · 原文搭配或双语对照' : '语境翻译为机译';
+  if (localSense) {
+    line.textContent = '句中义 · ' + localSense;
+    return;
+  }
   line.textContent = '正在判断句中义…';
   try {
     let sense = translationCache.get(key)?.sense;
     if (!sense) {
-      const data = await requestTranslation(context, signal);
-      if (signal.aborted || key !== currentKey) return;
-      const translated = data.translation || '';
-      sense = alignedSense(translated, /【([^【】]+)】/g);
-      if (!sense) {
-        // Some translations discard brackets but preserve quoted emphasis.
-        const quoted = context.replace(/["“”]/g, '').replace('【', '“').replace('】', '”');
-        const alternate = await requestTranslation(quoted, signal);
+      let reference = '';
+      const extract = async (query, pattern, active) => {
+        const data = await requestTranslation(query, active);
+        const matched = alignedSense(data.translation || '', pattern);
+        if (matched) return matched;
+        reference ||= (data.translation || '').replace(/[【】“”]/g, '');
+        throw new Error('No aligned word sense');
+      };
+      const quoted = context.replace(/["“”]/g, '').replace('【', '“').replace('】', '”');
+      try {
+        sense = await firstTranslation(
+          active => extract(context, /【([^【】]+)】/g, active),
+          active => extract(quoted, /[“"]([^“”"]+)[”"]/g, active),
+          signal, 450,
+        );
+      } catch (error) {
         if (signal.aborted || key !== currentKey) return;
-        sense = alignedSense(alternate.translation || '', /[“"]([^“”"]+)[”"]/g);
-      }
-      if (!sense) {
-        line.textContent = '原句参考 · ' + translated.replace(/[【】]/g, '');
+        if (!reference) throw error;
+        line.textContent = '原句参考 · ' + reference;
         return;
       }
+      if (signal.aborted || key !== currentKey) return;
       cacheTranslation(key, {sense});
     }
     line.textContent = '句中义 · ' + sense;
@@ -348,7 +376,7 @@ async function showContext(context, key, signal) {
   }
 }
 
-function showTranslation({text, rect, context, key, reference, choiceMeaning}) {
+function showTranslation({text, rect, context, key, reference, choiceMeaning, localSense}) {
   buildPopover();
   lastRect = rect;
   activeRequest?.abort();
@@ -383,7 +411,7 @@ function showTranslation({text, rect, context, key, reference, choiceMeaning}) {
     setResult({query: text, translation: gloss.translation, source: 'context-gloss'});
     return;
   }
-  if (singleWord && context) showContext(context, key, signal);
+  if (singleWord && context) showContext(context, key, signal, localSense);
   const local = referenceTranslation(text) || translationCache.get(text) || localTranslation(text);
   if (local) {
     setResult(local);

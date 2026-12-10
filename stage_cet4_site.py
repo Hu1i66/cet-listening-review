@@ -35,6 +35,7 @@ def stage(destination):
         'selection-translate.css',
         'selection-translate.js',
         'sentence-translation.js',
+        'context-sense.js',
     ):
         shutil.copyfile(ROOT / 'public' / name, web / name)
     shutil.copyfile(ROOT / 'online-text.js', web / 'online-text.js')
