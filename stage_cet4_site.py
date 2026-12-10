@@ -31,6 +31,7 @@ def stage(destination):
         'style.css',
         'app.js',
         'grading.js',
+        'missed-navigation.js',
         'selection-translate.css',
         'selection-translate.js',
     ):

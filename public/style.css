@@ -79,6 +79,8 @@ body.is-loading .workspace { opacity: .5; transition: opacity .2s ease; }
 .question h2 { font-size: 26px; margin: 0; }
 .stepper { display: flex; gap: 7px; }
 .stepper button { width: 42px; }
+.stepper #next-missed { width: auto; padding-inline: 10px; color: var(--blue); font-size: 13px; white-space: nowrap; }
+:is(.question-top, .question-pane-header):has(#next-missed:not([hidden])) { flex-wrap: wrap; }
 .hint, .status { font-size: 14px; color: var(--muted); line-height: 1.6; }
 .player { padding: 15px; margin: 18px 0 14px; background: #edf3ff; border-radius: 12px; display: flex; align-items: center; gap: 14px; }
 .play { border: 0; width: 46px; height: 46px; flex: 0 0 46px; border-radius: 50%; color: white; background: var(--blue); }

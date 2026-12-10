@@ -1,3 +1,4 @@
+import {updateNextMissed} from '../missed-navigation.js?v=1';
 import {
   READING_TOTAL,
   SECTION_POINTS,
@@ -425,7 +426,12 @@ function answerTextForCurrent() {
   return typeof item === 'string' ? item : item?.word || item?.text || '';
 }
 
+function refreshNextMissed() {
+  updateNextMissed($('next-missed'), scoreResult?.missed || [], current.number, selectQuestion);
+}
+
 function renderQuestion() {
+  refreshNextMissed();
   currentSection = current.section;
   const meta = sectionMeta[currentSection];
   $('section-kicker').textContent = `${currentSection} / ${meta.title} / ${meta.weight}`;
@@ -533,6 +539,7 @@ function openGrading() {
 }
 
 function closeGrading() {
+  refreshNextMissed();
   $('grading').hidden = true;
   $('workspace').hidden = false;
   document.body.classList.toggle('is-analyzing', analysisOpen);

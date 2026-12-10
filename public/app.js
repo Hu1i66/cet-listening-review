@@ -1,4 +1,5 @@
-import {setupGrading} from './grading.js?v=20261210-15';
+import {updateNextMissed} from './missed-navigation.js?v=1';
+import {setupGrading} from './grading.js?v=20261210-16';
 
 const $ = (id) => document.getElementById(id);
 const audio = $('audio');
@@ -740,6 +741,9 @@ function renderExplanation() {
   if (notes.stemZh) confirm.append(node('p', notes.stemZh));
   root.append(summary, evidence, options, confirm);
 }
+function refreshNextMissed() {
+  updateNextMissed($('next-missed'), grading.missed, current.number, grading.retry);
+}
 function selectQuestion(number, autoplay = true, choice = null) {
   retryChoice = choice;
   audio.pause(); current = paper.questions.find(q => q.number === number) || paper.questions[0];
@@ -749,6 +753,7 @@ function selectQuestion(number, autoplay = true, choice = null) {
   $('part').textContent = paperSections().find(([, first, last]) => first <= current.number && current.number <= last)[0];
   const passage = paper.passagePractice?.find(({range: [first, last]}) => first <= current.number && current.number <= last);
   if (passage) $('passage').value = passage.range[0];
+  refreshNextMissed();
   $('previous').disabled = current.number === 1; $('next').disabled = current.number === paper.questions.length;
   setExplanationOpen(false);
   $('replay').disabled = !current.review; $('reveal').disabled = false; $('toggle').disabled = !current.review; $('progress').disabled = !current.review;
@@ -901,10 +906,10 @@ async function loadPaper(id, restore = false) {
     $('full').disabled = false;
     renderPaperSelection(paper);
     renderGrid();
+    grading.load(paper);
     const previous = progressByLevel[paperLevel(paper)] ?? saved;
     selectQuestion(restore && previous.paper === id ? previous.number : 1, false);
     $('grade-return').hidden = true;
-    grading.load(paper);
     rememberLevelInLink();
     finishLoading();
     prefetchNeighbourPapers();
@@ -950,6 +955,7 @@ $('grade-toggle').addEventListener('click', () => {
 $('grade-close').addEventListener('click', () => {
   $('grade-return').hidden = true;
   setGradingOpen(false);
+  refreshNextMissed();
   setNumberFocus(true);
   if (!reducedMotion.matches) restartMotion(workspace, 'motion-enter');
   $('grade-toggle').focus();

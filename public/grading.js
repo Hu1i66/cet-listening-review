@@ -101,12 +101,19 @@ export function setupGrading(onRetry) {
     save();
   }
 
+  let missedNumbers = [];
+  function retry(number) {
+    onRetry(number, submitted[number - 1]);
+  }
+
   function renderResult() {
     $('grade-empty').hidden = Boolean(submitted);
     $('grade-result-body').hidden = !submitted;
     missedList.replaceChildren();
+    missedNumbers = [];
     if (!submitted) return;
     const {estimate, missed} = scoreListening(paper.questions, submitted);
+    missedNumbers = missed;
     $('grade-score').textContent = estimate;
     $('grade-summary').textContent = `答对 ${questionCount - missed.length} / ${questionCount} 题 · ${missed.length ? `错 ${missed.length} 题` : '全部正确'}`;
     if (missed.length) {
@@ -120,7 +127,7 @@ export function setupGrading(onRetry) {
       button.className = 'button';
       button.textContent = number;
       button.setAttribute('aria-label', `回听第 ${number} 题`);
-      button.addEventListener('click', () => onRetry(number, submitted[number - 1]));
+      button.addEventListener('click', () => retry(number));
       missedList.append(button);
     }
   }
@@ -146,6 +153,8 @@ export function setupGrading(onRetry) {
   });
 
   return {
+    retry,
+    get missed() { return missedNumbers; },
     load(data) {
       paper = data;
       storageKey = `cet-listening-grading:${paper.id}`;
