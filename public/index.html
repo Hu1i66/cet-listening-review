@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fc">
   <title>四六级真题 · 听力与阅读复盘</title>
-  <link rel="stylesheet" href="style.css?v=20261210-9">
+  <link rel="stylesheet" href="style.css?v=20261210-10">
   <link rel="stylesheet" href="selection-translate.css?v=20261210-3">
-  <link rel="modulepreload" href="app.js?v=20261210-12">
+  <link rel="modulepreload" href="app.js?v=20261210-13">
   <link rel="modulepreload" href="grading.js?v=20261210-16">
-  <script type="module" src="app.js?v=20261210-12"></script>
+  <script type="module" src="app.js?v=20261210-13"></script>
   <script type="module" src="selection-translate.js?v=20261210-6"></script>
 </head>
 <body>
@@ -99,6 +99,12 @@
           <div class="track">
             <div class="track-label"><span id="track-label">重做本题</span><span id="time">0:00 / 0:00</span></div>
             <input id="progress" type="range" min="0" max="1" step="0.1" value="0" aria-label="播放进度" disabled>
+            <fieldset id="skip-controls" aria-label="调整播放位置" disabled>
+              <button type="button" data-seconds="-15" aria-label="快退15秒">−15秒</button>
+              <button type="button" data-seconds="-5" aria-label="快退5秒">−5秒</button>
+              <button type="button" data-seconds="5" aria-label="快进5秒">+5秒</button>
+              <button type="button" data-seconds="15" aria-label="快进15秒">+15秒</button>
+            </fieldset>
           </div>
         </div>
         <p id="status" class="status" role="status" hidden></p>

@@ -36,7 +36,11 @@ main { padding-top: 40px; padding-bottom: max(30px, env(safe-area-inset-bottom))
 .intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 22px; max-height: 96px; overflow: hidden; transition: max-height .32s cubic-bezier(.22,.78,.24,1), margin .32s cubic-bezier(.22,.78,.24,1), opacity .2s ease, transform .32s cubic-bezier(.22,.78,.24,1); }
 h1 { margin: 0; font-size: clamp(26px, 4vw, 37px); letter-spacing: -.025em; }
 .intro p { margin: 8px 0 0; font-size: 14px; color: var(--muted); }
-.actions, .review-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.actions, #skip-controls { display: flex; flex-wrap: wrap; gap: 4px; min-width: 0; margin: 4px 0 0; padding: 0; border: 0; }
+#skip-controls button { min-height: 28px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 6px; background: white; color: var(--blue); font: inherit; font-size: 12px; }
+#skip-controls button:hover:enabled { border-color: var(--blue); }
+@media (pointer: coarse) { #skip-controls button { min-height: 36px; } }
+.review-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 .button { min-height: 42px; padding: 8px 13px; border: 1px solid var(--line); border-radius: 9px; background: #fff; color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 650; display: inline-flex; align-items: center; justify-content: center; gap: 6px; transition: background .16s, border-color .16s, transform .1s; }
 .button:hover:not(:disabled), .stepper button:hover:not(:disabled), .number:hover { background: var(--blue-light); border-color: #b8c9f5; }
 button:active:not(:disabled), .button:active { transform: scale(.97); }

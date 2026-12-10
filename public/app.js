@@ -146,6 +146,7 @@ function setClip(start, end, label, autoplay = true, practice = false) {
 function update() {
   const start = clip?.start ?? 0, end = clip?.end ?? (Number.isFinite(audio.duration) ? audio.duration : 0);
   const duration = Math.max(0, end - start), position = Math.max(0, Math.min(duration, audio.currentTime - start));
+  $('skip-controls').disabled = $('progress').disabled || !duration;
   $('progress').max = duration || 1; $('progress').value = position;
   $('time').textContent = `${format(position)} / ${format(duration)}`;
   $('toggle').innerHTML = audio.paused ? '<span aria-hidden="true">▶</span>' : '<span aria-hidden="true">Ⅱ</span>';
@@ -281,8 +282,17 @@ audio.addEventListener('timeupdate', () => {
   update();
 });
 for (const event of ['seeking', 'seeked']) audio.addEventListener(event, updateTranscriptHighlight);
-for (const event of ['play', 'pause', 'loadedmetadata', 'ended']) audio.addEventListener(event, update);
+for (const event of ['play', 'pause', 'loadedmetadata', 'durationchange', 'ended']) audio.addEventListener(event, update);
 audio.addEventListener('error', () => message(audioError));
+$('skip-controls').addEventListener('click', event => {
+  const button = event.target.closest('button[data-seconds]');
+  if (!button || $('skip-controls').disabled) return;
+  const start = clip?.start ?? 0;
+  const end = clip?.end ?? audio.duration;
+  if (!Number.isFinite(end)) return;
+  audio.currentTime = Math.max(start, Math.min(end, audio.currentTime + Number(button.dataset.seconds)));
+  update();
+});
 $('progress').addEventListener('input', e => { audio.currentTime = (clip?.start ?? 0) + Number(e.target.value); });
 $('toggle').addEventListener('click', () => { if (!audio.paused) return audio.pause(); if (clip && audio.currentTime >= clip.end - .1) { audio.currentTime = clip.start; message(''); } playAudio(); });
 function review() { if (!current?.review) return; message(''); setClip(...current.review, '重做本题'); }
@@ -1016,6 +1026,7 @@ $('full').addEventListener('click', () => {
   clip = null;
   audio.pause();
   audio.currentTime = 0;
+  $('toggle').disabled = $('progress').disabled = false;
   $('track-label').textContent = '整套录音';
   playAudio();
   update();
