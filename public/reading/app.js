@@ -36,6 +36,7 @@ const setSelect = $('set');
 const answerInput = $('answer-input');
 const scoreSlots = [];
 let scoreResult = null;
+let paperRequest = 0;
 const dataVersion = '20261210-3';
 const prefetchedPapers = new Set();
 const fontScales = [0.88, 0.94, 1, 1.08, 1.16];
@@ -176,7 +177,8 @@ function restoreScoreDraft() {
   let stored;
   try { stored = JSON.parse(localStorage.getItem(`cet6-reading-score:${paper.id}`)); } catch {}
   answerInput.value = typeof stored?.draft === 'string' ? stored.draft : '';
-  submittedAnswers = /^[A-O]{30}$/.test(stored?.submitted || '') ? stored.submitted : '';
+  const submitted = parseReadingAnswers(stored?.submitted);
+  submittedAnswers = readingAnswerError(questions, submitted) ? '' : submitted.join('');
   renderScoreDraft();
   renderScoreResult();
 }
@@ -306,7 +308,7 @@ function renderPassage() {
   const markedArticle = article;
   for (const [index, item] of articles.entries()) {
     const articleNode = node('section', '', 'passage-article');
-    if (item?.title) articleNode.append(node('h3', item.title, 'passage-article-title'));
+    if (item?.title && item.title !== $('section-title').textContent) articleNode.append(node('h3', item.title, 'passage-article-title'));
     const paragraphs = asParagraphs(item?.paragraphs || item?.content || item?.text || item);
     if (!paragraphs.length && item?.text) paragraphs.push(item.text);
     for (const rawParagraph of paragraphs) {
@@ -330,6 +332,12 @@ function renderPassage() {
     }
     container.append(articleNode);
   }
+  if (analysisOpen) scrollToMark();
+}
+
+function renderOptions() {
+  const root = $('question-options');
+  root.replaceChildren();
   if (currentSection === 'A') {
     const bank = sectionData('A')?.wordBank || sectionData('A')?.words || [];
     if (bank.length) {
@@ -344,17 +352,13 @@ function renderPassage() {
         list.append(row);
       }
       wordBank.append(list);
-      container.append(wordBank);
+      root.append(wordBank);
     }
+    return;
   }
-  if (analysisOpen) scrollToMark();
-}
-
-function renderOptions() {
-  const root = $('question-options');
-  root.replaceChildren();
-  if (currentSection === 'A') {
-    root.append(node('p', '词库里选一个词填入空格，注意词性和上下文搭配。', 'pane-instructions'));
+  if (currentSection === 'B' && current.options.length && current.options.every(({letter, text}) => text.trim() === `Paragraph ${letter}`)) {
+    const letters = allowedLetters('B', current);
+    root.append(node('p', `在原文 A–${letters.at(-1)} 段中找出与题干意思一致的一段。`, 'pane-instructions'));
     return;
   }
   if (!current.options.length) {
@@ -442,10 +446,11 @@ function renderQuestion() {
   saveProgress();
 }
 
-function selectQuestion(number) {
+function selectQuestion(number, focus = true) {
   current = questions.find(question => question.number === Number(number)) || questions[0];
   if (!current) return;
   renderQuestion();
+  if (!focus) return;
   $('question-title').focus({preventScroll: true});
   document.querySelector('.question-card')?.scrollIntoView({block: 'nearest'});
 }
@@ -462,7 +467,11 @@ function renderScoreDraft() {
     if (invalid) error = `第 ${invalid.number} 题需填写 ${allowedLetters(invalid.section, invalid).split('').join('、')} 中的一项。`;
   }
   const complete = answers.length === questions.length;
+  const changed = submittedAnswers && answers.join('') !== submittedAnswers;
+  $('score-result-title').textContent = changed ? '上次判分结果' : '练习结果';
+  $('score-submit').textContent = submittedAnswers ? '重新判分' : '计算阅读分';
   $('answer-feedback').textContent = error
+    || (changed && complete ? '答案已修改，重新判分后更新错题。' : '')
     || (complete ? '已录满 30 题，可开始计算。' : `已录 ${answers.length} 题，还差 ${questions.length - answers.length} 题。`);
   $('answer-feedback').classList.toggle('is-error', Boolean(error));
   answerInput.setAttribute('aria-invalid', String(Boolean(error)));
@@ -480,7 +489,10 @@ function renderScoreResult() {
   const hasResult = Boolean(submittedAnswers);
   $('score-empty').hidden = hasResult;
   $('score-body').hidden = !hasResult;
-  if (!hasResult) return;
+  if (!hasResult) {
+    scoreResult = null;
+    return;
+  }
   const answers = parseReadingAnswers(submittedAnswers);
   scoreResult = scoreReading(questions, answers);
   const correct = questions.length - scoreResult.missed.length;
@@ -495,15 +507,13 @@ function renderScoreResult() {
   const missed = $('missed-questions');
   missed.replaceChildren();
   if (scoreResult.missed.length) {
-    missed.append(node('p', '错题 · 点题号查看定位与判断', 'eyebrow'));
+    missed.append(node('p', '错题 · 点题号重新做', 'eyebrow'));
     for (const number of scoreResult.missed) {
       const button = node('button', number, 'button compact-button');
       button.type = 'button';
       button.addEventListener('click', () => {
         closeGrading();
         selectQuestion(number);
-        analysisOpen = true;
-        renderAnalysis();
       });
       missed.append(button);
     }
@@ -544,7 +554,8 @@ function setupScoreGrid() {
     button.setAttribute('aria-label', `修改第 ${question.number} 题`);
     button.addEventListener('click', () => {
       answerInput.focus();
-      answerInput.setSelectionRange(index, index + 1);
+      const offset = [...answerInput.value.matchAll(/\S/g)][index]?.index ?? answerInput.value.length;
+      answerInput.setSelectionRange(offset, offset + 1);
     });
     scoreSlots.push({button, letter});
     root.append(button);
@@ -592,6 +603,11 @@ function prefetchNeighbourPapers() {
 }
 
 async function loadPaper(id) {
+  const request = ++paperRequest;
+  $('grading').hidden = true;
+  $('analysis-toggle').hidden = false;
+  $('grade-toggle').hidden = false;
+  document.body.classList.remove('is-analyzing');
   $('loading').hidden = false;
   $('load-error').hidden = true;
   $('workspace').hidden = true;
@@ -599,6 +615,7 @@ async function loadPaper(id) {
     const response = await fetch(`data/${encodeURIComponent(id)}.json?v=${dataVersion}`);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = normalizePaper(await response.json());
+    if (request !== paperRequest) return;
     if (data.questions.length !== 30) throw new Error(`题目数量为 ${data.questions.length}，应为 30`);
     paper = data;
     questions = paper.questions;
@@ -617,9 +634,10 @@ async function loadPaper(id) {
     const savedNumber = Number(localStorage.getItem(`cet6-reading-progress:${paper.id}`));
     $('loading').hidden = true;
     $('workspace').hidden = false;
-    selectQuestion(questions.some(question => question.number === savedNumber) ? savedNumber : 26);
+    selectQuestion(questions.some(question => question.number === savedNumber) ? savedNumber : 26, false);
     prefetchNeighbourPapers();
   } catch (error) {
+    if (request !== paperRequest) return;
     $('loading').hidden = true;
     $('load-error').hidden = false;
     $('load-error').textContent = `这套阅读暂时未能载入：${error.message}`;

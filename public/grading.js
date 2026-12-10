@@ -120,7 +120,7 @@ export function setupGrading(onRetry) {
       button.className = 'button';
       button.textContent = number;
       button.setAttribute('aria-label', `回听第 ${number} 题`);
-      button.addEventListener('click', () => onRetry(number));
+      button.addEventListener('click', () => onRetry(number, submitted[number - 1]));
       missedList.append(button);
     }
   }

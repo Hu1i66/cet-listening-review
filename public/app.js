@@ -1,4 +1,4 @@
-import {setupGrading} from './grading.js?v=20261209-14';
+import {setupGrading} from './grading.js?v=20261210-15';
 
 const $ = (id) => document.getElementById(id);
 const audio = $('audio');
@@ -31,13 +31,14 @@ const gradingPanel = $('grading');
 const workspace = document.querySelector('.workspace');
 const loadingPanel = $('loading-panel');
 let lastLoad = null;
-const grading = setupGrading(number => {
+let retryChoice = null;
+const grading = setupGrading((number, choice) => {
   const direction = number - current.number;
   withPageTransition(() => {
     setGradingOpen(false);
     setTranscriptOpen(false);
     $('grade-return').hidden = false;
-    selectQuestion(number);
+    selectQuestion(number, true, choice);
   }, {content: true, direction, layout: true});
   $('question-title').focus({preventScroll: true});
   document.querySelector('.question-top').scrollIntoView({block: 'nearest'});
@@ -601,17 +602,20 @@ function optionReview(letter) {
   };
 }
 function renderQuestionPreview() {
-  renderHighlightedEnglish($('question-stem'), current.stem || current.spokenQuestion || current.reviewNotes?.spoken || '', 'stem');
+  const blind = retryChoice && $('explanation').hidden;
+  const stem = current.stem || current.spokenQuestion || current.reviewNotes?.spoken || '';
+  if (blind) $('question-stem').textContent = stem;
+  else renderHighlightedEnglish($('question-stem'), stem, 'stem');
   const options = Object.entries(current.options || {}).map(([letter, text]) => {
     const item = node('li', '');
     const label = node('span', text, '');
-    renderHighlightedEnglish(label, text, 'option', letter);
+    if (!blind) renderHighlightedEnglish(label, text, 'option', letter);
     item.append(node('span', letter, 'option-letter'), label);
     return item;
   });
   $('question-options').replaceChildren(...options);
   const marks = questionWordHighlights();
-  $('word-legend').hidden = !marks.hasLocator && !marks.hasEquivalent;
+  $('word-legend').hidden = Boolean(blind) || (!marks.hasLocator && !marks.hasEquivalent);
   $('question-preview').hidden = !$('question-stem').textContent && options.length === 0;
 }
 function renderExplanation() {
@@ -679,7 +683,7 @@ function renderExplanation() {
     const title = node('div', '', 'option-detail-title');
     const optionText = node('span', '', 'option-text');
     renderHighlightedEnglish(optionText, current.options[letter], 'option', letter);
-    title.append(node('span', letter, 'option-letter'), optionText);
+    title.append(node('span', retryChoice === letter ? `你选的 ${letter}` : letter, 'option-letter'), optionText);
     head.append(title, node('span', review.verdict, `option-verdict${review.correct ? ' is-correct' : ''}`));
     const meaning = node('p', '', 'option-meaning');
     meaning.append(node('strong', '中文：'), document.createTextNode(review.translation));
@@ -726,7 +730,7 @@ function renderExplanation() {
     tabs.append(button);
   }
   options.append(tabs, detail);
-  showOption(current.answer);
+  showOption(retryChoice || current.answer);
 
   const confirm = node('details', '', 'confirm-question');
   const spoken = node('p');
@@ -736,7 +740,8 @@ function renderExplanation() {
   if (notes.stemZh) confirm.append(node('p', notes.stemZh));
   root.append(summary, evidence, options, confirm);
 }
-function selectQuestion(number, autoplay = true) {
+function selectQuestion(number, autoplay = true, choice = null) {
+  retryChoice = choice;
   audio.pause(); current = paper.questions.find(q => q.number === number) || paper.questions[0];
   document.querySelectorAll('.number').forEach(button => button.setAttribute('aria-current', String(Number(button.dataset.number) === current.number)));
   setNumberFocus(!document.querySelector('.number-focus.is-visible'));
@@ -747,7 +752,7 @@ function selectQuestion(number, autoplay = true) {
   $('previous').disabled = current.number === 1; $('next').disabled = current.number === paper.questions.length;
   setExplanationOpen(false);
   $('replay').disabled = !current.review; $('reveal').disabled = false; $('toggle').disabled = !current.review; $('progress').disabled = !current.review;
-  renderQuestionPreview(); renderExplanation(); save();
+  $('explanation').replaceChildren(); save();
   if (transcriptOpen) renderTranscript(); else { transcriptState = null; activeTranscriptLine = activeTranscriptWord = -1; }
   if (!current.review) { clip = null; message('该题的录音位置正在校对'); update(); }
   else if (autoplay) review();
@@ -979,7 +984,9 @@ $('reveal').addEventListener('click', () => {
   withPageTransition(() => setExplanationOpen($('explanation').hidden), {layout: true});
 });
 function setExplanationOpen(showing) {
+  if (showing && !$('explanation').childElementCount) renderExplanation();
   $('explanation').hidden = !showing;
+  if (current) renderQuestionPreview();
   $('question-options').hidden = showing && Boolean(current.reviewNotes);
   if (!showing) $('explanation').querySelector('details')?.removeAttribute('open');
   document.body.classList.toggle('review-open', showing);
