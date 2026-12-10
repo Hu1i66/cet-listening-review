@@ -2,13 +2,13 @@ import {preloadReadingReferences} from '../selection-translate.js?v=20261210-6';
 import {updateNextMissed} from '../missed-navigation.js?v=1';
 import {
   READING_TOTAL,
-  SECTION_POINTS,
+  SECTION_WEIGHTS,
   allowedLetters,
   parseReadingAnswers,
   readingAnswerError,
   scoreReading,
   sectionForNumber,
-} from './scoring.js?v=20261210-3';
+} from './scoring.js?v=20261210-4';
 
 const $ = id => document.getElementById(id);
 const node = (tag, text = '', className = '') => {
@@ -508,8 +508,8 @@ function renderScoreResult() {
   const breakdown = $('section-breakdown');
   breakdown.replaceChildren();
   for (const [section, result] of Object.entries(scoreResult.bySection)) {
-    const points = result.correct * SECTION_POINTS[section];
-    breakdown.append(node('span', `${section} ${result.correct}/${result.total} · ${points.toFixed(1)} 分`));
+    const weight = SECTION_WEIGHTS[section];
+    breakdown.append(node('span', `${section} ${result.correct}/${result.total} · 权重分 ${result.correct * weight}/${result.total * weight}`));
   }
   const missed = $('missed-questions');
   missed.replaceChildren();
@@ -586,9 +586,9 @@ function renderSectionRules() {
     node('span', '', 'section-rule'),
   );
   const [a, b, c] = sectionRules.children;
-  a.append(node('strong', 'A '), document.createTextNode(`26–35 · ${range(sectionA, 'A–O')} · 每题 3.55`));
-  b.append(node('strong', 'B '), document.createTextNode(`36–45 · ${range(sectionB, 'A–O')} · 每题 7.1`));
-  c.append(node('strong', 'C '), document.createTextNode(`46–55 · ${range(sectionC, 'A–D')} · 每题 14.2`));
+  a.append(node('strong', 'A '), document.createTextNode(`26–35 · ${range(sectionA, 'A–O')} · 每题 1 倍`));
+  b.append(node('strong', 'B '), document.createTextNode(`36–45 · ${range(sectionB, 'A–O')} · 每题 2 倍`));
+  c.append(node('strong', 'C '), document.createTextNode(`46–55 · ${range(sectionC, 'A–D')} · 每题 4 倍`));
 }
 
 function prefetchPaper(id) {

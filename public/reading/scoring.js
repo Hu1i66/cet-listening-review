@@ -4,13 +4,14 @@ export const SECTION_RANGES = {
   C: [46, 55],
 };
 
-export const SECTION_POINTS = {
-  A: 3.55,
-  B: 7.1,
-  C: 14.2,
+export const SECTION_WEIGHTS = {
+  A: 1,
+  B: 2,
+  C: 4,
 };
 
-export const READING_TOTAL = 248.5;
+export const READING_TOTAL = 249;
+const TOTAL_WEIGHT = 70;
 
 export function sectionForNumber(number) {
   return Object.entries(SECTION_RANGES)
@@ -45,7 +46,7 @@ export function readingAnswerError(questions, answers) {
 }
 
 export function scoreReading(questions, answers) {
-  let estimate = 0;
+  let earnedWeight = 0;
   const missed = [];
   const bySection = {
     A: {correct: 0, total: 0},
@@ -54,17 +55,16 @@ export function scoreReading(questions, answers) {
   };
   for (const [index, question] of questions.entries()) {
     const section = question.section || sectionForNumber(question.number);
-    const points = SECTION_POINTS[section] || 0;
     bySection[section].total += 1;
     if (answers[index] !== String(question.answer || '').toUpperCase()) {
       missed.push(question.number);
       continue;
     }
     bySection[section].correct += 1;
-    estimate += points;
+    earnedWeight += SECTION_WEIGHTS[section];
   }
   return {
-    estimate: Math.min(READING_TOTAL, Number(estimate.toFixed(1))),
+    estimate: Number((earnedWeight * READING_TOTAL / TOTAL_WEIGHT).toFixed(1)),
     missed,
     bySection,
   };

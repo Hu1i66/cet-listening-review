@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="../style.css?v=20261210-9">
   <link rel="stylesheet" href="../selection-translate.css?v=20261210-3">
   <link rel="stylesheet" href="reading.css?v=20261210-8">
-  <script type="module" src="app.js?v=20261210-14"></script>
+  <script type="module" src="app.js?v=20261210-15"></script>
   <script type="module" src="../selection-translate.js?v=20261210-6"></script>
 </head>
 <body>
@@ -119,7 +119,7 @@
         <div>
           <p class="eyebrow">READING SCORE</p>
           <h1 id="grading-title" tabindex="-1">六级阅读估分</h1>
-          <p>按 Section A 5%、Section B 10%、Section C 20% 折算到 248.5 分制。</p>
+          <p>三部分按 1、2、4 倍计分，权重分满分 70，按比例折算为 249 分制练习估分。正式成绩采用<a href="https://cet.neea.edu.cn/html1/folder/19081/5124-1.htm" target="_blank" rel="noopener">官方常模换算</a>。</p>
         </div>
         <button id="grade-close" class="button" type="button">返回阅读</button>
       </header>
@@ -129,9 +129,9 @@
           <input id="answer-input" type="text" placeholder="ABCDE FGHIJ KLMNO ABCDE ABCDE" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false">
           <p id="answer-feedback" class="field-feedback" aria-live="polite"></p>
           <div class="section-rules">
-            <span><strong>A</strong> 26–35 · A–O · 每题 3.55</span>
-            <span><strong>B</strong> 36–45 · 按本套段落范围 · 每题 7.1</span>
-            <span><strong>C</strong> 46–55 · A–D · 每题 14.2</span>
+            <span><strong>A</strong> 26–35 · A–O · 每题 1 倍</span>
+            <span><strong>B</strong> 36–45 · 按本套段落范围 · 每题 2 倍</span>
+            <span><strong>C</strong> 46–55 · A–D · 每题 4 倍</span>
           </div>
           <div id="score-grid" class="score-grid" aria-label="答案题号"></div>
           <button id="score-submit" class="button primary" type="submit" disabled>计算阅读分</button>
@@ -140,7 +140,7 @@
           <h2 id="score-result-title" tabindex="-1">练习结果</h2>
           <p id="score-empty" class="score-empty">输入完整答案后计算。</p>
           <div id="score-body" hidden>
-            <p class="score-number"><strong id="score-total"></strong><span> / 248.5</span></p>
+            <p class="score-number"><strong id="score-total"></strong><span> / 249</span></p>
             <p id="score-summary"></p>
             <div id="section-breakdown" class="section-breakdown"></div>
             <div id="missed-questions" class="missed-questions"></div>
