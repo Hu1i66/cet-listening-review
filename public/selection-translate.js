@@ -194,7 +194,13 @@ function selectedTextAndRect() {
     : range.commonAncestorContainer;
   if (node?.closest?.('input, textarea, select, [contenteditable="true"]')) return null;
   const rects = [...range.getClientRects()].filter(rect => rect.width && rect.height);
-  const rect = rects.at(-1) || range.getBoundingClientRect();
+  // A DOM Range is ordered by document position even for an upward drag.
+  const focus = document.createRange();
+  focus.setStart(selection.focusNode, selection.focusOffset);
+  focus.collapse(true);
+  const caret = focus.getBoundingClientRect();
+  const backward = selection.focusNode === range.startContainer && selection.focusOffset === range.startOffset;
+  const rect = caret.height ? caret : (backward ? rects[0] : rects.at(-1)) || range.getBoundingClientRect();
   if (!rect || (!rect.width && !rect.height)) return null;
   const context = first === last ? markedSentence(range, first, text) : '';
   const phrase = /\s/.test(text);
@@ -428,6 +434,10 @@ document.addEventListener('keydown', event => {
   if (event.key === 'Escape') hidePopover();
 });
 
-window.addEventListener('scroll', hidePopover, {passive: true});
+window.addEventListener('scroll', event => {
+  if (event.target instanceof Node && popover?.contains(event.target)) return;
+  clearTimeout(pendingTimer);
+  hidePopover();
+}, {capture: true, passive: true});
 window.addEventListener('resize', hidePopover, {passive: true});
 scheduleDictionaryPreload();
