@@ -159,6 +159,7 @@ function selectedTextAndRect() {
       && first.parentElement === last.parentElement) {
     const pieces = [];
     for (let paragraph = first; paragraph; paragraph = paragraph.nextElementSibling) {
+      if (!paragraph.matches('.passage-paragraph')) continue;
       const part = range.cloneRange();
       if (paragraph !== first) part.setStart(paragraph, 0);
       if (paragraph !== last) part.setEnd(paragraph, paragraph.childNodes.length);

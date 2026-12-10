@@ -1,0 +1,158 @@
+[
+  {
+    "number": 36,
+    "keys": [
+      "Most parents",
+      "realise the importance",
+      "don't do much"
+    ],
+    "clue": "this concern does not always carry through to practice",
+    "why": "找同时讲态度和行动的调查。83% 的家长认可教孩子理财的价值，However 后又举出缺乏信心、希望孩子自己学的家长，对应题干的转折。"
+  },
+  {
+    "number": 37,
+    "keys": [
+      "differ substantially",
+      "managing finance"
+    ],
+    "clue": "the difference between the shrewd saver and the more reckless spender",
+    "why": "题干把两类人合成了一个概括。看谁会因为月初花多了而为账单犯愁、谁会严格按计划还款，段末正把他们称为精明的储蓄者和冲动的花钱者。"
+  },
+  {
+    "number": 38,
+    "keys": [
+      "draw lessons",
+      "bad decisions on spending"
+    ],
+    "clue": "analyse and learn from any foolish spending decisions",
+    "why": "把 bad decisions 换成 foolish spending decisions，就能找到先发零用钱、再一起复盘花销的办法。题干问的动作是从花错的钱里学到经验。"
+  },
+  {
+    "number": 39,
+    "keys": [
+      "young British people",
+      "early enough"
+    ],
+    "clue": "for many young people in the UK, it's a matter of too little, too late",
+    "why": "先用 British 找 UK，再把 too little 和 too late 分别对上「学得少」和「学得晚」。提到千禧一代后悔学得晚的段落没有这组英国年轻人的双重判断。"
+  },
+  {
+    "number": 40,
+    "keys": [
+      "majority of adults",
+      "influenced the most",
+      "their parents"
+    ],
+    "clue": "Most adults believe their parents have had the biggest influence",
+    "why": "关注谁在评价谁。成年人回顾自己的用钱习惯，称父母影响最大；另一段讲研究者如何评价父母的示范作用，观点来源不同。"
+  },
+  {
+    "number": 41,
+    "keys": [
+      "apps",
+      "under 7",
+      "track pocket money spending"
+    ],
+    "clue": "pocket-money-tracking and payment apps",
+    "why": "under-sevens 在两段都出现，再看软件用来做什么。RoosterMoney 和 goHenry 帮孩子记现实中的零花钱，另一段的 Pigby's Fair 让玩家赚取虚拟货币。"
+  },
+  {
+    "number": 42,
+    "keys": [
+      "the age",
+      "manage finance responsibly",
+      "thereafter"
+    ],
+    "clue": "Adult money habits are typically set by the age of seven",
+    "why": "先找专家解释「多大开始学」的句子，再看其成年结果：到七岁时，成年后的用钱习惯通常已定型。题干的 thereafter 正在问这一前后关系。"
+  },
+  {
+    "number": 43,
+    "keys": [
+      "Most teachers",
+      "financial decisions",
+      "at a younger age"
+    ],
+    "clue": "children are now faced with financial decisions earlier",
+    "why": "用 teachers 区分调查对象。十位教师中有七位这样想，对应 Most；earlier 说明儿童如今更早面对财务决定。"
+  },
+  {
+    "number": 44,
+    "keys": [
+      "role models",
+      "money management habits"
+    ],
+    "clue": "modelled, discussed and demonstrated by parents",
+    "why": "从 role models 找表示示范动作的 modelled 和 demonstrated。孩子可独立支配的钱少，家长怎样处理、怎样讲解用钱的方法，会影响孩子养成的习惯。"
+  },
+  {
+    "number": 45,
+    "keys": [
+      "about 30%",
+      "participate in discussions",
+      "family finances"
+    ],
+    "clue": "Only a third of parents involve their children in discussions about their household finances",
+    "why": "把约三成换算成 a third，再核对他们做了什么：让孩子参与讨论家庭财务。后半句也有比例，统计的却是在学校接受理财教育的孩子。"
+  },
+  {
+    "number": 46,
+    "contrast": "A 质疑使用某工具本身的合法性，B 指控公司侵犯艺术家的知识产权，C 要全面停止用 AI 创作，D 要防止艺术家被迫依赖 AI。",
+    "clue": "without compensation or consent from the artists",
+    "why": "先看起诉书具体指控哪种行为：公司取用受版权保护的图像训练工具，既未付酬也未获同意，对应 B。A 把对这种用图方式的指控扩大为使用该工具本身违法。"
+  },
+  {
+    "number": 47,
+    "contrast": "A 预判知识产权法更难执行，B 预判投入创作的人减少，C 关注艺术家失去谋生手段，D 关注复制品在市场上泛滥。",
+    "clue": "eliminate 'artist' as a viable career path",
+    "why": "读律所引语中 if 后的预测：工具会取代艺术家，使这条职业道路难以为生，选 C。B 写的是愿意投入才华的人减少，原句说的是职业机会消失。"
+  },
+  {
+    "number": 48,
+    "contrast": "A 关注平台尚未封禁 AI 作品，B 关注生成工具走红，C 关注变形签名出现的频率，D 关注工具省去了创作所需的大量劳动。",
+    "clue": "sidestep the labor and art processes",
+    "why": "按 aside from 越过版权争议，在 but they have also been frustrated by 后找第二个原因：AI 绕过创作者必须经历的劳动，选 D。A 中的平台禁令是艺术家随后提出的应对措施。"
+  },
+  {
+    "number": 49,
+    "contrast": "A 看好工具创作高质量作品，B 把教师的用材权限类推给艺术家，C 支持 AI 在一定范围内免授权用图，D 希望数据集全部作品都适用该条款。",
+    "clue": "using the \"fair use\" clause as the basis",
+    "why": "沿支持者的回应读到 fair use，再接下段定义：该条款允许在限定用途下免经许可使用材料，对应 C。D 把支持援引条款扩大成要求整套数据一律适用。"
+  },
+  {
+    "number": 50,
+    "contrast": "A 预测条款会决定判决，B 猜测本案可能不适用，C 断言有些艺术家的作品不被涵盖，D 认为对条款的理解会随个案而异。",
+    "clue": "fair use applies differently to each case",
+    "why": "先读末段 However 后的作者判断：合理使用须逐案分析，选 D。C 看似呼应 all works，但作者说的是难以对整批作品作统一判断，未说哪些艺术家的作品被排除。"
+  },
+  {
+    "number": 51,
+    "contrast": "A 看供电对非洲经济的制约，B 看柴油机是否为主要电源，C 看财富分配，D 看人们能否接触电脑。",
+    "clue": "keeps a lid on the economic talents",
+    "why": "从 Agok 因停电停课的个例读到第二段，keeps a lid on 说现有供电压制人们发挥经济才能，继而限制非洲的经济发展，选 A。D 抓住电脑课这个细节，文章用它说明的是生计和经营受影响。"
+  },
+  {
+    "number": 52,
+    "contrast": "A 判断多数人的可靠供电需求是否得到满足，B 判断国家电网是否建成，C 看是否已释放经济潜力，D 看过去的建设目标是否为清洁可靠供电。",
+    "clue": "fewer than half of the people surveyed",
+    "why": "past 对应 Historically，调查中称国家电网供电可靠的人少于一半，对应 A。B 把供电可靠性不足换成了电网根本没建成。"
+  },
+  {
+    "number": 53,
+    "contrast": "A 主张用长期策略取代临时措施，B 主张用可持续政策加快经济增长，C 要重组国有发电公司，D 要迅速、大规模建设现代电网。",
+    "clue": "Deploying modern grid infrastructure with speed and at scale is essential",
+    "why": "找到和题干相同的 is essential，向前读主语，部署现代电网必须兼有速度和规模，正合 D。A 取自后半句，是这项建设要达到的目的。"
+  },
+  {
+    "number": 54,
+    "contrast": "A 说政府主抓建设一流基础设施，B 说政府借私营部门实现规模经济，C 说政府推出可持续商业模式，D 说政府正与私营企业合作。",
+    "clue": "embrace the private sector as partners",
+    "why": "定位 governments 作为主语的分句，partners 直接给出合作关系，选 D。B 容易被 at scale 误导，这里指扩大供电覆盖规模，未说规模经济带来成本优势。"
+  },
+  {
+    "number": 55,
+    "contrast": "A 看潜在商业收益，B 看是否已备足资金，C 看南非的示范效应，D 看政府是否向企业求助。",
+    "clue": "electrifying sub-Saharan Africa is a $350 billion opportunity",
+    "why": "在 private sector will come together 后看 After all 引出的理由：3500 亿美元的市场机会会吸引企业，选 A。B 将上一句的融资条件写成了企业已有足够资金。"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "number": 36,
+    "keys": [
+      "socially isolated",
+      "harmful",
+      "the elderly"
+    ],
+    "clue": "the harms of social isolation",
+    "why": "C 段把 socially isolated is harmful 压成名词短语，接着提到 rapidly ageing populations。D 段也谈隔离的危害，但它举的是囚禁、虐待等极端处境。"
+  },
+  {
+    "number": 37,
+    "keys": [
+      "artists",
+      "think and observe",
+      "their creation"
+    ],
+    "clue": "the reflection and observation necessary for that creative process",
+    "why": "H 段的 reflection 和 observation 对应艺术家思考、观察这两个动作，necessary 对应 a must。G 段描写创作者的性格，这里解释独处怎样帮助创作。"
+  },
+  {
+    "number": 38,
+    "keys": [
+      "forced to play",
+      "penalty",
+      "alone in a room"
+    ],
+    "clue": "Being there behind a locked door was a treat",
+    "why": "B 段里作家回忆童年，treat 对应独自在房间的快乐，下一句的 punishment 则是被叫去陪表亲玩。两种感受的对象刚好颠倒了通常的奖惩。"
+  },
+  {
+    "number": 39,
+    "keys": [
+      "for the first time",
+      "specific link",
+      "being unsociable"
+    ],
+    "clue": "creativity was linked specifically to unsociability",
+    "why": "I 段有首次发现的标志 the first to show。研究细分了害羞、回避和偏爱独处三种情况，题干的 specific 指创造力与第三种情况的联系。"
+  },
+  {
+    "number": 40,
+    "keys": [
+      "stay alone",
+      "plot our own course"
+    ],
+    "clue": "chart our own path or vision",
+    "why": "plot 和 chart 都有规划路线的意思。M 段先说人在群体里容易吸收他人的意见，再说想走自己的路就得愿意独处一段时间。"
+  },
+  {
+    "number": 41,
+    "keys": [
+      "prefer being alone",
+      "work lives and emotional health"
+    ],
+    "clue": "both our work lives and our emotional well-being",
+    "why": "E 段先把人群缩小到主动喜欢独处的人，再用 both 并列工作与情绪两方面的好处。这组并列比通篇反复出现的 alone 更容易定位。"
+  },
+  {
+    "number": 42,
+    "keys": [
+      "a few steady relationships",
+      "busy themselves socialising"
+    ],
+    "clue": "Nurturing a few solid relationships",
+    "why": "O 段的 solid 对应 steady，endless chatting 对应忙于社交。N 段也谈少而深的友谊，O 段则直接比较用心经营几段关系和不停找人聊天这两种做法。"
+  },
+  {
+    "number": 43,
+    "keys": [
+      "mind to wander freely",
+      "sharpening your focus"
+    ],
+    "clue": "Giving free rein to a wandering mind",
+    "why": "在 L 段找到 wandering mind，接着看 focus in the long term。题干要找的是允许自己走神能在长远提高专注力，K 段说的是旁人容易带来干扰。"
+  },
+  {
+    "number": 44,
+    "keys": [
+      "artists and scientists",
+      "less interested",
+      "hanging out"
+    ],
+    "clue": "their lesser interest in socialising",
+    "why": "先用两类研究对象 artists and scientists 找到 G 段，再核对特征，hanging out with others 在原文写作 socialising，lesser 保留了比较方向。"
+  },
+  {
+    "number": 45,
+    "keys": [
+      "Feist",
+      "knowing yourself",
+      "stay alone occasionally"
+    ],
+    "clue": "unless you have occasional solitude",
+    "why": "Feist 在好几段出现，N 段引语后的 self-aware 对应 knowing yourself。unless 引出的 occasional solitude 正好是审视自己想法和感受所需的条件。"
+  },
+  {
+    "number": 46,
+    "contrast": "A 说变革容易立即实施，B 看重有远见的领导，C 强调员工热情支持，D 说变革往往来自模拟学习。",
+    "clue": "a workforce that not only doesn't resist change, but embraces it",
+    "why": "用 successful change 找到 requires，读完后面的 workforce 和 embraces，变革需要员工主动拥护，选 C。B 借用前半句的 vision，却把必要条件换成了领导者的远见。"
+  },
+  {
+    "number": 47,
+    "contrast": "A 让员工看到可能实现的结果，B 帮他们摆脱旧模式，C 鼓励他们重新审视思维方式，D 激励他们接受新机会。",
+    "clue": "expose the workforce to what could be",
+    "why": "找 learning leaders must 后紧接的动作。让员工看到改变后可能是什么样，选 A。C 对应 which will enable them 后员工可能产生的反应，题目问的是领导先做什么。"
+  },
+  {
+    "number": 48,
+    "contrast": "A 评价培训改变实际行为的效果，B 比较培训和模拟在激发改变上的差别，C 说改变行为是培训目的，D 说培训能让管理者充分实现员工培养成效。",
+    "clue": "they are seldom effective at getting to the behavioral aspects",
+    "why": "用三种培训形式定位后读过 but，培训能讲清道理，却很少让员工改变行为，对应 A。C 说的是培训目的，原句评的是实际效果。"
+  },
+  {
+    "number": 49,
+    "contrast": "A 强调加速体验、节约时间，B 强调检视技能知识和学习过程，C 强调人人得到实践体验，D 强调在没有风险的环境中探索、试验和练习。",
+    "clue": "repeatedly apply new knowledge in unlimited, risk-free models",
+    "why": "fruitful 对应 productive，找到 is what makes 就往前读原因，可以无风险地探索、试验并反复应用，选 D。C 只留下实践体验，漏了能放心反复尝试的条件。"
+  },
+  {
+    "number": 50,
+    "contrast": "A 把模拟当游戏，B 及时把所学用到工作中，C 加深自身理解，D 加强和领导的联系。",
+    "clue": "immediately apply the learning from the experience",
+    "why": "greatest benefits 对应末段 maximize benefits，should 后面要求立刻把所学付诸实际，选 B。C 是前面说的模拟可能带来的收获，题目问的是参与者应采取的行动。"
+  },
+  {
+    "number": 51,
+    "contrast": "A 主张经济增长应可持续，B 强调增长关系到人类未来，C 主张政府把增长放首位，D 把增长当成政府表现指标。",
+    "clue": "aim for sustainability in our economic models",
+    "why": "首段 economic thinking is moving toward 对应 more recent thinking，后面明确把可持续性设为目标，选 A。B 容易被 vital to our future 吸引，但原句把这个评价给了可持续的经济。"
+  },
+  {
+    "number": 52,
+    "contrast": "A 说政府无法强加幸福，B 说幸福来自个人努力，C 说各人对幸福的理解不同，D 说幸福取决于可持续的经济增长。",
+    "clue": "people want different things",
+    "why": "在 critics 后连续读几个关于测量幸福的问句，段末说即使把幸福理解得很宽，人们想要的也各不相同，选 C。A 借用了下一段开头作者的让步。"
+  },
+  {
+    "number": 53,
+    "contrast": "A 要缩小贫富差距，B 要让民众用得上改善生活的资源，C 要改变社会行为以善用财富，D 要用先进技术改善生活。",
+    "clue": "access things that enable them to live well",
+    "why": "找 Julian Baggini 后的 Access is key，他主张让民众用得到生活所需资源，选 B。A 中缩小差距是段末 could help 引出的可能成效。"
+  },
+  {
+    "number": 54,
+    "contrast": "A 把 GDP 增长当作推行计划的前提，B 强调心理干预有益福祉，C 强调心理健康欠佳损害经济，D 强调政府优先发展经济。",
+    "clue": "As long as the economy is their priority",
+    "why": "题目问世卫为何用经济收益去说服政府，读 WHO 后紧接的一句，看受劝者最在意什么，选 D。C 说的是心理健康与经济的关系，漏掉了政府为何会被这套理由打动。"
+  },
+  {
+    "number": 55,
+    "contrast": "A 主张以繁荣为政府目标，B 主张政府以人为本，C 要求决策听取公民意见，D 把持续生产力列为首要目标。",
+    "clue": "view citizens as ends in themselves",
+    "why": "末句把公民本身视为目的，也就是把人的幸福放首位，选 B。D 的 productivity 出现在前一段，指的是政府优先考虑经济时关注的指标。"
+  }
+]

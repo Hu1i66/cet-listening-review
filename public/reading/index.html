@@ -7,9 +7,9 @@
   <title>六级阅读 · 定位复盘</title>
   <link rel="stylesheet" href="../style.css?v=20261210-9">
   <link rel="stylesheet" href="../selection-translate.css?v=20261210-3">
-  <link rel="stylesheet" href="reading.css?v=20261210-9">
-  <script type="module" src="app.js?v=20261210-16"></script>
-  <script type="module" src="../selection-translate.js?v=20261210-6"></script>
+  <link rel="stylesheet" href="reading.css?v=20261210-10">
+  <script type="module" src="app.js?v=20261210-17"></script>
+  <script type="module" src="../selection-translate.js?v=20261210-7"></script>
 </head>
 <body>
   <script id="reading-catalog-bootstrap" type="application/json"></script>
@@ -66,6 +66,7 @@
               <h2 id="section-title">阅读文章</h2>
             </div>
             <div class="passage-actions">
+              <button id="back-to-question" type="button" class="button compact-button passage-jump">回题目</button>
               <div class="font-controls" role="group" aria-label="调整阅读字号">
                 <button id="font-decrease" type="button" aria-label="缩小字号" title="缩小字号">A−</button>
                 <span id="font-scale" aria-live="polite">100%</span>
@@ -90,14 +91,30 @@
               <button id="next" type="button" aria-label="下一题" title="下一题">→</button>
             </div>
           </header>
+          <details id="study-overview" class="study-overview" hidden>
+            <summary>题干预览</summary>
+            <ol></ol>
+          </details>
           <p id="question-instruction" class="pane-instructions"></p>
           <p id="question-stem" class="reading-question-stem" lang="en"></p>
           <div id="question-options" class="reading-options" lang="en"></div>
+          <section id="route-contrast" class="route-contrast" hidden>
+            <strong>四项差在哪</strong><p></p>
+          </section>
+          <button id="read-passage" type="button" class="button compact-button passage-jump">去读原文</button>
           <div id="answer-cue" class="answer-cue">
             <strong>先自己定位</strong>
             <span>在原文中找题目关键词，再判断哪一句改变了选项之间的可能性。</span>
           </div>
           <section id="analysis" class="reading-analysis" hidden>
+            <section id="route-proof" class="route-proof" hidden>
+              <strong id="route-place"></strong>
+              <blockquote id="route-sentence" lang="en"></blockquote>
+              <button id="route-decide" type="button" class="button compact-button" hidden>核对我的判断</button>
+              <p id="route-why"></p>
+              <p id="route-verdict" class="cloze-verdict"></p>
+              <button id="route-more" type="button" class="button compact-button" aria-expanded="false">展开完整解析</button>
+            </section>
             <section id="cloze-review" class="cloze-review" aria-label="五分钟选词解析" hidden>
               <h3>五分钟选词</h3>
               <blockquote id="cloze-frame" lang="en"></blockquote>

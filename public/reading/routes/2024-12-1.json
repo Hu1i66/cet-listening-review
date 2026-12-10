@@ -1,0 +1,154 @@
+[
+  {
+    "number": 36,
+    "keys": [
+      "senior researcher",
+      "ignorance about native crops"
+    ],
+    "clue": "there is food ignorance",
+    "why": "先找把粮食安全和 ignorance 连在一起的研究者。Tortajada 接着说人们低估本土作物，正好解释题干里该消除哪种无知。"
+  },
+  {
+    "number": 37,
+    "keys": [
+      "a tiny number",
+      "thousands of crops"
+    ],
+    "clue": "provide two-thirds of the world's food supply",
+    "why": "把题干的数量对照换成数字找。四种作物供应全球三分之二的食物，人类却种过七千种，对应 tiny number、most 和 thousands。"
+  },
+  {
+    "number": 38,
+    "keys": [
+      "staple crops failed",
+      "women farmers",
+      "backyards"
+    ],
+    "clue": "to feed their families when the big crops failed",
+    "why": "用 backyards 找到尼日尔妇女，她们在主粮歉收时用院里的作物养家，正好对应题干的种植目的。另一段也写非洲女性种植作物，讲的是她们受罚。"
+  },
+  {
+    "number": 39,
+    "keys": [
+      "High-yielding crops",
+      "dominant position",
+      "green revolution"
+    ],
+    "clue": "high-yielding crops have dominated modern agriculture",
+    "why": "用 green revolution 锁定 20 世纪 60 年代，再看谁从那时起占主导。原文用动词 dominated，题干把它写成 occupied a dominant position。"
+  },
+  {
+    "number": 40,
+    "keys": [
+      "proved feasible",
+      "whether they would be marketable"
+    ],
+    "clue": "whether these crops would be marketable remained",
+    "why": "but 前说试验已证实作物在不同环境中种得活，后面追问它们能否卖出去。后半句的 marketable 最能区分其他谈市场的段落。"
+  },
+  {
+    "number": 41,
+    "keys": [
+      "yields of staple crops fall",
+      "adapt to eating"
+    ],
+    "clue": "have to get used to eating other crops",
+    "why": "先找主粮减产这个条件，再顺着教授的话找后果。get used to eating other crops 就是题干的 adapt to eating，指人们要改变吃什么。"
+  },
+  {
+    "number": 42,
+    "keys": [
+      "projected world population",
+      "without aggravating the climate"
+    ],
+    "clue": "Meeting this demand without contributing to climate change",
+    "why": "找到 2050 年预估人口后往下读，this demand 指上句说的增产养活更多人。下一句同时提出气候约束和紧迫性，补全题干的两个条件。"
+  },
+  {
+    "number": 43,
+    "keys": [
+      "Colonial rule",
+      "punishing Africans"
+    ],
+    "clue": "were actually punished for growing it",
+    "why": "抓住 punished 的对象，殖民者看不上这种不产油、难销售的作物，当地种班巴拉花生的妇女受罚。另一处非洲妇女种粮的故事里，她们是为家人备粮。"
+  },
+  {
+    "number": 44,
+    "keys": [
+      "endangered by global warming",
+      "bringing back"
+    ],
+    "clue": "boosts food security at a time warming climates threaten existing crops",
+    "why": "找气候变暖威胁现有作物，再看前面 boosts food security 的主语。正是恢复过去吃过的多种作物，题干把原文的背景挪到了句首。"
+  },
+  {
+    "number": 45,
+    "keys": [
+      "higher temperatures and CO₂ levels",
+      "nutritional composition"
+    ],
+    "clue": "on the nutritional make-up of alternative crops",
+    "why": "把 CO₂ 换成英文全称 carbon dioxide，配合 higher temperatures 找实验舱段落。研究测的是替代作物的营养构成，make-up 对应 composition。"
+  },
+  {
+    "number": 46,
+    "contrast": "A 说全然专注，B 说高度兴奋，C 说精神升华，D 说强烈好奇。",
+    "clue": "in a state of high arousal",
+    "why": "从观影时心率上升、紧张张望和突然跳起来理解 high arousal，对应 B 的高度兴奋。C 容易被 elevated 吸引，原文升高的是心率。"
+  },
+  {
+    "number": 47,
+    "contrast": "A 说练习克服现实中的恐惧，B 说从模拟恐怖中获乐，C 追溯到儿时捉迷藏，D 说逃离致命处境让人快乐。",
+    "clue": "experience negative emotions in a safe context",
+    "why": "找到 My research suggests，从 find pleasure 读到 safe context，合起来就是在安全的模拟情境中体验恐惧并获乐，选 B。D 把情境换成了真正危及生命的险境。"
+  },
+  {
+    "number": 48,
+    "contrast": "A 问怎样避免成为猎物，B 问怎样模拟追捕，C 问怎样避免酿成大错，D 问怎样把危险处境变安全。",
+    "clue": "how to avoid becoming prey",
+    "why": "捉迷藏的玩法在前一段，下一段的 gives the child crucial information 引出孩子学会了怎样躲开捕食者，选 A。B 复述的是游戏怎么演。"
+  },
+  {
+    "number": 49,
+    "contrast": "A 说想起生物防御机制，B 说想象自己进入危险世界，C 说体验并学会应对恐惧，D 说恐惧系统与想象力被激活。",
+    "clue": "play with negative emotions and develop coping strategies",
+    "why": "用 gratifying 找 pleasurable，紧跟 because 读到体验负面情绪、摸索应对方法，选 C。D 来自下一段，那里回答的是恐怖作品怎样起作用。"
+  },
+  {
+    "number": 50,
+    "contrast": "A 是感到与自己密切相关，B 是深感幸运，C 是如释重负，D 是感到自己能掌控局面。",
+    "clue": "a strong sense of mastery",
+    "why": "用 in one piece 对应题干的平安看完，再看紧跟的 mastery，指发现自己有能力挺过这次体验，选 D。C 的释然侧重紧张终于过去，少了能力这一层。"
+  },
+  {
+    "number": 51,
+    "contrast": "A 说美决定数字媒体的品味，B 说美的标准形成已久，C 说美带来新觉醒，D 说社交媒体界定美。",
+    "clue": "social media determines what is considered beautiful",
+    "why": "在首段找到 digital arena，读清是谁决定审美标准，社交媒体是主语，改写为被动语态就是 D。A 把决定者和被决定的一方倒过来了。"
+  },
+  {
+    "number": 52,
+    "contrast": "A 说女性一直承压，B 说女性受鼓励追求虚幻标准，C 说有人反抗强加给女性的标准，D 说媒体推崇素颜时尚女性。",
+    "clue": "the struggle goes against the underlying pressure",
+    "why": "跟着 physical world 看人们在反抗什么，他们想消除强加给女性的不现实审美压力，选 C。A 提到了压力，却漏掉这段的动作——人们正起来反抗。"
+  },
+  {
+    "number": 53,
+    "contrast": "A 说它是当下的新标准，B 预测 2050 年多数女性会追求它，C 说它在社交媒体上热议，D 说它体现终极美。",
+    "clue": "the Instagram face has become the new beauty ideal",
+    "why": "找到 Instagram face 所在句，Today 与 new beauty ideal 一起指向 A。B 借了上一段的 2050，但那个预测说的是 cyborg look。"
+  },
+  {
+    "number": 54,
+    "contrast": "A 是追求难以达到的完美，B 是设法从社交平台的玩法中获益，C 是用旁观者眼光评判自己的身体，D 是发图前用滤镜的人增加。",
+    "clue": "treat oneself as an object to be observed and valued",
+    "why": "紧跟 consequences of obsessive filtering 往后读，用户像旁观者一样审视、评判自己，选 C。D 与段首调查用词相似，调查说的是用滤镜的比例，没有交代人数增长。"
+  },
+  {
+    "number": 55,
+    "contrast": "A 主张普及整容手术，B 主张心理干预，C 主张严格限制社交时间，D 主张细查根源。",
+    "clue": "but mental health care",
+    "why": "题干点明文章结尾，直接找 the only thing that can fix it，转折后落在心理照护，选 B。C 借用了上半句的社交媒体使用时间，作者在此用它解释焦虑的来源。"
+  }
+]

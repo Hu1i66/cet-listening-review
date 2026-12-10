@@ -1,0 +1,160 @@
+[
+  {
+    "number": 36,
+    "keys": [
+      "FAO",
+      "all modes of transportation combined"
+    ],
+    "clue": "than all modes of transportation combined",
+    "why": "B 和 E 都比较畜牧业与交通。题干还指定结论出自 FAO，E 段介绍该组织的报告，随后用 The agency 转述了这个后来纠正的结论。"
+  },
+  {
+    "number": 37,
+    "keys": [
+      "per person",
+      "developing countries",
+      "much less"
+    ],
+    "clue": "meat consumption per person in these regions still lags",
+    "why": "K 段开头说发展中地区需求上升，转折词 But 后才比较人均消费。lags 表示仍落后于发达国家，比较对象和方向都对得上。"
+  },
+  {
+    "number": 38,
+    "keys": [
+      "worthy of praise",
+      "admitted its mistake"
+    ],
+    "clue": "To its credit, the FAO immediately owned up to its error",
+    "why": "To its credit 就是“值得称赞”，owned up to its error 就是“认错”。E 段也提到结论已获纠正，H 段才明确赞赏这个反应。"
+  },
+  {
+    "number": 39,
+    "keys": [
+      "Environmentalists",
+      "consume less meat",
+      "combat climate change"
+    ],
+    "clue": "urge the public to eat less meat",
+    "why": "A 段把 Environmentalists 展开写成倡导保护自然环境的人。人物之后紧接着就是对公众的劝告，urge 和 eat less 分别对应劝说和少吃肉。"
+  },
+  {
+    "number": 40,
+    "keys": [
+      "Americans",
+      "quit eating meat altogether",
+      "would be slight"
+    ],
+    "clue": "only 2.6 percent",
+    "why": "I 段有两组减排数字。altogether 对应彻底去掉动物蛋白，因此看 2.6%。后面的 0.5% 对应每周一天不吃肉。"
+  },
+  {
+    "number": 41,
+    "keys": [
+      "More than half",
+      "farmland",
+      "to graze on"
+    ],
+    "clue": "can only be utilized as grazing land for ruminant livestock",
+    "why": "M 段给出 70% 这个比例，符合 more than half。继续读 only，限定的是这些农业用地的用途，它们可供牛羊等反刍牲畜放牧。"
+  },
+  {
+    "number": 42,
+    "keys": [
+      "allegation",
+      "largest portion",
+      "bad reputation"
+    ],
+    "clue": "meat's negative reputation centers on the assertion",
+    "why": "D 段先提声誉受损，再交代缘由，有人声称畜牧业是全球最大排放源。assertion 对应 allegation，这一句是在追溯坏名声的来源。"
+  },
+  {
+    "number": 43,
+    "keys": [
+      "Raising farm animals",
+      "easier",
+      "nutritional needs"
+    ],
+    "clue": "make it harder to meet people's nutritional requirements",
+    "why": "L 段从反面说，移除畜牧业，人们的营养需求就更难满足。题干同时反转了做法和结果，把“移除、更难”改成“饲养、更容易”。"
+  },
+  {
+    "number": 44,
+    "keys": [
+      "giving up meat",
+      "cure-all",
+      "environmental problem"
+    ],
+    "clue": "not the environmental panacea",
+    "why": "用比反复出现的 meat 更有区分度的 cure-all 找比喻。C 段的 panacea 就是“万灵药”，前面的 not 对应作者对戒肉能包治环境问题的怀疑。"
+  },
+  {
+    "number": 45,
+    "keys": [
+      "technology and management",
+      "past decades",
+      "increased efficiency"
+    ],
+    "clue": "more efficient and less greenhouse gas-intensive",
+    "why": "J 段用过去 70 年对上 past decades，再给出两个并列结果，生产效率提高、单位生产的温室气体排放降低。两项都来自美国畜牧业的技术和管理变化。"
+  },
+  {
+    "number": 46,
+    "contrast": "A 怕势利者评判自己，B 怕遇上爱挑错的经理，C 关注员工常受苛待，D 担心求职困难。",
+    "clue": "ready to judge us ruthlessly and swiftly",
+    "why": "首段 apart from money 的对应处是心理层面的恐惧，下一段 We worry because 才解释原因，人们怕别人迅速而苛刻地给自己下判断，选 A。C 也很负面，却换成了员工在工作中的待遇。"
+  },
+  {
+    "number": 47,
+    "contrast": "A 说他们打探人的过去，B 说他们对人轻易下定论，C 说他们以职业评价人，D 说他们把人放进社会背景中衡量。",
+    "clue": "what you do for a living",
+    "why": "用 today’s 找 Nowadays，紧接的 one thing only 指向谋生职业，选 C。B 对应上一句给所有势利者下的总定义，没回答今天的人特别看重什么。"
+  },
+  {
+    "number": 48,
+    "contrast": "A 谈贪婪受到谴责，B 看重物品带来的舒适，C 说富人对这些人心存怜悯，D 把动机归于渴求社会认可。",
+    "clue": "a hunger for the respect and esteem",
+    "why": "顺着 fancy cars 和 houses 找到作者解释动机的 It has to do with，hunger 指向尊重和认可，选 D。C 借用了末句的 pity，却把作者的劝告写成富人的实际反应。"
+  },
+  {
+    "number": 49,
+    "contrast": "A 指已经有名有钱者，B 指思想刻板者，C 指聪明且富有想象力者，D 指优秀品质尚未显露者。",
+    "clue": "the already acclaimed and already successful",
+    "why": "题干问的是势利者的判断，找 For snobs，再看两次 already，描述的是已成名、已成功的人，对应 A。D 的品质尚未显露者正是势利者容易忽视的人。"
+  },
+  {
+    "number": 50,
+    "contrast": "A 否认人有优劣，B 主张善待并主动了解相遇的人，C 说人的优劣会出乎意料地变化，D 主张按个性特征评判人。",
+    "clue": "our ultimate duty remains to be kind, good, curious and imaginative",
+    "why": "读末段表示应尽责任的 duty，后面要求对遇到的人保持善意和好奇，选 B。C 借了 unexpected，却把优秀品质可能出现在意想不到的人身上改成了品质会变化。"
+  },
+  {
+    "number": 51,
+    "contrast": "A、B 都指薪酬差距缩小，分歧是慢还是快。C 指差距开始拉大，D 指差距依然很大。",
+    "clue": "they began to catch up—fast",
+    "why": "先用 1980s 定住年代，再看 fast 和每年缩小约一个百分点，选 B。D 对应下段提到的后来状况，A 则改慢了当时的速度。"
+  },
+  {
+    "number": 52,
+    "contrast": "A 说薪酬平等进程倒退，B 说工资差距缩小得明显更慢，C 说产后返岗趋势由此开始，D 说薪酬差距引发更多关注。",
+    "clue": "the rate of gender wage convergence fell",
+    "why": "在 After family leave was introduced 后看 fell 的主语。下降的是缩小差距的速度，每年仍缩小 0.03 个百分点，选 B。A 的“倒退”在文中对应后来的疫情时期。"
+  },
+  {
+    "number": 53,
+    "contrast": "A 归因于缺乏进取心，B 说女性主动放弃加薪升职机会，C 归因于家庭照护耗费时间精力，D 归因于政府和企业支持不足。",
+    "clue": "women take on more of the unpaid labor at home",
+    "why": "partly 对应 Part of this is because，家务挤占工作时间和发展事业的精力，选 C。B 看似呼应下文的升职加薪，但 are passed over 是女性在分配机会时被略过，和主动放弃方向相反。"
+  },
+  {
+    "number": 54,
+    "contrast": "A 看可控问题是否解决，B 看政企是否合作，C 看性别偏见是否彻底消失，D 看上世纪八十年代的趋势是否持续。",
+    "clue": "if the 1980s trend continued",
+    "why": "先分清谁在说话。The study 后的 if 给出条件，按八十年代的速度持续缩小差距，如今就能实现同酬，选 D。C 的 bias 出现在下一段作者自己提出的假设中。"
+  },
+  {
+    "number": 55,
+    "contrast": "A 归因于忽视职场偏见，B 归因于生育和照顾孩子，C 归因于缺乏强制产育假，D 归因于处理生理问题的资源不足。",
+    "clue": "bear children and take care of them in the early weeks",
+    "why": "in the final analysis 提示读末段结论，作者认为分娩和早期照护使女性需要中断工作，对应 B。句尾 whether or not 说明即使有强制休假，照护需要也仍然存在，排除 C。"
+  }
+]

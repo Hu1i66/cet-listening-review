@@ -1,5 +1,6 @@
+import {findEvidence, markPhrases, matchLabel, renderOverview, renderRouteProof} from './study-route.js?v=1';
 import {clozeVocabulary} from './cloze-vocabulary.js?v=1';
-import {preloadReadingReferences} from '../selection-translate.js?v=20261210-6';
+import {preloadReadingReferences} from '../selection-translate.js?v=20261210-7';
 import {updateNextMissed} from '../missed-navigation.js?v=1';
 import {
   READING_TOTAL,
@@ -32,6 +33,7 @@ let current = null;
 let currentSection = '';
 let activeArticleKey = '';
 let analysisOpen = false;
+let decisionOpen = false;
 let submittedAnswers = '';
 let fontScaleIndex = 2;
 
@@ -292,7 +294,8 @@ function articleKey(article, index) {
 
 function scrollToMark() {
   requestAnimationFrame(() => {
-    $('passage-content').querySelector('.is-judgment, .is-locator')?.scrollIntoView({
+    const content = $('passage-content');
+    (content.querySelector('.is-judgment') || content.querySelector('.is-locator'))?.scrollIntoView({
       behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
       block: 'center',
     });
@@ -319,13 +322,16 @@ function renderPassage() {
       if (!text) continue;
       const paragraph = node('p', '', 'passage-paragraph');
       const label = paragraphLabel(rawParagraph);
-      if (label) paragraph.append(node('span', label, 'paragraph-label'));
+      if (label) paragraph.append(currentSection === 'B'
+        ? matchLabel(paragraph, label, questions) : node('span', label, 'paragraph-label'));
       const shouldMark = currentSection === 'A'
         || !markedArticle
         || item === markedArticle
         || item?.id === markedArticle?.id;
-      if (shouldMark && analysisOpen) {
-        appendSentenceMarks(paragraph, text, current);
+      if (shouldMark && analysisOpen && (currentSection !== 'B' || label === current.answer)) {
+        const evidence = current.routeEvidence;
+        appendSentenceMarks(paragraph, text, evidence
+          ? {locatingSentence: evidence.sentence, judgmentSentence: current.route.clue} : current);
       } else if (currentSection === 'A') {
         renderBlankMarkers(paragraph, text);
       } else {
@@ -335,7 +341,7 @@ function renderPassage() {
     }
     container.append(articleNode);
   }
-  if (analysisOpen && (currentSection !== 'A' || matchMedia('(min-width: 761px)').matches)) scrollToMark();
+  if (analysisOpen && matchMedia('(min-width: 761px)').matches) scrollToMark();
 }
 
 function renderOptions() {
@@ -426,13 +432,51 @@ async function loadClozeNotes(data) {
   }
 }
 
+async function loadStudyRoutes(data) {
+  try {
+    const response = await fetch(`routes/${encodeURIComponent(data.id)}.json?v=1`);
+    if (!response.ok) return;
+    const notes = await response.json();
+    if (paper !== data) return;
+    for (const note of notes) {
+      const q = data.questions.find(item => item.number === note.number);
+      if (!q || q.section === 'A') continue;
+      q.route = note;
+      const paragraphs = q.section === 'B' ? data.sections.B.paragraphs
+        : data.sections.C.articles[q.articleIndex - 1].paragraphs;
+      q.routeEvidence = findEvidence(q, paragraphs);
+    }
+    if (currentSection !== 'A') {
+      renderStudyPreview();
+      if (analysisOpen) renderAnalysis();
+    }
+  } catch (error) {
+    console.warn('逐题阅读提示未载入', error);
+  }
+}
+
+function renderStudyPreview() {
+  renderOverview(paper, current, selectQuestion);
+  if (currentSection === 'B') markPhrases($('question-stem'), current.stem, current.route?.keys);
+  const contrast = $('route-contrast');
+  contrast.hidden = !current.route?.contrast;
+  if (!contrast.hidden) contrast.querySelector('p').textContent = current.route.contrast;
+}
+
+function renderEvidence() {
+  const fallback = currentSection === 'C' ? {label: '原文', sentence: current.locatingSentence} : null;
+  renderRouteProof(current, analysisOpen && (current.routeEvidence || fallback), submittedAnswers, decisionOpen);
+}
+
 function renderAnalysis() {
   $('analysis').hidden = !analysisOpen;
   renderClozeReview();
+  renderEvidence();
+  if (analysisOpen) $('study-overview').open = false;
   document.body.classList.toggle('is-analyzing', analysisOpen && $('grading').hidden);
   $('analysis-toggle').setAttribute('aria-expanded', String(analysisOpen));
   $('analysis-toggle').textContent = analysisOpen ? '收起解析'
-    : currentSection === 'A' ? '看选词解析' : '看定位与解析';
+    : currentSection === 'A' ? '看选词解析' : currentSection === 'B' ? '看匹配依据' : '看定位句';
   $('answer-cue').hidden = analysisOpen;
   if (!analysisOpen) {
     $('clear-marks').hidden = true;
@@ -481,10 +525,11 @@ function renderQuestion() {
   currentSection = current.section;
   const meta = sectionMeta[currentSection];
   const cloze = currentSection === 'A';
-  $('answer-cue').querySelector('strong').textContent = cloze ? '五分钟怎么分' : '先自己定位';
+  $('answer-cue').querySelector('strong').textContent = cloze ? '五分钟怎么分' : currentSection === 'B' ? '从第一段往下读' : '带着选项差别回原文';
   $('answer-cue').querySelector('span').textContent = cloze
     ? '前 40 秒给词库粗分词性；接着用 3 分钟填有把握的空；最后 80 秒划掉确定用过的词。两个候选都陌生，先记字母跳过。'
-    : '在原文中找题目关键词，再判断哪一句改变了选项之间的可能性。';
+    : currentSection === 'B' ? '先记每条陈述划线的词。碰到相似信息，想好题号，再点段首字母核对。'
+    : '先找题干问的对象，再核对原句中的动作、范围或态度。找到依据后点「看定位句」，想好选哪项再核对。';
   $('section-kicker').textContent = `${currentSection} / ${meta.title} / ${meta.weight}`;
   $('section-title').textContent = sectionData(currentSection)?.title || meta.title;
   $('section-instructions').textContent = sectionData(currentSection)?.instructions || '';
@@ -495,9 +540,12 @@ function renderQuestion() {
   renderBlankMarkers($('question-stem'), current.stem);
   $('previous').disabled = current.number <= 26;
   $('next').disabled = current.number >= 55;
-  $('clear-marks').hidden = !analysisOpen;
   analysisOpen = false;
+  decisionOpen = false;
+  $('read-passage').hidden = cloze;
+  $('back-to-question').hidden = cloze;
   renderOptions();
+  renderStudyPreview();
   renderQuestionGrid();
   renderAnalysis();
   saveProgress();
@@ -695,6 +743,7 @@ async function loadPaper(id) {
     $('workspace').hidden = false;
     selectQuestion(questions.some(question => question.number === savedNumber) ? savedNumber : 26, false);
     loadClozeNotes(data);
+    loadStudyRoutes(data);
     prefetchNeighbourPapers();
   } catch (error) {
     if (request !== paperRequest) return;
@@ -722,7 +771,10 @@ function setupInput() {
     saveScoreDraft();
     renderScoreDraft();
     renderScoreResult();
-    if (analysisOpen && currentSection === 'A') renderClozeReview();
+    if (analysisOpen) {
+      if (currentSection === 'A') renderClozeReview();
+      else renderEvidence();
+    }
     $('score-result-title').focus();
   });
 }
@@ -764,6 +816,25 @@ async function boot() {
   }
 }
 
+$('route-decide').addEventListener('click', () => {
+  decisionOpen = true;
+  renderEvidence();
+  $('route-verdict').setAttribute('tabindex', '-1');
+  $('route-verdict').focus({preventScroll: true});
+});
+$('read-passage').addEventListener('click', () => {
+  $('study-overview').open = false;
+  $('section-title').scrollIntoView({block: 'start'});
+});
+$('back-to-question').addEventListener('click', () => {
+  $('question-title').focus({preventScroll: true});
+  $('question-title').scrollIntoView({block: 'start'});
+});
+$('route-more').addEventListener('click', () => {
+  const compact = $('analysis').classList.toggle('route-compact');
+  $('route-more').setAttribute('aria-expanded', String(!compact));
+  $('route-more').textContent = compact ? '展开完整解析' : '收起完整解析';
+});
 $('cloze-more').addEventListener('click', () => {
   const compact = $('analysis').classList.toggle('cloze-compact');
   $('cloze-more').setAttribute('aria-expanded', String(!compact));
@@ -771,6 +842,7 @@ $('cloze-more').addEventListener('click', () => {
 });
 $('analysis-toggle').addEventListener('click', () => {
   analysisOpen = !analysisOpen;
+  decisionOpen = false;
   renderAnalysis();
 });
 $('clear-marks').addEventListener('click', () => {
