@@ -1,11 +1,13 @@
-const MAX_SELECTION_LENGTH = 80;
-const MAX_SELECTION_WORDS = 12;
-const CACHE_KEY = 'cet-selection-translation-v1';
+import {translateSentence} from './sentence-translation.js?v=1';
+
+const MAX_SELECTION_LENGTH = 4000;
+const CACHE_KEY = 'cet-selection-translation-v2';
 const DICTIONARY_URL = '/dictionary/cet-site.json?v=20261210-1';
 
 let popover = null;
 let activeRequest = null;
 let pendingTimer = 0;
+let dragging = false;
 let currentText = '';
 let suppressHideUntil = 0;
 let lastRect = null;
@@ -99,24 +101,67 @@ function buildPopover() {
   return popover;
 }
 
-function cleanSelectedText(value) {
-  const text = String(value || '')
-    .replace(/\s+/g, ' ')
-    .replace(/^[\s"'“”‘’()[\]{}<>.,;:!?]+|[\s"'“”‘’()[\]{}<>.,;:!?]+$/g, '')
-    .trim();
-  if (!text || text.length > MAX_SELECTION_LENGTH) return '';
-  if (text.split(' ').length > MAX_SELECTION_WORDS) return '';
-  const latin = (text.match(/[A-Za-z]/g) || []).length;
-  if (latin < 2 || latin / text.length < 0.55) return '';
-  return text;
+const readingReferences = new Map();
+export function preloadReadingReferences(id) {
+  if (readingReferences.has(id)) return;
+  readingReferences.set(id, {});
+  fetch(`../dictionary/reading/${encodeURIComponent(id)}.json?v=1`)
+    .then(response => response.ok ? response.json() : {})
+    .then(entries => readingReferences.set(id, entries))
+    .catch(() => readingReferences.delete(id));
+}
+
+function referenceTranslation(text) {
+  const entries = readingReferences.get(document.getElementById('set')?.value);
+  if (!entries) return null;
+  const paragraphs = text.split('\n').map(line => Object.hasOwn(entries, line) ? line : line + '.');
+  if (!paragraphs.every(p => Object.hasOwn(entries, p))) return null;
+  return {query: text, translation: paragraphs.map(p => entries[p]).join('\n'), source: 'reference'};
 }
 
 function selectedTextAndRect() {
   const selection = window.getSelection();
-  if (!selection || selection.isCollapsed || selection.rangeCount === 0) return null;
-  const text = cleanSelectedText(selection.toString());
-  if (!text) return null;
-  const range = selection.getRangeAt(0);
+  if (!selection || selection.isCollapsed || !selection.rangeCount) return null;
+  const range = selection.getRangeAt(0).cloneRange();
+  const blockOf = node => (node.nodeType === Node.TEXT_NODE ? node.parentElement : node)
+    ?.closest('p, li, blockquote, .transcript-line, .reading-option, .review-row');
+  if (popover?.contains(range.startContainer) || popover?.contains(range.endContainer)) return null;
+  const first = blockOf(range.startContainer);
+  const last = blockOf(range.endContainer);
+  let text = selection.toString().trim();
+  if (first?.classList.contains('passage-paragraph') && last?.classList.contains('passage-paragraph')
+      && first.parentElement === last.parentElement) {
+    const pieces = [];
+    for (let paragraph = first; paragraph; paragraph = paragraph.nextElementSibling) {
+      const part = range.cloneRange();
+      if (paragraph !== first) part.setStart(paragraph, 0);
+      if (paragraph !== last) part.setEnd(paragraph, paragraph.childNodes.length);
+      const fragment = part.cloneContents();
+      fragment.querySelectorAll('.paragraph-label').forEach(label => label.remove());
+      pieces.push(fragment.textContent);
+      if (paragraph === last) break;
+    }
+    text = pieces.join('\n').trim();
+  }
+  if (first && last) {
+    const prefix = range.cloneRange();
+    prefix.selectNodeContents(first);
+    prefix.setEnd(range.startContainer, range.startOffset);
+    const suffix = range.cloneRange();
+    suffix.selectNodeContents(last);
+    suffix.setStart(range.endContainer, range.endOffset);
+    if (first !== last || /\s/.test(text)) {
+      if (/[A-Za-z]$/.test(prefix.toString()) && /^[A-Za-z]/.test(range.toString())) {
+        text = text.replace(/^[A-Za-z’'-]+[.,;:!?“”"'’)]*\s*/, '');
+      }
+      if (/^[A-Za-z]/.test(suffix.toString()) && /[A-Za-z]$/.test(range.toString())) {
+        text = text.replace(/\s*[A-Za-z’'-]+$/, '');
+      }
+    }
+  }
+  text = text.split(/\n+/).map(line => line.trim().replace(/\s+/g, ' ')).filter(Boolean).join('\n');
+  if (!/[A-Za-z]/.test(text) || (text.match(/[A-Za-z]/g) || []).length / text.length < 0.45) return null;
+  if (/^[\s"'“‘(]*[A-Za-z]+[.,;:!?”’)"']*$/.test(text)) text = text.replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, '');
   const node = range.commonAncestorContainer.nodeType === Node.TEXT_NODE
     ? range.commonAncestorContainer.parentElement
     : range.commonAncestorContainer;
@@ -169,7 +214,9 @@ function setResult(data) {
     list.append(item);
   }
   list.hidden = extra.length === 0;
-  popover.querySelector('.selection-translate-meta').textContent = data.source === 'local'
+  popover.querySelector('.selection-translate-meta').textContent = data.source === 'reference' ? '真题段落对照 · 懒笔记'
+    : data.source === 'google' ? 'Google 机器翻译'
+    : data.source === 'local'
     ? '本地 CET 词库'
     : data.source === 'youdao' ? '有道词典'
       : data.source === 'mymemory' ? 'MyMemory 机器翻译' : '';
@@ -187,16 +234,6 @@ function setError(message = '暂时无法翻译，请稍后重试') {
   placePopover(lastRect);
 }
 
-async function directFallbackTranslation(text, signal) {
-  const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=en%7Czh-CN`;
-  const response = await fetch(url, {signal, headers: {Accept: 'application/json'}});
-  if (!response.ok) throw new Error(`Translation fallback ${response.status}`);
-  const data = await response.json();
-  const translation = String(data?.responseData?.translatedText || '').trim();
-  if (!translation) throw new Error('Translation fallback returned no result');
-  return {query: text, translation, definitions: [translation], source: 'mymemory'};
-}
-
 async function fetchTranslation(text) {
   activeRequest?.abort();
   activeRequest = new AbortController();
@@ -206,27 +243,28 @@ async function fetchTranslation(text) {
       signal,
       headers: {Accept: 'application/json'},
     });
-    if (!response.ok) throw new Error(`Translation ${response.status}`);
-    const data = await response.json();
+    let data;
+    if (response.status === 404 || (response.ok && !response.headers.get('content-type')?.includes('application/json'))) {
+      data = await translateSentence(text, signal);
+    } else {
+      if (!response.ok) throw new Error(`Translation ${response.status}`);
+      data = await response.json();
+    }
     cacheTranslation(text, data);
     if (text === currentText) setResult(data);
   } catch (error) {
     if (error.name === 'AbortError') return;
-    try {
-      const data = await directFallbackTranslation(text, signal);
-      cacheTranslation(text, data);
-      if (text === currentText) setResult(data);
-    } catch (fallbackError) {
-      if (fallbackError.name !== 'AbortError' && text === currentText) setError();
-    }
+    if (text === currentText) setError();
   }
 }
 
 function showTranslation({text, rect}) {
   buildPopover();
   lastRect = rect;
+  activeRequest?.abort();
   currentText = text;
   popover.querySelector('.selection-translate-query strong').textContent = text;
+  popover.scrollTop = 0;
   const phonetic = popover.querySelector('.selection-translate-query span');
   phonetic.textContent = '';
   phonetic.hidden = true;
@@ -236,10 +274,13 @@ function showTranslation({text, rect}) {
   popover.querySelector('.selection-translate-definitions').hidden = true;
   popover.querySelector('.selection-translate-meta').textContent = '';
   placePopover(rect);
-  const cached = translationCache.get(text);
-  const local = cached || localTranslation(text);
+  popover.classList.toggle('is-passage', text.length > 80);
+  if (text.length > MAX_SELECTION_LENGTH) {
+    setError('每次最多翻译 4000 个字符，请缩短选区。');
+    return;
+  }
+  const local = referenceTranslation(text) || translationCache.get(text) || localTranslation(text);
   if (local) {
-    cacheTranslation(text, local);
     setResult(local);
   } else {
     fetchTranslation(text);
@@ -277,14 +318,18 @@ document.addEventListener('pointerdown', event => {
     suppressHideUntil = performance.now() + 800;
     return;
   }
+  dragging = event.pointerType === 'mouse';
+  window.clearTimeout(pendingTimer);
   hidePopover();
 }, true);
 
+document.addEventListener('pointercancel', () => { dragging = false; });
 document.addEventListener('pointerup', event => {
+  dragging = false;
   if (!popover?.contains(event.target)) scheduleSelectionCheck(16);
 }, true);
 
-document.addEventListener('selectionchange', () => scheduleSelectionCheck(80));
+document.addEventListener('selectionchange', () => { if (!dragging) scheduleSelectionCheck(40); });
 
 document.addEventListener('keyup', event => {
   if (event.shiftKey || event.key.startsWith('Arrow')) scheduleSelectionCheck(80);

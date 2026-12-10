@@ -26,7 +26,7 @@ function jsonReply(value, status = 200, maxAge = 0) {
 
 function cleanDictionaryText(value) {
   if (Array.isArray(value)) return value.map(cleanDictionaryText).filter(Boolean).join(' ');
-  if (value && typeof value === 'object') return cleanDictionaryText(value.i ?? value);
+  if (value && typeof value === 'object') return cleanDictionaryText(value.i ?? '');
   return String(value || '')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/gi, ' ')
@@ -69,26 +69,8 @@ async function translateWord(query) {
     };
   })();
 
-  const fallback = (async () => {
-    const response = await fetch(
-      `https://api.mymemory.translated.net/get?q=${encodeURIComponent(query)}&langpair=en%7Czh-CN`,
-      {
-      headers: {Accept: 'application/json', 'User-Agent': 'Mozilla/5.0'},
-      signal: AbortSignal.timeout(9000),
-      cf: {cacheEverything: true, cacheTtl: 86400},
-      },
-    );
-    if (!response.ok) throw new Error(`Fallback translation returned ${response.status}`);
-    const data = await response.json();
-    const translation = cleanDictionaryText(data?.responseData?.translatedText);
-    if (!translation) throw new Error('Fallback translation returned no result');
-    return {
-      query,
-      translation,
-      definitions: [translation],
-      source: 'mymemory',
-    };
-  })();
+  const fallback = memoryTranslation(query, AbortSignal.timeout(7000))
+    .then(translation => ({query, translation, source: 'mymemory'}));
 
   try {
     return await Promise.any([youdao, fallback]);
@@ -106,13 +88,14 @@ export default {
     const {pathname, searchParams} = requestUrl;
     if (pathname === '/api/translate') {
       const query = String(searchParams.get('q') || '').replace(/\s+/g, ' ').trim();
-      if (!query || query.length > 80 || !/^[A-Za-z0-9'’\-\s.,;:!?()[\]{}&/]+$/.test(query)
-        || (query.match(/[A-Za-z]/g) || []).length < 2) {
-        return jsonReply({error: '请选择有效的英文词或短语。'}, 400);
+      if (query.length > 4000 || !/[a-z]/i.test(query) || /[\x00-\x1f]/.test(query)) {
+        return jsonReply({error: '请选择 4000 个字符以内的英文原文。'}, 400);
       }
       if (request.method === 'HEAD') return jsonReply({query}, 200, 86400);
       try {
-        return jsonReply(await translateWord(query), 200, 86400);
+        const dictionaryQuery = /^[a-z]+(?:['’-][a-z]+)*$/i.test(query);
+        const result = dictionaryQuery ? await translateWord(query) : await translateSentence(query);
+        return jsonReply(result, 200, 86400);
       } catch (error) {
         console.error('Selection translation failed', error.message);
         return jsonReply({error: '翻译暂时不可用，请稍后重试。'}, 502);

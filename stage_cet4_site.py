@@ -34,6 +34,7 @@ def stage(destination):
         'missed-navigation.js',
         'selection-translate.css',
         'selection-translate.js',
+        'sentence-translation.js',
     ):
         shutil.copyfile(ROOT / 'public' / name, web / name)
     shutil.copyfile(ROOT / 'online-text.js', web / 'online-text.js')
