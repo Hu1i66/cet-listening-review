@@ -25,6 +25,12 @@ button:disabled { opacity: .42; cursor: default; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 750; white-space: nowrap; }
 .mark { display: grid; place-items: center; width: 35px; height: 35px; border-radius: 10px; color: white; background: var(--blue); }
 .mark svg { width: 19px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.practice-nav { display: inline-flex; align-items: center; gap: 3px; width: max-content; }
+.practice-nav a { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 12px; min-height: 40px; border-radius: 8px; font-weight: 650; color: var(--muted); text-decoration: none; transition: color .15s, background .15s; }
+.practice-nav svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.practice-nav a:hover { background: #f3f5fa; }
+.practice-nav a[aria-current="page"] { background: #eaf0ff; color: var(--blue); }
+@media (max-width: 420px) { .practice-nav a { padding-inline: 7px; } }
 .level-switch { position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(2, 1fr); flex: none; margin-left: auto; padding: 3px; border: 1px solid var(--line); border-radius: 11px; background: var(--bg); }
 .level-switch::before { content: ""; position: absolute; z-index: -1; inset: 3px auto 3px 3px; width: calc((100% - 6px) / 2); border-radius: 8px; background: #fff; box-shadow: 0 1px 3px #18253d22; transition: transform .24s cubic-bezier(.22,.78,.24,1); }
 .level-switch[data-level="6"]::before { transform: translateX(100%); }

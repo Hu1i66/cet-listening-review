@@ -904,7 +904,6 @@ async function loadPaper(id, restore = false) {
     $('paper-title').textContent = paper.title; $('paper').href = paper.paper; $('source').href = paper.source;
     $('audio-source').hidden = !paper.audioSource;
     if (paper.audioSource) $('audio-source').href = paper.audioSource;
-    $('brand-title').textContent = levelNames[paperLevel(paper)] ? `${levelNames[paperLevel(paper)]}听力` : '四六级听力';
     const passages = paper.passagePractice ?? [];
     $('passage').replaceChildren(...passages.map(passage => {
       const [first, last] = passage.range;

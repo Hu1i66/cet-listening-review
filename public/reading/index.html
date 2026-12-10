@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fc">
   <title>六级阅读 · 真题复盘</title>
-  <link rel="stylesheet" href="../style.css?v=20261210-9">
+  <link rel="stylesheet" href="../style.css?v=20261211-1">
   <link rel="stylesheet" href="../selection-translate.css?v=20261210-3">
   <link rel="stylesheet" href="reading.css?v=20261210-11">
   <script type="module" src="app.js?v=20261210-19"></script>
@@ -15,17 +15,14 @@
   <script id="reading-catalog-bootstrap" type="application/json"></script>
   <header class="top">
     <div class="top-inner reading-top-inner">
-      <a class="brand reading-brand" href="../" aria-label="返回听力复盘">
-        <span class="mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Zm16 0A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5v-16Z"/></svg>
-        </span>
-        <span>六级阅读 · 真题复盘</span>
-      </a>
+      <nav class="practice-nav" aria-label="练习类型">
+        <a href="../"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14v4a2 2 0 0 0 2 2h2v-8H5a2 2 0 0 0-2 2Zm18 0v4a2 2 0 0 1-2 2h-2v-8h2a2 2 0 0 1 2 2Z"/></svg><span>听力</span></a>
+        <a href="./" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Zm16 0A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5v-16Z"/></svg><span>阅读</span></a>
+      </nav>
       <div class="reading-top-actions">
-        <a class="button quiet-button" href="../">听力复盘</a>
         <a id="paper-link" class="button" target="_blank" rel="noopener" hidden>打开原卷 ↗</a>
       </div>
-      <label class="set-label"><span>套卷</span><select id="set" aria-label="选择套卷" disabled><option>载入套卷中…</option></select></label>
+      <label class="set-label"><span>六级套卷</span><select id="set" aria-label="选择套卷" disabled><option>载入套卷中…</option></select></label>
     </div>
   </header>
 
