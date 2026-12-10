@@ -9,7 +9,7 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent
 LETTERS = 'ABCD'
-SOURCE_VERSION = '20261210-5'
+SOURCE_VERSION = '20261210-8'
 
 
 def cet6_assets(paper):
@@ -71,6 +71,8 @@ def online_paper(paper, recordings):
     question_signatures = []
     for question in paper['questions']:
         number = question['number']
+        stem = question['stem']
+        signature_stem = stem
         entry = editorial[str(number)]
         reasons = {**wrong.get(str(number), {}), **entry['reasons']}
         if set(reasons) != set(LETTERS) or not all(reasons.values()):
@@ -80,6 +82,8 @@ def online_paper(paper, recordings):
             'reasons': reasons,
             'steps': question['reviewNotes']['steps'],
         }
+        if question['reviewNotes'].get('choices'):
+            notes['choices'] = question['reviewNotes']['choices']
         if level == 6:
             notes['choices'] = entry['choices']
             if spoken := question.get('spokenQuestion') or entry.get('spoken'):
@@ -90,16 +94,19 @@ def online_paper(paper, recordings):
             'paraphrase': question.get('paraphrase', ''),
             'review': question['review'],
             'reviewNotes': notes,
+            'stem': stem,
+            'options': question['options'],
         }
-        stem = question['stem']
+        if question.get('stemZh'):
+            item['stemZh'] = question['stemZh']
         if identifier == '2024-12-2' and number == 7:
             # The recording was checked against the source page's misprinted question.
             item['stemCorrection'] = {'text': stem, 'meaning': '女士说哪种生意的市场庞大而且持久？'}
             original = read(ROOT / 'work' / f'{identifier}.questions.json')
-            stem = original['questions'][number - 1]['stem']
+            signature_stem = original['questions'][number - 1]['stem']
         questions.append(item)
         question_signatures.append([
-            re.sub(r'-\s+(?=[a-z])', '-', stem) if level == 6 else stem,
+            re.sub(r'-\s+(?=[a-z])', '-', signature_stem) if level == 6 else signature_stem,
             [question['options'][letter] for letter in LETTERS],
             question['answer'],
         ])
@@ -108,10 +115,14 @@ def online_paper(paper, recordings):
         'range': group['range'],
         'signature': digest([sentence['text'] for sentence in group['sentences']]),
         'sentences': [{
+            'text': sentence['text'],
             'start': sentence['start'],
             'end': sentence['end'],
-            'words': [[word['start'], word['end']] for word in sentence['words']],
-            **({'length': len(sentence['text'])} if level == 6 else {}),
+            'words': [{
+                'text': word['text'],
+                'start': word['start'],
+                'end': word['end'],
+            } for word in sentence['words']],
         } for sentence in group['sentences']],
     } for group in paper['transcripts']]
     return {
@@ -119,6 +130,7 @@ def online_paper(paper, recordings):
         'title': paper['title'],
         'level': level,
         'source': paper['source'],
+        'textEmbedded': True,
         **assets,
         'passagePractice': paper['passagePractice'],
         'questions': questions,

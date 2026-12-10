@@ -1,0 +1,2160 @@
+{
+  "id": "2025-06-2",
+  "title": "2025年6月 · 第2套",
+  "verified": true,
+  "source": "https://english-exam.lazynote.cn/cet6/paper/2025-06-2/",
+  "accessedAt": "2026-12-10",
+  "sourceSetMapping": {
+    "paperId": 141,
+    "similarity": 0.994,
+    "sectionSimilarity": {
+      "A": 1.0,
+      "B": 0.984,
+      "C1": 1.0,
+      "C2": 0.994
+    },
+    "minimumSectionSimilarity": 0.984,
+    "contentVerified": true,
+    "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+  },
+  "sections": {
+    "A": {
+      "title": "选词填空",
+      "instructions": "Directions: Read the following passage carefully and choose the best word for each blank from the word bank. You may not use any of the words in the bank more than once.",
+      "paragraphs": [
+        "No beast on Earth is tougher than the tiny tardigrade(缓步类动物). It can ____26____ being frozen at -272° Celsius, being exposed to the vacuum of outer space and even being ____27____ with 500 times the dose of X-rays that would kill a human. In other words, the creature can endure conditions that don't even exist on Earth. And researchers are looking to the microscopic animals to learn how to prepare humans and crops to handle the ____28____ of space travel.",
+        "The tardigrade's indestructibility stems from its ____29____ to its environment—which may seem surprising, since it lives in ____30____ comfortable places, like the cool, wet patches of moss(青苔) that dot a garden wall.",
+        "But it turns out that a tardigrade's damp, mossy home can dry out many times each year. Drying is pretty ____31____ for most living things. It does damage to cells in some of the same ways that freezing, vacuum and radiation do. Tardigrades, however, have ____32____ special strategies for dealing with these kinds of damage.",
+        "As a tardigrade dries out, its cells produce several strange proteins that are unlike anything found in other animals. In water, the proteins are shapeless. But as water disappears, the proteins self-assemble into long fibers that fill the cell's ____33____. The fibers support the cell's membranes(细胞膜) and proteins, preventing them from breaking or ____34____.",
+        "Emulating tardigrades could one day help humans colonize outer space. Food crops could be engineered to produce tardigrade proteins, allowing these organisms to grow more efficiently on spacecraft where levels of radiation are elevated compared with on Earth.",
+        "So if humans ever succeed in reaching the stars, they may accomplish this ____35____, in part, by standing on the shoulders of the tiny eight-legged endurance specialists in your backyard."
+      ],
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "adaptations"
+        },
+        {
+          "letter": "B",
+          "word": "blasted"
+        },
+        {
+          "letter": "C",
+          "word": "catastrophic"
+        },
+        {
+          "letter": "D",
+          "word": "evolved"
+        },
+        {
+          "letter": "E",
+          "word": "feat"
+        },
+        {
+          "letter": "F",
+          "word": "interior"
+        },
+        {
+          "letter": "G",
+          "word": "probing"
+        },
+        {
+          "letter": "H",
+          "word": "recurrence"
+        },
+        {
+          "letter": "I",
+          "word": "rigors"
+        },
+        {
+          "letter": "J",
+          "word": "seemingly"
+        },
+        {
+          "letter": "K",
+          "word": "survive"
+        },
+        {
+          "letter": "L",
+          "word": "tempt"
+        },
+        {
+          "letter": "M",
+          "word": "thrill"
+        },
+        {
+          "letter": "N",
+          "word": "unanimously"
+        },
+        {
+          "letter": "O",
+          "word": "unfolding"
+        }
+      ]
+    },
+    "B": {
+      "title": "长篇阅读",
+      "instructions": "Directions: Match each statement with the paragraph that contains the information. A paragraph may be selected more than once.",
+      "paragraphs": [
+        {
+          "letter": "A",
+          "text": "As the scale and impacts of climate change become increasingly alarming, meat is a popular target for action. Advocates for the protection of the natural environment from destruction or pollution urge the public to eat less meat. Some activists have even called for taxing meat to reduce consumption of it."
+        },
+        {
+          "letter": "B",
+          "text": "A key claim underlying these arguments holds that globally, meat production generates more greenhouse gases than the entire transportation sector. However, this claim is demonstrably wrong, as I will show. And its persistence has led to false assumptions about the linkage between meat and climate change."
+        },
+        {
+          "letter": "C",
+          "text": "My recent research focuses on ways in which animal agriculture affects air quality and climate change. In my view, there are many reasons for either choosing animal protein or opting for a vegetarian selection. However, abandoning meat and meat products is not the environmental panacea(万灵药) many would have us believe. And if taken to an extreme, it also could have harmful nutritional consequences."
+        },
+        {
+          "letter": "D",
+          "text": "A healthy portion of meat's negative reputation centers on the assertion that livestock is the largest source of greenhouse gases worldwide. For example, an analysis published in 2009 by the World Watch Institute based in Washington, D.C. asserted that 51 percent of global greenhouse gas emissions come from rearing and processing livestock. According to the U.S. Environmental Protection Agency, the largest sources of U.S. greenhouse gas emissions in 2016 were electricity production (28 percent of total emissions), transportation (28 percent) and industry (22 percent). All of agriculture accounted for a total of 9 percent, but all of animal agriculture contributes less than half of this amount, representing 3.9 percent of the total greenhouse emission in the U.S. That is very different from claiming that livestock represents as much as or more than transportation."
+        },
+        {
+          "letter": "E",
+          "text": "Why is there such a misconception? In 2006 the United Nations Food and Agriculture Organization (FAO) published a study titled \"Livestock's Long Shadow,\" which received widespread international attention. It stated that livestock produced a staggering 18 percent of the world's greenhouse gas emissions. The agency drew a startling conclusion that livestock was doing more to harm the climate than all modes of transportation combined. This latter claim was wrong, and has since been corrected by Henning Stenfeld, the report's senior author."
+        },
+        {
+          "letter": "F",
+          "text": "The problem was that analysts from the FAO used a comprehensive life-cycle assessment to study the climate impact of livestock, but a different method when they analyzed transportation. For livestock, they considered every factor associated with producing meat. This included emissions from fertilizer production, converting land from forests to pastures, growing feed, and direct emissions from animals (manure as well as expelling of gas from the stomach) from birth to death."
+        },
+        {
+          "letter": "G",
+          "text": "However, when they looked at transportation's carbon footprint, they ignored impacts on the climate from manufacturing vehicle materials and parts, assembling vehicles and maintaining roads, bridges and airports. Instead, they only considered the exhaust smoke emitted by finished cars, trucks, trains and planes. As a result, the FAO's comparison of greenhouse gas emissions from livestock to those from transportation was greatly distorted."
+        },
+        {
+          "letter": "H",
+          "text": "I pointed out this flaw during a speech to fellow scientists in San Francisco on March 22, 2010, which led to a flood of media coverage. To its credit, the FAO immediately owned up to its error. Unfortunately, the agency's initial claim that livestock was responsible for the lion's share of world greenhouse gas emissions had already received wide coverage. To this day, we struggle to \"unring\" the bell. In its most recent assessment report, the FAO estimated that livestock produces 14.5 percent of global greenhouse gas emissions from human activities. There is no comparable full life-cycle assessment for transportation. However, as Stenfeld has pointed out, direct emissions from transportation versus livestock can be compared and amount to 14 versus 5 percent, respectively."
+        },
+        {
+          "letter": "I",
+          "text": "Many people continue to think that avoiding meat as infrequently as once a week will make a significant difference to the climate. But according to one recent study, even if Americans eliminated all animal protein from their diets, they would reduce U.S. greenhouse gas emissions by only 2.6 percent. According to our research at the University of California, Davis, if the practice of Meatless Monday were to be adopted by all Americans, we'd see a reduction of only 0.5 percent."
+        },
+        {
+          "letter": "J",
+          "text": "Moreover, technological, genetic and management changes that have taken place in U.S. agriculture over the past 70 years have made livestock production more efficient and less greenhouse gas-intensive. According to the FAO's statistical database, total direct greenhouse gas emissions from U.S. livestock have declined by 11.3 percent since 1961, while production of livestock meat has more than doubled."
+        },
+        {
+          "letter": "K",
+          "text": "Demand for meat is rising in developing and emerging economies, especially in the Middle East, North Africa and Southeast Asia. For example, raising livestock such as goats in Kenya is an important source of food and income for many small-scale farmers and herders. But meat consumption per person in these regions still lags that of developed countries. In 2015, average annual meat consumption per person in developed countries was 92 kilograms, compared to 24 kilograms in the Middle East and North Africa and 18 kilograms in Southeast Asia. Still, given projected population growth in the developing world, there will certainly be an opportunity for countries such as the United States to bring their sustainable livestock rearing practices to the table."
+        },
+        {
+          "letter": "L",
+          "text": "Removing animals from U.S. agriculture would lower national greenhouse gas emissions to a small degree, but it would also make it harder to meet people's nutritional requirements. Many critics of animal agriculture are quick to point out that if farmers raised only plants, they could produce more pounds of food and more calories per person. But humans also need many essential micro- and macro-nutrients for good health. It's hard to make a compelling argument that the United States has a calorie deficit, given its high national rates of adult and child obesity. Moreover, not all plant parts are edible or desirable. Raising livestock is a way to add nutritional and economic value to plant agriculture."
+        },
+        {
+          "letter": "M",
+          "text": "As one example, the energy in plants that livestock consume is most often contained in cellulose(纤维素), which is indigestible for humans and many other mammals. But cows, sheep and other ruminant(反刍的) animals can break cellulose down and release the solar energy contained in this vast resource. According to the FAO, as much as 70 percent of all agricultural land globally is range land that can only be utilized as grazing land for ruminant livestock."
+        },
+        {
+          "letter": "N",
+          "text": "The world population is currently projected to reach 9.8 billion by 2050. Feeding this many people will raise immense challenges. Meat is more calorie-dense per serving than vegetarian options, and ruminant animals largely thrive on feed that is not suitable for humans. Raising livestock also offers much-needed income for small-scale farmers in developing nations. Worldwide, livestock provides a livelihood for 1 billion people."
+        },
+        {
+          "letter": "O",
+          "text": "Climate change demands urgent attention, and the livestock industry has a large overall environmental footprint that affects air, water and land. These, combined with a rapidly rising world population, give us plenty of compelling reasons to continue to work for greater efficiencies in animal agriculture. I believe the place to start is with science-based facts."
+        }
+      ]
+    },
+    "C": {
+      "title": "仔细阅读",
+      "instructions": "Directions: Read each passage carefully and choose the best answer to each question from the four choices marked A, B, C and D.",
+      "articles": [
+        {
+          "id": "C1",
+          "title": "Passage One",
+          "paragraphs": [
+            {
+              "text": "Why are we so worried about our careers? Partly it's to do with money, but there's a psychological aspect to our fears as well."
+            },
+            {
+              "text": "We worry because we suspect—not wrongly—that the world is full of a frightening sort of person ready to judge us ruthlessly and swiftly: a person we can call a snob."
+            },
+            {
+              "text": "A snob is anyone who takes a relatively small part of us and uses it to come to a rigid conclusion about how much of their attention we deserve. In the past, that might be your ancestry and royal connections. Nowadays, the snob cares about one thing only: what you do for a living."
+            },
+            {
+              "text": "This explains why the first question we will be asked in any new social context is 'What do you do?' and according to how we answer, snobs will either welcome us with broad smiles, or leave us in the cold."
+            },
+            {
+              "text": "And that is why we are fired up by such a desperate urge to achieve and impress."
+            },
+            {
+              "text": "Sometimes our behaviour is mistaken for greed and vanity, but it is more than this. A lot of our interest in fancy cars, jobs and houses has nothing to do with materialism. It has to do with a hunger for the respect and esteem that is only available in our societies through the acquisition of material goods. It isn't the goods themselves we seek, it is the love we stand to gain through our possession of them. The next time we see someone driving a Ferrari, we shouldn't condemn them for their greed, we should pity them for the intensity of their need for love from the world."
+            },
+            {
+              "text": "At the root of snobbery is a lack of imagination and confidence about how to decide who in the world is valuable. The snobs are brutally misguided and slavish in their beliefs about how the superior individuals can be identified. For snobs, it is the already acclaimed and already successful who are the only ones worthy of respect. There is no room in their timid regimented minds to imagine that someone might be clever, kind or good—and yet somehow have been overlooked entirely by society, their qualities lying hidden beneath an unfamiliar veil, and having as yet discovered no obvious outlet."
+            },
+            {
+              "text": "The true answer to snobbery is not to say that there is no such thing as a better or worse person, but to insist that better or worse exist in constantly unexpected places and carry none of the outward signs of distinction. And because we are such poor judges of the worth of others, our ultimate duty remains to be kind, good, curious and imaginative about pretty much everyone who ever crosses our path."
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "title": "Passage Two",
+          "paragraphs": [
+            {
+              "text": "Women have historically been paid less. But in the US in the 1980s, they began to catch up—fast. During that decade, the gender pay gap closed by about one percentage point a year. Had that trend continued, the gender wage gap would have been closed by 2017."
+            },
+            {
+              "text": "But the trend didn't continue, and the gap remains yawning."
+            },
+            {
+              "text": "According to a new study from academics at Harvard, the stagnation can be put down, perhaps counterintuitively, to the introduction of state and federal family leave policies."
+            },
+            {
+              "text": "The academics argue that during the 1990s, as governments began to introduce leave policies, it was mainly women who took advantage of them. Though the leave policies might have helped those women to stay in the workplace—instead of dropping out to have families—those who returned saw their wages had increased at lower rates than the men."
+            },
+            {
+              "text": "After family leave was introduced in the US, in fact, the rate of gender wage convergence fell to just 0.03 percentage points per year, and has remained there ever since."
+            },
+            {
+              "text": "Those monitoring the process towards salary equity at work have long watched as progress slowed in many countries around the world. In fact, that progress began to reverse during the pandemic(大流行病)."
+            },
+            {
+              "text": "The gender pay gap is one of the most outstanding examples of that lack of parity(平等), and still exists just about everywhere. The motherhood penalty has become a shorthand for describing why: In many places, especially rich countries, women earn the same as men until they reach their childbearing years. Women who have children begin to see their salaries slip behind their male counterparts."
+            },
+            {
+              "text": "Part of this is because women take on more of the unpaid labor at home, which can eat into time available for work and energy for career advancement. But it's also because mothers are passed over for raises and promotion, and because time out of the workplace sets women back, even if that time is taken voluntarily, and supported by company or government policy."
+            },
+            {
+              "text": "What would have happened if leave policies hadn't been introduced? The study doesn't go into that question, other than to say that if the 1980s trend continued, we would have been at parity by now."
+            },
+            {
+              "text": "It's possible, however, that the journey towards wage parity would have stalled either way. If women's gains in the 1980s were made through the erasure of things like bias, once those less uncontrollable problems had been addressed, there would still have been an issue with women—who are the ones to bear children and take care of them in the early weeks because of biological factors like the ability to breastfeed, forcing them to take breaks, whether or not those breaks were mandated."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "number": 26,
+      "localNumber": 1,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "It can ____26____ being frozen at -272° Celsius, being exposed to the vacuum of outer space and even being ____27____ with 500 times the dose of X-rays that would kill a human",
+      "options": {
+        "A": "adaptations",
+        "B": "blasted",
+        "C": "catastrophic",
+        "D": "evolved",
+        "E": "feat",
+        "F": "interior",
+        "G": "probing",
+        "H": "recurrence",
+        "I": "rigors",
+        "J": "seemingly",
+        "K": "survive",
+        "L": "tempt",
+        "M": "thrill",
+        "N": "unanimously",
+        "O": "unfolding"
+      },
+      "answer": "K",
+      "answerText": "survive",
+      "locatingSentence": "It can ____26____ being frozen at -272° Celsius, being exposed to the vacuum of outer space and even being ____27____ with 500 times the dose of X-rays that would kill a human.",
+      "locatingSentenceIndex": 2,
+      "judgmentSentence": "It can ____26____ being frozen at -272° Celsius, being exposed to the vacuum of outer space and even being ____27____ with 500 times the dose of X-rays that would kill a human.",
+      "judgmentSentenceIndex": 2,
+      "explanation": "情态动词 can 后需动词原形；与开篇\"地球最坚韧\"主旨吻合，survive doing 是地道搭配 全文开篇 No beast on Earth is tougher than the tiny tardigrade 在强调它能 \"挺过\" 各种极端条件；survive 后接动名词意为\"挺过、幸存于\"，正好对应 being frozen / being exposed / being blasted 这一连串极端待遇。",
+      "wrongOptionNotes": {
+        "L": "\"引诱\"语义牛头不对马嘴。tempt 是\"诱惑/吸引\"，宾语通常是人，且后接不定式 to do；说\"它诱惑被冷冻在 -272 度\"既不搭配也与文意完全相反。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-a/",
+        "answer": "K",
+        "raw": "K) survive"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/blank",
+        "answer": "K",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 27,
+      "localNumber": 2,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "being ____27____ with 500 times the dose of X-rays that would kill a human",
+      "options": {
+        "A": "adaptations",
+        "B": "blasted",
+        "C": "catastrophic",
+        "D": "evolved",
+        "E": "feat",
+        "F": "interior",
+        "G": "probing",
+        "H": "recurrence",
+        "I": "rigors",
+        "J": "seemingly",
+        "K": "survive",
+        "L": "tempt",
+        "M": "thrill",
+        "N": "unanimously",
+        "O": "unfolding"
+      },
+      "answer": "B",
+      "answerText": "blasted",
+      "locatingSentence": "It can ____26____ being frozen at -272° Celsius, being exposed to the vacuum of outer space and even being ____27____ with 500 times the dose of X-rays that would kill a human.",
+      "locatingSentenceIndex": 2,
+      "judgmentSentence": "It can ____26____ being frozen at -272° Celsius, being exposed to the vacuum of outer space and even being ____27____ with 500 times the dose of X-rays that would kill a human.",
+      "judgmentSentenceIndex": 2,
+      "explanation": "being ___ with 结构需被动语态过去分词；be blasted with 是\"被…强力照射/轰击\"的固定搭配 空后接 500 times the dose of X-rays（500 倍剂量的 X 射线），动作是\"被高剂量 X 射线轰击\"；blast with 表\"用…猛烈轰击/照射\"，与 X-rays 搭配标准，且与前面 being frozen、being exposed 三件\"极端遭遇\"形成排比。",
+      "wrongOptionNotes": {
+        "D": "evolve 是不及物动词，没有被动义。evolve 意为\"进化\"，本身不能说\"被进化\"；evolve with X-rays 也无固定搭配，更与本句\"承受极端伤害\"的语义方向相反。",
+        "L": "tempt：最像 26 题的动词原形答案。形态上与 survive 同为动词原形，能直接接 can 后；考生若忽略宾语形态，可能误选。但 tempt 后通常接人作宾语 + to do，且语义\"诱惑\"与\"挺过极端条件\"完全相反。识破法：can 后空除了看原形，还要看后续宾语形态。",
+        "M": "thrill：最像 28 题的名词干扰项。形态上既可作名词也可作动词，可能被误填进 handle the __(28)__ of space travel，让人误读为\"应对太空旅行的兴奋\"；但 handle the thrill 搭配不地道，且与上下文\"承受极端条件\"的方向相反——它是正面情绪词。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-a/",
+        "answer": "B",
+        "raw": "B) blasted"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/blank",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 28,
+      "localNumber": 3,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "learn how to prepare humans and crops to handle the ____28____ of space travel",
+      "options": {
+        "A": "adaptations",
+        "B": "blasted",
+        "C": "catastrophic",
+        "D": "evolved",
+        "E": "feat",
+        "F": "interior",
+        "G": "probing",
+        "H": "recurrence",
+        "I": "rigors",
+        "J": "seemingly",
+        "K": "survive",
+        "L": "tempt",
+        "M": "thrill",
+        "N": "unanimously",
+        "O": "unfolding"
+      },
+      "answer": "I",
+      "answerText": "rigors",
+      "locatingSentence": "And researchers are looking to the microscopic animals to learn how to prepare humans and crops to handle the ____28____ of space travel.",
+      "locatingSentenceIndex": 4,
+      "judgmentSentence": "And researchers are looking to the microscopic animals to learn how to prepare humans and crops to handle the ____28____ of space travel.",
+      "judgmentSentenceIndex": 4,
+      "explanation": "定冠词 the 后接介词 of，需名词作 of 短语中心词；the rigors of space travel 是新闻文本中描述\"太空旅行严酷条件\"的高频搭配 上文刚说缓步类动物能 endure conditions that don't even exist on Earth，研究者要让人类与作物准备应对 the __(28)__ of space travel，需要 handle 的应是\"严酷条件\"；the rigors of X（X 的严酷条件）正是六级阅读常见的固定搭配，与 handle 的宾语\"困难/考验\"语义匹配。",
+      "wrongOptionNotes": {
+        "H": "\"复发\"与\"太空旅行\"搭配不成立。recurrence 用于事件再次发生，the recurrence of space travel 意思变成\"太空旅行的复发\"，与\"应对严酷条件\"的因果链完全错位。",
+        "M": "thrill：最像 28 题的名词干扰项。形态上既可作名词也可作动词，可能被误填进 handle the __(28)__ of space travel，让人误读为\"应对太空旅行的兴奋\"；但 handle the thrill 搭配不地道，且与上下文\"承受极端条件\"的方向相反——它是正面情绪词。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-a/",
+        "answer": "I",
+        "raw": "I) rigors"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/blank",
+        "answer": "I",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 29,
+      "localNumber": 4,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "The tardigrade's indestructibility stems from its ____29____ to its environment",
+      "options": {
+        "A": "adaptations",
+        "B": "blasted",
+        "C": "catastrophic",
+        "D": "evolved",
+        "E": "feat",
+        "F": "interior",
+        "G": "probing",
+        "H": "recurrence",
+        "I": "rigors",
+        "J": "seemingly",
+        "K": "survive",
+        "L": "tempt",
+        "M": "thrill",
+        "N": "unanimously",
+        "O": "unfolding"
+      },
+      "answer": "A",
+      "answerText": "adaptations",
+      "locatingSentence": "The tardigrade's indestructibility stems from its ____29____ to its environment—which may seem surprising, since it lives in ____30____ comfortable places, like the cool, wet patches of moss(青苔) that dot a garden wall.",
+      "locatingSentenceIndex": 5,
+      "judgmentSentence": "The tardigrade's indestructibility stems from its ____29____ to its environment—which may seem surprising, since it lives in ____30____ comfortable places, like the cool, wet patches of moss(青苔) that dot a garden wall.",
+      "judgmentSentenceIndex": 5,
+      "explanation": "形容词性物主代词 its 后需名词；adaptation to environment 是地道搭配，且与下文进化呼应 本句说\"不可摧毁性源自它对环境的某物\"，下文 Tardigrades, however, have __(32)__ special strategies for dealing with these kinds of damage 直接给出\"特殊策略\"，正是\"适应\"的具体表现；adaptations to its environment 意为\"对环境的（多项）适应\"，完全贴合。",
+      "wrongOptionNotes": {
+        "G": "probing：最像 34 题的答案，靠 -ing 形态诱导。形态上与 unfolding 一样是 -ing 动名词，考生在 preventing them from breaking or __(34)__ 处看到 -ing 容易直接对应；但语义上\"探查\"是主动动作，与\"被防止的损坏\"对不上，须用 breaking 同语义场的 unfolding 才对。",
+        "H": "\"复发\"与\"环境适应\"语义无关。recurrence to its environment 不是固定搭配，且\"对环境的复发\"在语义上不成立。",
+        "I": "rigors 表外部严酷，不是它\"自己的\"特质。rigors to its environment 不通；况且 its rigors 意为\"它自己的严酷\"，与\"不可摧毁性来源\"的因果链方向不对，应是\"环境的严酷\"而非\"它的严酷\"。",
+        "M": "thrill：最像 28 题的名词干扰项。形态上既可作名词也可作动词，可能被误填进 handle the __(28)__ of space travel，让人误读为\"应对太空旅行的兴奋\"；但 handle the thrill 搭配不地道，且与上下文\"承受极端条件\"的方向相反——它是正面情绪词。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-a/",
+        "answer": "A",
+        "raw": "A) adaptations"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/blank",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 30,
+      "localNumber": 5,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "it lives in ____30____ comfortable places, like the cool, wet patches of moss",
+      "options": {
+        "A": "adaptations",
+        "B": "blasted",
+        "C": "catastrophic",
+        "D": "evolved",
+        "E": "feat",
+        "F": "interior",
+        "G": "probing",
+        "H": "recurrence",
+        "I": "rigors",
+        "J": "seemingly",
+        "K": "survive",
+        "L": "tempt",
+        "M": "thrill",
+        "N": "unanimously",
+        "O": "unfolding"
+      },
+      "answer": "J",
+      "answerText": "seemingly",
+      "locatingSentence": "The tardigrade's indestructibility stems from its ____29____ to its environment—which may seem surprising, since it lives in ____30____ comfortable places, like the cool, wet patches of moss(青苔) that dot a garden wall.",
+      "locatingSentenceIndex": 5,
+      "judgmentSentence": "The tardigrade's indestructibility stems from its ____29____ to its environment—which may seem surprising, since it lives in ____30____ comfortable places, like the cool, wet patches of moss(青苔) that dot a garden wall.",
+      "judgmentSentenceIndex": 5,
+      "explanation": "形容词 comfortable 前需副词修饰；与下文的极端耐受形成转折反差 上一段刚说缓步类动物的不可摧毁源自对环境的适应，作者紧接着用 which may seem surprising 提示读者：它住的地方其实 cool, wet patches of moss，看着挺舒服。所以这里要的就是\"看似、表面上\"——seemingly comfortable 与后文实际会反复干涸的真相形成反差。",
+      "wrongOptionNotes": {
+        "N": "语义牛头不对马嘴。unanimously 意为\"一致地\"，只用于描述群体的投票或意见完全一致，无法修饰 places 的舒适程度；把它代回 it lives in __(30)__ comfortable places 整句讲不通，也与后文 like the cool, wet patches of moss 所铺垫的\"看似舒适、实则不然\"的转折意味对不上，故排除。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-a/",
+        "answer": "J",
+        "raw": "J) seemingly"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/blank",
+        "answer": "J",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 31,
+      "localNumber": 6,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "Drying is pretty ____31____ for most living things",
+      "options": {
+        "A": "adaptations",
+        "B": "blasted",
+        "C": "catastrophic",
+        "D": "evolved",
+        "E": "feat",
+        "F": "interior",
+        "G": "probing",
+        "H": "recurrence",
+        "I": "rigors",
+        "J": "seemingly",
+        "K": "survive",
+        "L": "tempt",
+        "M": "thrill",
+        "N": "unanimously",
+        "O": "unfolding"
+      },
+      "answer": "C",
+      "answerText": "catastrophic",
+      "locatingSentence": "Drying is pretty ____31____ for most living things.",
+      "locatingSentenceIndex": 7,
+      "judgmentSentence": "Drying is pretty ____31____ for most living things.",
+      "judgmentSentenceIndex": 7,
+      "explanation": "be 动词 is 后接表语，需形容词；与下句\"破坏细胞、堪比冷冻真空辐射\"等量齐观 紧接着的下一句 It does damage to cells in some of the same ways that freezing, vacuum and radiation do 把\"干燥\"的伤害与冷冻、真空、辐射并列；这种伤害程度只能用\"灾难性的\"来形容，catastrophic 程度恰好对得上。",
+      "wrongOptionNotes": {
+        "N": "unanimously：最像 30 题的副词答案。形态上是仅有的两个副词之一，考生看到 lives in __(30)__ comfortable places 形容词前空时容易在 J / N 两词里犹豫；但 unanimously 是\"一致地\"，描述群体表决，与单数主语 it 的居住环境无关，必须用 seemingly。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-a/",
+        "answer": "C",
+        "raw": "C) catastrophic"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/blank",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 32,
+      "localNumber": 7,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "Tardigrades, however, have ____32____ special strategies for dealing with these kinds of damage",
+      "options": {
+        "A": "adaptations",
+        "B": "blasted",
+        "C": "catastrophic",
+        "D": "evolved",
+        "E": "feat",
+        "F": "interior",
+        "G": "probing",
+        "H": "recurrence",
+        "I": "rigors",
+        "J": "seemingly",
+        "K": "survive",
+        "L": "tempt",
+        "M": "thrill",
+        "N": "unanimously",
+        "O": "unfolding"
+      },
+      "answer": "D",
+      "answerText": "evolved",
+      "locatingSentence": "Tardigrades, however, have ____32____ special strategies for dealing with these kinds of damage.",
+      "locatingSentenceIndex": 9,
+      "judgmentSentence": "Tardigrades, however, have ____32____ special strategies for dealing with these kinds of damage.",
+      "judgmentSentenceIndex": 9,
+      "explanation": "have ___ special strategies 需过去分词构成现在完成时；evolve 在此作及物动词，意为\"演化出\" 前句指出干燥具有破坏性，本句用 however 转折，强调缓步类动物却\"已经演化出\"特殊策略；evolve special strategies 表示\"（通过进化）形成了特殊策略\"，与全段\"它的适应性来源\"主旨一致，并与 29 题 adaptations 形成主旨内回环。",
+      "wrongOptionNotes": {
+        "L": "tempt：最像 26 题的动词原形答案。形态上与 survive 同为动词原形，能直接接 can 后；考生若忽略宾语形态，可能误选。但 tempt 后通常接人作宾语 + to do，且语义\"诱惑\"与\"挺过极端条件\"完全相反。识破法：can 后空除了看原形，还要看后续宾语形态。",
+        "M": "thrill：最像 28 题的名词干扰项。形态上既可作名词也可作动词，可能被误填进 handle the __(28)__ of space travel，让人误读为\"应对太空旅行的兴奋\"；但 handle the thrill 搭配不地道，且与上下文\"承受极端条件\"的方向相反——它是正面情绪词。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-a/",
+        "answer": "D",
+        "raw": "D) evolved"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/blank",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 33,
+      "localNumber": 8,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "the proteins self-assemble into long fibers that fill the cell's ____33____",
+      "options": {
+        "A": "adaptations",
+        "B": "blasted",
+        "C": "catastrophic",
+        "D": "evolved",
+        "E": "feat",
+        "F": "interior",
+        "G": "probing",
+        "H": "recurrence",
+        "I": "rigors",
+        "J": "seemingly",
+        "K": "survive",
+        "L": "tempt",
+        "M": "thrill",
+        "N": "unanimously",
+        "O": "unfolding"
+      },
+      "answer": "F",
+      "answerText": "interior",
+      "locatingSentence": "But as water disappears, the proteins self-assemble into long fibers that fill the cell's ____33____.",
+      "locatingSentenceIndex": 12,
+      "judgmentSentence": "But as water disappears, the proteins self-assemble into long fibers that fill the cell's ____33____.",
+      "judgmentSentenceIndex": 12,
+      "explanation": "形容词性所有格 the cell's 后需名词；fill... interior 是描述细胞内部空间的典型搭配 上下文谈到蛋白质组装成长纤维并 fill the cell's __(33)__，下文还说这些纤维 support the cell's membranes(细胞膜) and proteins——能被纤维\"填满\"且能支撑膜与蛋白的，只能是细胞的\"内部空间\"，interior 名词义\"内部\"完全契合。",
+      "wrongOptionNotes": {
+        "A": "义为\"适应性变化\"，不可被纤维填满。adaptations 指生物层面的适应性特征，是抽象概念，不存在\"被长纤维填满\"的物理空间含义，与 fill 在语义上不兼容。",
+        "E": "\"壮举\"是抽象成就，不能被填满。feat 用于人或行为的伟大成就（如下文 they may accomplish this __(35)__ 才是它的归宿），与细胞物理结构毫无关系。",
+        "G": "probing：最像 34 题的答案，靠 -ing 形态诱导。形态上与 unfolding 一样是 -ing 动名词，考生在 preventing them from breaking or __(34)__ 处看到 -ing 容易直接对应；但语义上\"探查\"是主动动作，与\"被防止的损坏\"对不上，须用 breaking 同语义场的 unfolding 才对。",
+        "H": "\"复发\"指事件重复，不指空间。recurrence 是\"再次发生\"的动作性名词，不是一个可以被纤维 fill 的位置或空间。",
+        "I": "\"严酷条件\"指环境而非细胞内部。rigors 表抽象的\"艰难考验\"，复数语义偏外部环境，且后文马上要用它来描述太空旅行的严酷（见 26 题语境），与本句\"细胞内部\"语义错位。",
+        "M": "thrill：最像 28 题的名词干扰项。形态上既可作名词也可作动词，可能被误填进 handle the __(28)__ of space travel，让人误读为\"应对太空旅行的兴奋\"；但 handle the thrill 搭配不地道，且与上下文\"承受极端条件\"的方向相反——它是正面情绪词。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-a/",
+        "answer": "F",
+        "raw": "F) interior"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/blank",
+        "answer": "F",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 34,
+      "localNumber": 9,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "The fibers support the cell's membranes(细胞膜) and proteins, preventing them from breaking or ____34____",
+      "options": {
+        "A": "adaptations",
+        "B": "blasted",
+        "C": "catastrophic",
+        "D": "evolved",
+        "E": "feat",
+        "F": "interior",
+        "G": "probing",
+        "H": "recurrence",
+        "I": "rigors",
+        "J": "seemingly",
+        "K": "survive",
+        "L": "tempt",
+        "M": "thrill",
+        "N": "unanimously",
+        "O": "unfolding"
+      },
+      "answer": "O",
+      "answerText": "unfolding",
+      "locatingSentence": "The fibers support the cell's membranes(细胞膜) and proteins, preventing them from breaking or ____34____.",
+      "locatingSentenceIndex": 13,
+      "judgmentSentence": "The fibers support the cell's membranes(细胞膜) and proteins, preventing them from breaking or ____34____.",
+      "judgmentSentenceIndex": 13,
+      "explanation": "介词 from 后并列的动名词；unfold 是生化语境下\"蛋白质解折叠/结构散开\"的标准说法 本句说纤维 support the cell's membranes(细胞膜) and proteins，防止它们 breaking 或本空所表的另一种损坏；蛋白质受损的两种典型方式就是\"断裂\"（breaking）与\"解折叠/散开\"（unfolding），二者并列正好构成对细胞膜/蛋白损伤的全面描述。",
+      "wrongOptionNotes": {
+        "G": "\"探测\"是主动动作，与被防止的损坏无关。probe 意为\"探查、调查\"，主语应是\"探查者\"；细胞膜或蛋白被防止\"探查\"在语义上完全说不通，与 breaking 也不成对。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-a/",
+        "answer": "O",
+        "raw": "O) unfolding"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/blank",
+        "answer": "O",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 35,
+      "localNumber": 10,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "they may accomplish this ____35____, in part, by standing on the shoulders of the tiny eight-legged endurance specialists",
+      "options": {
+        "A": "adaptations",
+        "B": "blasted",
+        "C": "catastrophic",
+        "D": "evolved",
+        "E": "feat",
+        "F": "interior",
+        "G": "probing",
+        "H": "recurrence",
+        "I": "rigors",
+        "J": "seemingly",
+        "K": "survive",
+        "L": "tempt",
+        "M": "thrill",
+        "N": "unanimously",
+        "O": "unfolding"
+      },
+      "answer": "E",
+      "answerText": "feat",
+      "locatingSentence": "So if humans ever succeed in reaching the stars, they may accomplish this ____35____, in part, by standing on the shoulders of the tiny eight-legged endurance specialists in your backyard.",
+      "locatingSentenceIndex": 16,
+      "judgmentSentence": "So if humans ever succeed in reaching the stars, they may accomplish this ____35____, in part, by standing on the shoulders of the tiny eight-legged endurance specialists in your backyard.",
+      "judgmentSentenceIndex": 16,
+      "explanation": "指示代词 this 后需单数名词；accomplish a feat 是\"完成壮举\"的固定搭配 前文 if humans ever succeed in reaching the stars 把人类抵达星辰定调为巨大成就，this feat 正好回指这一壮举，并与 accomplish 构成最地道的\"完成壮举\"搭配。",
+      "wrongOptionNotes": {
+        "H": "\"复发\"与\"完成壮举\"语义相反。recurrence 暗示\"再次发生\"，常用于疾病或负面事件复发，accomplish this recurrence 既不搭配也与本段\"人类首次抵达星辰\"的壮举语境完全冲突。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-a/",
+        "answer": "E",
+        "raw": "E) feat"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/blank",
+        "answer": "E",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 36,
+      "localNumber": 11,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "The FAO concluded that farm animals were producing more greenhouse gases than all modes of transportation combined.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O"
+      },
+      "answer": "E",
+      "answerText": "Paragraph E",
+      "locatingSentence": "The agency drew a startling conclusion that livestock was doing more to harm the climate than all modes of transportation combined.",
+      "locatingSentenceIndex": 20,
+      "judgmentSentence": "The agency drew a startling conclusion that livestock was doing more to harm the climate than all modes of transportation combined.",
+      "judgmentSentenceIndex": 20,
+      "explanation": "FAO 与 all modes of transportation combined；The FAO concluded that ↔ The agency drew a startling conclusion that 同义改写加指代回指 farm animals were producing more greenhouse gases than all modes of transportation combined ↔ livestock was doing more to harm the climate than all modes of transportation combined 上位概念替换",
+      "wrongOptionNotes": {
+        "A": "A段：只讲公众被呼吁少吃肉，未提FAO结论，属无中生有",
+        "B": "B段：质疑“肉类排放高于交通”的说法，未交代该说法出处，属答非所问",
+        "C": "C段：表达作者对戒肉观点的否定，与题干无关，属答非所问",
+        "D": "D段：列举美国排放数据反驳畜牧业主导论，属偷换概念",
+        "F": "F段：分析FAO与交通排放统计方法不同，未直接给出结论，属过度推理",
+        "H": "H 描述的是作者点出错误后 FAO 承认错误并更新数据，对应的是 To this day, we struggle to unring the bell 与 14.5 percent，而非题干所指的最初下结论的时刻。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-b/",
+        "answer": "E",
+        "raw": "E"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/match",
+        "answer": "E",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 37,
+      "localNumber": 12,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Consumption of meat per person in developing countries is much less than that in countries like the U.S.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O"
+      },
+      "answer": "K",
+      "answerText": "Paragraph K",
+      "locatingSentence": "But meat consumption per person in these regions still lags that of developed countries.",
+      "locatingSentenceIndex": 42,
+      "judgmentSentence": "But meat consumption per person in these regions still lags that of developed countries.",
+      "judgmentSentenceIndex": 42,
+      "explanation": "人均肉消费与发展中国家对比；Consumption of meat per person in developing countries ↔ meat consumption per person in these regions 短语顺序与代词指代 much less than that in countries like the U.S. ↔ still lags that of developed countries lag 改写成 much less",
+      "wrongOptionNotes": {
+        "A": "A段：谈环保倡导者呼吁少吃肉，答非所问",
+        "C": "C段：说放弃肉食并非万灵药，偷换概念",
+        "D": "D段：比较的是温室气体排放来源而非人均肉食消费，张冠李戴",
+        "E": "E段：剖析误解成因，无中生有",
+        "L": "L段：讨论移除畜牧业对营养的影响，答非所问",
+        "N": "N 谈的是养畜对发展中国家小农生计的意义，与题干追问的人均消费对比无关。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-b/",
+        "answer": "K",
+        "raw": "K"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/match",
+        "answer": "K",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 38,
+      "localNumber": 13,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "The FAO was worthy of praise in that it admitted its mistake once it was pointed out.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O"
+      },
+      "answer": "H",
+      "answerText": "Paragraph H",
+      "locatingSentence": "To its credit, the FAO immediately owned up to its error.",
+      "locatingSentenceIndex": 29,
+      "judgmentSentence": "To its credit, the FAO immediately owned up to its error.",
+      "judgmentSentenceIndex": 29,
+      "explanation": "FAO 承认错误值得称道；The FAO was worthy of praise ↔ To its credit, the FAO 习语等价 it admitted its mistake once it was pointed out ↔ the FAO immediately owned up to its error 短语动词与名词同义",
+      "wrongOptionNotes": {
+        "A": "A段：仅说环保人士呼吁少吃肉，未提 FAO 认错，属无中生有",
+        "B": "B段：反驳肉类排放超过交通的说法，未提 FAO 承认错误，属答非所问",
+        "C": "C段：表达作者对戒肉的看法，与 FAO 无关，属张冠李戴",
+        "D": "D段：列举美国排放数据反驳畜牧业是最大排放源，未提 FAO 认错，属无中生有",
+        "E": "E 写的是 FAO 当初下结论被点为错，并未写承认错误这一动作，本段不是承认错误的承载段。",
+        "F": "F段：分析 FAO 评估方法的双重标准，未提认错，属答非所问"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-b/",
+        "answer": "H",
+        "raw": "H"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/match",
+        "answer": "H",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 39,
+      "localNumber": 14,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Environmentalists try hard to make people consume less meat to combat climate change.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O"
+      },
+      "answer": "A",
+      "answerText": "Paragraph A",
+      "locatingSentence": "Advocates for the protection of the natural environment from destruction or pollution urge the public to eat less meat.",
+      "locatingSentenceIndex": 2,
+      "judgmentSentence": "Advocates for the protection of the natural environment from destruction or pollution urge the public to eat less meat.",
+      "judgmentSentenceIndex": 2,
+      "explanation": "环保人士劝公众少吃肉以应对气候变化；Environmentalists ↔ Advocates for the protection of the natural environment from destruction or pollution 压缩词与长定语等价 try hard to make people consume less meat ↔ urge the public to eat less meat 动词同义 to combat climate change ↔ As the scale and impacts of climate change become increasingly alarming, meat is a popular target for action 目的状语对应背景句",
+      "wrongOptionNotes": {
+        "B": "B段：讨论肉类与交通排放的比较，属答非所问",
+        "C": "C段：强调作者个人观点，张冠李戴",
+        "D": "D段：列举排放数据，无中生有",
+        "E": "E段：追溯误解来源，答非所问",
+        "F": "F段：分析评估方法差异，过度推理"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-b/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/match",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 40,
+      "localNumber": 15,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Recent research has shown that even if Americans quit eating meat altogether, the resulting reduction of greenhouse gases in the U.S. would be slight.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O"
+      },
+      "answer": "I",
+      "answerText": "Paragraph I",
+      "locatingSentence": "But according to one recent study, even if Americans eliminated all animal protein from their diets, they would reduce U.S. greenhouse gas emissions by only 2.6 percent.",
+      "locatingSentenceIndex": 36,
+      "judgmentSentence": "But according to one recent study, even if Americans eliminated all animal protein from their diets, they would reduce U.S. greenhouse gas emissions by only 2.6 percent.",
+      "judgmentSentenceIndex": 36,
+      "explanation": "全戒肉减排幅度仅轻微；Recent research has shown ↔ according to one recent study 句式重构 even if Americans quit eating meat altogether ↔ even if Americans eliminated all animal protein from their diets altogether 与 all 的同义 the resulting reduction of greenhouse gases in the U.S. would be slight ↔ they would reduce U.S. greenhouse gas emissions by only 2.6 percent only 加小百分比等于 slight",
+      "wrongOptionNotes": {
+        "A": "A段：只讲公众被呼吁少吃肉，无中生有",
+        "B": "B段：讨论肉类与交通排放比较的错误说法，答非所问",
+        "C": "C段：说弃肉非万灵药，属观点态度，偷换概念",
+        "D": "D段：列举美国排放数据反驳牲畜排放占比，张冠李戴",
+        "E": "E段：追溯误解源于FAO报告，答非所问",
+        "F": "F段：解释评估方法差异，过度推理",
+        "J": "J 给出的 total direct greenhouse gas emissions from U.S. livestock have declined by 11.3 percent since 1961 是过去已发生的事实，不是题干追问的全戒肉假设下的减排幅度。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-b/",
+        "answer": "I",
+        "raw": "I"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/match",
+        "answer": "I",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 41,
+      "localNumber": 16,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "More than half of the world's farmland is suitable only for animals like cows to graze on.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O"
+      },
+      "answer": "M",
+      "answerText": "Paragraph M",
+      "locatingSentence": "According to the FAO, as much as 70 percent of all agricultural land globally is range land that can only be utilized as grazing land for ruminant livestock.",
+      "locatingSentenceIndex": 53,
+      "judgmentSentence": "According to the FAO, as much as 70 percent of all agricultural land globally is range land that can only be utilized as grazing land for ruminant livestock.",
+      "judgmentSentenceIndex": 53,
+      "explanation": "一半以上农地只能放牧；More than half of the world's farmland ↔ as much as 70 percent of all agricultural land globally 笼统概括与具体百分比 is suitable only for animals like cows to graze on ↔ can only be utilized as grazing land for ruminant livestock ruminant livestock 举例为 cows",
+      "wrongOptionNotes": {
+        "A": "A段：谈环保倡议与征税，无中生有",
+        "B": "B段：谈肉类与交通排放比较，答非所问",
+        "C": "C段：谈作者研究观点，张冠李戴",
+        "D": "D段：列举美国排放数据，偷换概念",
+        "E": "E段：谈联合国报告结论，与题干无关",
+        "F": "F段：谈生命周期评估方法，过度推理"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-b/",
+        "answer": "M",
+        "raw": "M"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/match",
+        "answer": "M",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 42,
+      "localNumber": 17,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "The allegation that farm animals produce the world's largest portion of greenhouse gases is responsible for meat's bad reputation.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O"
+      },
+      "answer": "D",
+      "answerText": "Paragraph D",
+      "locatingSentence": "A healthy portion of meat's negative reputation centers on the assertion that livestock is the largest source of greenhouse gases worldwide.",
+      "locatingSentenceIndex": 11,
+      "judgmentSentence": "A healthy portion of meat's negative reputation centers on the assertion that livestock is the largest source of greenhouse gases worldwide.",
+      "judgmentSentenceIndex": 11,
+      "explanation": "全球最大温室气体来源之说致坏名声；The allegation that farm animals produce the world's largest portion of greenhouse gases ↔ the assertion that livestock is the largest source of greenhouse gases worldwide 断言类名词同义 is responsible for meat's bad reputation ↔ A healthy portion of meat's negative reputation centers on 因果方向同向",
+      "wrongOptionNotes": {
+        "A": "A段：只讲公众被呼吁少吃肉及征税建议，未提\"最大排放源\"这一指控与坏名声的关系，属答非所问",
+        "B": "B段：说肉类产温室气体超过整个交通部门的说法错误，谈的是\"与交通比较\"而非\"全球最大来源\"，属偷换概念",
+        "C": "C段：表达作者认为戒肉不是环保万灵药的观点，未涉及坏名声的成因，属无中生有",
+        "E": "E 解释的是 Why is there such a misconception，举的是 FAO 报告这一具体来源，而非题干追问的负面声誉的成因表述。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-b/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/match",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 43,
+      "localNumber": 18,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Raising farm animals makes it easier to meet people's nutritional needs.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O"
+      },
+      "answer": "L",
+      "answerText": "Paragraph L",
+      "locatingSentence": "Removing animals from U.S. agriculture would lower national greenhouse gas emissions to a small degree, but it would also make it harder to meet people's nutritional requirements.",
+      "locatingSentenceIndex": 45,
+      "judgmentSentence": "Removing animals from U.S. agriculture would lower national greenhouse gas emissions to a small degree, but it would also make it harder to meet people's nutritional requirements.",
+      "judgmentSentenceIndex": 45,
+      "explanation": "养畜利于满足营养需求；Raising farm animals ↔ Removing animals from U.S. agriculture 反向假设 makes it easier to meet people's nutritional needs ↔ would also make it harder to meet people's nutritional requirements 反向假设加反向程度词等于正向",
+      "wrongOptionNotes": {
+        "A": "A段：仅提到环保人士呼吁少吃肉，未涉及营养需求，属无中生有",
+        "B": "B段：讨论肉类生产与温室气体排放的错误说法，与营养需求无关，属答非所问",
+        "C": "C段：虽提及放弃肉类可能有营养后果，但未直接说明饲养家畜有助于满足营养需求，属过度推理",
+        "D": "D段：和E项均聚焦于温室气体排放的数据和误解来源，与题干营养需求无关，属答非所问",
+        "F": "F段：讨论分析方法差异，与题干无关，属答非所问",
+        "N": "N 写的是 Feeding this many people will raise immense challenges 与 Worldwide, livestock provides a livelihood for 1 billion people，而非题干所指养畜让营养需求更易满足这一因果。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-b/",
+        "answer": "L",
+        "raw": "L"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/match",
+        "answer": "L",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 44,
+      "localNumber": 19,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "The author doesn't believe giving up meat and meat products will be a cure-all for the environmental problem.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O"
+      },
+      "answer": "C",
+      "answerText": "Paragraph C",
+      "locatingSentence": "However, abandoning meat and meat products is not the environmental panacea(万灵药) many would have us believe.",
+      "locatingSentenceIndex": 9,
+      "judgmentSentence": "However, abandoning meat and meat products is not the environmental panacea(万灵药) many would have us believe.",
+      "judgmentSentenceIndex": 9,
+      "explanation": "戒肉非环境万灵药；The author doesn't believe giving up meat and meat products will be a cure-all ↔ abandoning meat and meat products is not the environmental panacea(万灵药) many would have us believe 比喻同义 for the environmental problem ↔ the environmental panacea 形容词到名词的还原",
+      "wrongOptionNotes": {
+        "A": "A段：只讲环保人士呼吁少吃肉，属于张冠李戴",
+        "B": "B段：反驳“肉类排放超过交通”的说法，答非所问",
+        "D": "D段：列举排放数据澄清比例，未谈戒肉是否万能，属无中生有",
+        "E": "E段：解释误解来源，与题干态度无关，属过度推理",
+        "F": "F段：分析FAO方法差异，亦答非所问"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-b/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/match",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 45,
+      "localNumber": 20,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Changes in America's farming technology and management in the past decades have increased efficiency and reduced greenhouse gas emissions in meat production.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O"
+      },
+      "answer": "J",
+      "answerText": "Paragraph J",
+      "locatingSentence": "Moreover, technological, genetic and management changes that have taken place in U.S. agriculture over the past 70 years have made livestock production more efficient and less greenhouse gas-intensive.",
+      "locatingSentenceIndex": 38,
+      "judgmentSentence": "Moreover, technological, genetic and management changes that have taken place in U.S. agriculture over the past 70 years have made livestock production more efficient and less greenhouse gas-intensive.",
+      "judgmentSentenceIndex": 38,
+      "explanation": "近几十年美国农业技术与管理变化降排；Changes in America's farming technology and management in the past decades ↔ technological, genetic and management changes that have taken place in U.S. agriculture over the past 70 years 并列三词同义 have increased efficiency and reduced greenhouse gas emissions in meat production ↔ have made livestock production more efficient and less greenhouse gas-intensive 形容词比较级与动词的同向改写",
+      "wrongOptionNotes": {
+        "B": "B段：反驳\"肉类排放超交通业\"的说法，与效率提升无关，属无中生有",
+        "C": "C段：强调弃肉非万灵药，偷换概念",
+        "D": "D 给出的是 in 2016 的截面数据如 3.9 percent，没有提到过去几十年农业技术与管理变化导致的下降，不符合题干追问的时间跨度。",
+        "E": "E段：讲FAO报告结论有误，答非所问",
+        "F": "F段：分析方法差异，过度推理。语法点：首句含that引导的定语从句修饰changes，句中\"less greenhouse gas-intensive\"为比较结构，后句while引导对比状语从句。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-b/",
+        "answer": "J",
+        "raw": "J"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/match",
+        "answer": "J",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 46,
+      "localNumber": 21,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What gives rise to our worry about careers apart from money?",
+      "options": {
+        "A": "Fear of being judged in a snobbish manner.",
+        "B": "The prospect of facing fault-finding managers.",
+        "C": "The ruthless way employees are often treated.",
+        "D": "Fright at the difficulty in hunting for a job."
+      },
+      "answer": "A",
+      "answerText": "Fear of being judged in a snobbish manner.",
+      "locatingSentence": "Partly it's to do with money, but there's a psychological aspect to our fears as well.",
+      "locatingSentenceIndex": 2,
+      "judgmentSentence": "ready to judge us ruthlessly and swiftly: a person we can call a snob",
+      "judgmentSentenceIndex": 3,
+      "explanation": "What gives rise to our worry about careers apart from money? 问的是一个具体原因，且用排除句式锁定方向，属典型细节题而非推断题；主干 What gives rise to our worry，gives rise to 是固定搭配，等于 cause；apart from money 是介词短语作状语，意为「除金钱之外」，提示原文里还另有一因。结构简单，无陷阱。；预判要的是「金钱之外的心理因 = 怕被评判」，A 项 Fear of being judged in a snobbish manner 把「心理因—怕—被评判—被势利者」四要素全部覆盖",
+      "wrongOptionNotes": {
+        "B": "无中生有。原文谈的是 a person we can call a snob，并未把恐惧对象限定为 fault-finding managers——经理只是势利者的一种可能，但原文没说",
+        "C": "偷换概念。原文是「我们怕被人评判」（we are judged），主体是 we；选项 The ruthless way employees are often treated 主语变成 employees，且 treated 把视角换成了「被对待」，与原文 judge us ruthlessly 的「评判」含义不一致",
+        "D": "答非所问。Fright at the difficulty in hunting for a job 谈的是「找工作难」，本质仍属经济或金钱因；而题干用 apart from money 明确把金钱因排除在外"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-c/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/reading-1",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 47,
+      "localNumber": 22,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What do we learn from the passage about today's snobs?",
+      "options": {
+        "A": "They try hard to dig into a person's past.",
+        "B": "They draw a rigid conclusion about people.",
+        "C": "They judge a person by their occupation.",
+        "D": "They tend to place people in a social context."
+      },
+      "answer": "C",
+      "answerText": "They judge a person by their occupation.",
+      "locatingSentence": "Nowadays, the snob cares about one thing only: what you do for a living.",
+      "locatingSentenceIndex": 6,
+      "judgmentSentence": "the snob cares about one thing only",
+      "judgmentSentenceIndex": 6,
+      "explanation": "What do we learn from the passage about today's snobs? 问的是当代势利者的客观特征，未含推断信号；主干 What do we learn from the passage about today's snobs，about today's snobs 作 learn 的间接宾语，about 引出询问对象。结构简单，无陷阱。；预判核心是「只看职业」，C 项 They judge a person by their occupation. 把「只看」显性化为「以...为判断依据」，吻合",
+      "wrongOptionNotes": {
+        "A": "与原文相反。原文说今天势利者只看职业；至于 dig into a person's past（挖某人的过去），对应的是 In the past, that might be your ancestry and royal connections——但那是说「过去势利者看祖宗」，不是「今天势利者挖过去」，正话反说",
+        "B": "答非所问。A snob is anyone who takes a relatively small part of us and uses it to come to a rigid conclusion 是势利者的通用定义，不专属于今天；题问的是 today's snobs 与过去相比的独有特征，应取 cares about... what you do for a living",
+        "D": "偷换概念。in any new social context is 'What do you do?' 是描写「在新社交场合问问题」的情境，不是「势利者把人放在某种社交语境里评判」；选项 tend to place people in a social context 把这一场景偷换成势利者的主动行为"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-c/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/reading-1",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 48,
+      "localNumber": 23,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What does the author say about people's interest in material goods?",
+      "options": {
+        "A": "It is the cause for condemnation of their greed.",
+        "B": "It has a lot to do with the comforts they provide.",
+        "C": "It arouses pity rather than respect from the wealthy.",
+        "D": "It arises from their craving for social recognition."
+      },
+      "answer": "D",
+      "answerText": "It arises from their craving for social recognition.",
+      "locatingSentence": "It has to do with a hunger for the respect and esteem that is only available in our societies through the acquisition of material goods.",
+      "locatingSentenceIndex": 11,
+      "judgmentSentence": "only available in our societies through the acquisition of material goods",
+      "judgmentSentenceIndex": 11,
+      "explanation": "What does the author say about people's interest in material goods? 问的是作者就该现象给出的明示论断，仍属细节题范畴；主干 What does the author say about people's interest in material goods，介词 about 引出谈论对象 people's interest in material goods。结构简单，无陷阱。；预判的核心三要素：第一是「渴求」（hunger 对应 craving）、第二是对象是「社会层面的尊重」（respect and esteem 对应 social recognition）、第三是驱动了对物质的兴趣（arises from）。D 项三要素全中",
+      "wrongOptionNotes": {
+        "A": "与原文相反。we shouldn't condemn them for their greed 明确反对「把对物质的兴趣等同于贪婪并加以谴责」；选项 It is the cause for condemnation of their greed 把「对物质兴趣」说成「谴责其贪婪的原因」，与作者立场相反",
+        "B": "无中生有。the comforts they provide 指物质带来的「舒适」，但 P6 谈的是「通过物质获得尊重」，不是「物质提供舒适」——comfort 维度是选项凭空添加的",
+        "C": "张冠李戴。原文 we should pity them for the intensity of their need for love 说「我们应怜悯豪车车主对爱的渴求」——施动者是「我们」，对象是「豪车车主」；选项 It arouses pity rather than respect from the wealthy 却说「（兴趣）引起富人的怜悯而非尊重」，施动者变成了 the wealthy、且把 respect 与 pity 错误对立"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-c/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/reading-1",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 49,
+      "localNumber": 24,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What kind of people do snobs deem worth respect and esteem?",
+      "options": {
+        "A": "Those with fame and fortune.",
+        "B": "Those with regimented minds.",
+        "C": "Those with intelligence and imagination.",
+        "D": "Those with qualities lying hidden in disguise."
+      },
+      "answer": "A",
+      "answerText": "Those with fame and fortune.",
+      "locatingSentence": "For snobs, it is the already acclaimed and already successful who are the only ones worthy of respect.",
+      "locatingSentenceIndex": 16,
+      "judgmentSentence": "the already acclaimed and already successful",
+      "judgmentSentenceIndex": 16,
+      "explanation": "What kind of people do snobs deem worth respect and esteem? 问的是被势利者认定值得尊重的具体人群类别，是文中明示的事实；主干 What kind of people do snobs deem worth respect and esteem，deem 是「认为、视为」的正式动词，等于 consider；worth respect and esteem 作 deem 的宾语补足语。需注意 deem 不是常见词，但句式 deem sb. worth doing/sth. 与 consider sb. worth 同构。；预判核心是「已获得外在声名地位的人」，A 项 Those with fame and fortune 用名词 fame and fortune 浓缩了 acclaimed 与 successful 两个分词",
+      "wrongOptionNotes": {
+        "B": "张冠李戴。There is no room in their timid regimented minds 中的 regimented minds 是描写势利者 their 的心智状态（胆怯、刻板），不是「被尊重的对象」；选项把势利者的特征张冠到「被尊重者」头上",
+        "C": "与原文相反。At the root of snobbery is a lack of imagination and confidence 说势利者缺乏想象力；someone might be clever, kind or good—and yet somehow have been overlooked entirely by society 说「聪明、善良的人反而被社会忽略」——这部分人恰恰是势利者「看不到」的，而不是势利者尊敬的对象",
+        "D": "与原文相反。their qualities lying hidden beneath an unfamiliar veil 中的「品质藏于陌生面纱之下」，主体仍是被社会忽略的、品质未显的人，正是势利者「看不见」而非「尊敬」的对象"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-c/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/reading-1",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 50,
+      "localNumber": 25,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What does the author imply we should do to avoid being snobbish?",
+      "options": {
+        "A": "Be aware there has never been such a thing as a better or worse person.",
+        "B": "Be kind to and curious about those who we happen to meet in our lives.",
+        "C": "Realize that better or worse keeps changing in unexpected ways.",
+        "D": "Judge people on the basis of their distinctive character traits."
+      },
+      "answer": "B",
+      "answerText": "Be kind to and curious about those who we happen to meet in our lives.",
+      "locatingSentence": "And because we are such poor judges of the worth of others, our ultimate duty remains to be kind, good, curious and imaginative about pretty much everyone who ever crosses our path.",
+      "locatingSentenceIndex": 19,
+      "judgmentSentence": "to be kind, good, curious and imaginative about pretty much everyone who ever crosses our path",
+      "judgmentSentenceIndex": 19,
+      "explanation": "What does the author imply we should do 中的 imply 是明确的推断信号词，要求由作者明示主张做「一步逻辑延伸」得出建议；主干 What does the author imply we should do，to avoid being snobbish 是不定式作目的状语；being snobbish 是 avoid 的动名词宾语（avoid 后只跟 v-ing）。结构简单，无陷阱。；预判三要素：第一是态度（善良、好奇）、第二是对象（每一个相遇者）、第三是语气（建议、应该）。B 项以祈使句 Be kind to and curious about those who we happen to meet 三要素全中",
+      "wrongOptionNotes": {
+        "A": "与原文相反。原文 The true answer to snobbery is not to say that there is no such thing as a better or worse person 明确反对「无所谓好人坏人」这种说法；选项 there has never been such a thing as a better or worse person 却正是被作者明确否定的命题",
+        "C": "偷换概念。better or worse exist in constantly unexpected places 说的是「好坏的人出现在意想不到的地方」——位置出乎意料；选项 better or worse keeps changing in unexpected ways 把它偷换成「好坏不断以意想不到的方式变化」——把空间分布偷换成动态变化",
+        "D": "与原文相反。carry none of the outward signs of distinction 直白说「不带任何显赫的外在标志」；选项 Judge people on the basis of their distinctive character traits 却要求依据「显著的性格特征」判断人，与原文明确否定的方向一致"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-c/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/reading-1",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 51,
+      "localNumber": 26,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What do we learn about the gender pay gap in the US during the 1980s?",
+      "options": {
+        "A": "It was being slowly closed.",
+        "B": "It was shrinking rapidly.",
+        "C": "It started to yawn.",
+        "D": "It remained substantial."
+      },
+      "answer": "B",
+      "answerText": "It was shrinking rapidly.",
+      "locatingSentence": "But in the US in the 1980s, they began to catch up—fast. During that decade, the gender pay gap closed by about one percentage point a year.",
+      "locatingSentenceIndex": 2,
+      "judgmentSentence": "closed by about one percentage point a year",
+      "judgmentSentenceIndex": 3,
+      "explanation": "What do we learn about the gender pay gap in the US during the 1980s 直接问一个客观时间段的客观状况，没有 infer / imply / main idea 这类信号。；题干主干是 What do we learn about the gender pay gap，in the US during the 1980s 是修饰 \"the gender pay gap\" 的时间地点状语，句子结构简单、无陷阱。；预判强调\"差距在 1980 年代快速缩小\"，It was shrinking rapidly 与之完全等值，且未引入任何额外含义，直接锁定 B。",
+      "wrongOptionNotes": {
+        "A": "与原文相反。It was being slowly closed 把原文的 fast 偷换成 slowly，方向完全相反。",
+        "C": "张冠李戴。It started to yawn 借用 the gap remains yawning 制造关联，但 yawning 在原文描述的是 P2 之后趋势停滞后差距依旧巨大的状态，不是 1980 年代发生的事，属于张冠李戴。",
+        "D": "答非所问。It remained substantial 描述的是 Women have historically been paid less 这种历史背景下的总体状态，并不针对题干所问的 1980 年代特征。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-c-2/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/reading-2",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 52,
+      "localNumber": 27,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What happened with the introduction of state and federal family leave policies?",
+      "options": {
+        "A": "The process towards salary equity at work began to reverse.",
+        "B": "The rate of gender wage convergence started to fall noticeably.",
+        "C": "The trend of women returning to work after childbirth started.",
+        "D": "The narrowing of the gender pay gap attracted more attention."
+      },
+      "answer": "B",
+      "answerText": "The rate of gender wage convergence started to fall noticeably.",
+      "locatingSentence": "After family leave was introduced in the US, in fact, the rate of gender wage convergence fell to just 0.03 percentage points per year, and has remained there ever since.",
+      "locatingSentenceIndex": 9,
+      "judgmentSentence": "the rate of gender wage convergence fell to just 0.03 percentage points per year",
+      "judgmentSentenceIndex": 9,
+      "explanation": "What happened with the introduction of... 问的是政策推行这一具体事件之后的客观结果，是典型的事实型提问。；with the introduction of state and federal family leave policies 是介词短语作状语，提示时间背景；句子无从句、无否定，结构平铺直叙。；选项几乎逐词保留了 the rate of gender wage convergence...fell 的主干，只把后面的具体数字抽象化，是最高度等值的同义替换，直接锁定 B。",
+      "wrongOptionNotes": {
+        "A": "张冠李戴。The process towards salary equity at work began to reverse 借用 that progress began to reverse during the pandemic，但原文的\"反转\"发生在大流行期间，不是家庭休假政策引入之后。",
+        "C": "无中生有。The trend of women returning to work after childbirth started 借用 helped those women to stay in the workplace—instead of dropping out to have families，但原文只说政策让一些女性留下来，没有说\"产后返岗成为新趋势\"，且这不是题干\"introduction后发生了什么\"的核心结果。",
+        "D": "无中生有。The narrowing of the gender pay gap attracted more attention 把\"差距缩小\"和\"引起更多关注\"拼接在一起，但原文从未提及关注度变化，是凭空捏造。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-c-2/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/reading-2",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 53,
+      "localNumber": 28,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What partly accounts for the slip in women's salaries?",
+      "options": {
+        "A": "The insufficient motivation women generally have for career advancement.",
+        "B": "The opportunities numerous women give up for pay raise and promotion.",
+        "C": "The huge amounts of time and energy women spend taking care of the family.",
+        "D": "The lack of policy support from government and business corporations."
+      },
+      "answer": "C",
+      "answerText": "The huge amounts of time and energy women spend taking care of the family.",
+      "locatingSentence": "Part of this is because women take on more of the unpaid labor at home, which can eat into time available for work and energy for career advancement.",
+      "locatingSentenceIndex": 15,
+      "judgmentSentence": "eat into time available for work and energy for career advancement",
+      "judgmentSentenceIndex": 15,
+      "explanation": "What partly accounts for the slip in women's salaries 问的是导致薪水下滑的部分原因，答案应在原文有明确文本对应，不需推断。；题干主干 What partly accounts for the slip，in women's salaries 修饰 slip；副词 partly 提示原文只承担\"部分\"原因，不要求穷尽所有因素。；C 同时包含\"时间和精力\"与\"照顾家庭\"两个核心要素，对应定位句的两段含义，是定位句的高度同义改写，直接锁定 C。",
+      "wrongOptionNotes": {
+        "A": "无中生有。The insufficient motivation women generally have for career advancement 把原因归结为女性自身\"职业发展动力不足\"，原文从未做出此种心理动机层面的归因。",
+        "B": "与原文相反。The opportunities numerous women give up for pay raise and promotion 暗示女性\"主动放弃\"涨薪机会，但原文 mothers are passed over for raises and promotion 是被动语态——她们是\"被跳过\"，不是\"主动放弃\"。",
+        "D": "与原文相反。The lack of policy support from government and business corporations 把原因归为\"缺乏政策支持\"，但原文恰恰相反：政策（family leave）已经引入并提供支持，问题反而出在政策支持的副作用上。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-c-2/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/reading-2",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 54,
+      "localNumber": 29,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What does the new study say about wage parity?",
+      "options": {
+        "A": "It would have stalled if those controllable problems had not been addressed.",
+        "B": "It would have halted if company and government had not worked together.",
+        "C": "It would have been achieved with the complete erasure of gender biases.",
+        "D": "It would have been attained with the continuation of the 1980s trend."
+      },
+      "answer": "D",
+      "answerText": "It would have been attained with the continuation of the 1980s trend.",
+      "locatingSentence": "The study doesn't go into that question, other than to say that if the 1980s trend continued, we would have been at parity by now.",
+      "locatingSentenceIndex": 18,
+      "judgmentSentence": "we would have been at parity by now",
+      "judgmentSentenceIndex": 18,
+      "explanation": "What does the new study say about wage parity 要求复述研究的明确表述，而非读者推论，属于细节复述。；题干是简单疑问句，about wage parity 是介词短语作 say 的状语；结构简单。；D 把虚拟条件 if the 1980s trend continued 和结果 would have been at parity 一一对应，无缺漏无外加，是定位句最严格的同义改写。",
+      "wrongOptionNotes": {
+        "A": "与原文相反。It would have stalled if those controllable problems had not been addressed 借用 once those less uncontrollable problems had been addressed 制造对应，但原文是\"问题已被解决之后还会有别的问题\"，选项却说\"如果没解决就会停滞\"，方向颠倒。",
+        "B": "无中生有。It would have halted if company and government had not worked together 把\"公司和政府合作\"作为条件，但原文从未提及二者协同与否，只是说休假可由 company or government policy 支持。",
+        "C": "过度推断。It would have been achieved with the complete erasure of gender biases 借用 through the erasure of things like bias，但原文用了 things like bias 这种举例口吻，且只是 if 假设下的推测，并未说\"完全消除偏见就能实现\"。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-c-2/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/reading-2",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 55,
+      "localNumber": 30,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What prevents women from achieving parity with men in the final analysis?",
+      "options": {
+        "A": "Ignoring biases against women in the workplace.",
+        "B": "Giving birth to children and taking care of them.",
+        "C": "Failing to mandate breaks for childbirth and care.",
+        "D": "Lacking resources to address biological problems."
+      },
+      "answer": "B",
+      "answerText": "Giving birth to children and taking care of them.",
+      "locatingSentence": "If women's gains in the 1980s were made through the erasure of things like bias, once those less uncontrollable problems had been addressed, there would still have been an issue with women—who are the ones to bear children and take care of them in the early weeks because of biological factors like the ability to breastfeed, forcing them to take breaks, whether or not those breaks were mandated.",
+      "locatingSentenceIndex": 20,
+      "judgmentSentence": "who are the ones to bear children and take care of them in the early weeks",
+      "judgmentSentenceIndex": 20,
+      "explanation": "What prevents women from achieving parity with men in the final analysis 询问作者最终归因，答案对应原文末段一句明确归因句，不需多步推理。；prevents women from achieving parity with men 是 prevent sb from doing sth 结构；in the final analysis 是状语，意为\"归根结底\"，需要识别这个固定搭配才能锁定原文末段。；B 把末段长句中的两个核心动作（生育 + 照护）抽出并列，正好对应预判中的\"生育和照顾孩子\"两层根因，是最纯粹的同义改写，直接锁定 B。",
+      "wrongOptionNotes": {
+        "A": "与原文相反。Ignoring biases against women in the workplace 把原因归为\"忽视偏见\"，但原文 through the erasure of things like bias 恰是说偏见已被消除，且作者强调即便消除之后仍有问题——并非\"忽视\"导致。",
+        "C": "与原文相反。Failing to mandate breaks for childbirth and care 把\"不强制规定休假\"作为最终原因，但原文 whether or not those breaks were mandated 明确指出强制与否都没用，最终原因不是强制不强制。",
+        "D": "无中生有。Lacking resources to address biological problems 借用 biological factors like the ability to breastfeed，但原文从未说\"缺乏资源去解决生物学问题\"，且作者立场是生物学因素本身就难以绕开，不是资源问题。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-2/part3-section-c-2/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 141,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/141/reading-2",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 141,
+        "similarity": 0.994,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.984,
+          "C1": 1.0,
+          "C2": 0.994
+        },
+        "minimumSectionSimilarity": 0.984,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    }
+  ],
+  "summary": {
+    "questionCount": 30,
+    "verifiedCount": 30,
+    "unverifiedCount": 0,
+    "rawScore": 248.5
+  }
+}

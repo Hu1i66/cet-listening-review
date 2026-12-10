@@ -4,14 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fc">
-  <title>四六级听力 · 逐题复盘</title>
+  <title>四六级真题 · 听力与阅读复盘</title>
   <link rel="stylesheet" href="style.css?v=20261210-7">
-  <script type="module" src="app.js?v=20261210-7"></script>
+  <link rel="stylesheet" href="selection-translate.css?v=20261210-1">
+  <link rel="modulepreload" href="app.js?v=20261210-10">
+  <link rel="modulepreload" href="grading.js?v=20261209-14">
+  <script type="module" src="app.js?v=20261210-10"></script>
+  <script type="module" src="selection-translate.js?v=20261210-4"></script>
 </head>
 <body>
+  <script id="catalog-bootstrap" type="application/json"></script>
   <header class="top">
     <div class="top-inner">
-      <div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14v4a2 2 0 0 0 2 2h2v-8H5a2 2 0 0 0-2 2Zm18 0v4a2 2 0 0 1-2 2h-2v-8h2a2 2 0 0 1 2 2Z"/></svg></span><span id="brand-title">四六级听力</span></div>
+      <div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14v4a2 2 0 0 0 2 2h2v-8H5a2 2 0 0 0-2 2Zm18 0v4a2 2 0 0 1-2 2h-2v-8h2a2 2 0 0 1 2 2Z"/></svg></span><span id="brand-title">四六级真题</span></div>
       <div id="level-switch" class="level-switch" role="group" aria-label="切换考试级别" hidden>
         <button type="button" data-level="4" aria-pressed="false">四级</button>
         <button type="button" data-level="6" aria-pressed="false">六级</button>
@@ -26,6 +31,7 @@
         <a class="button" id="paper" target="_blank" rel="noopener">打开练习卷 <span aria-hidden="true">↗</span></a>
         <button id="full" class="button" disabled><span aria-hidden="true">▷</span> 播放整套</button>
         <button id="grade-toggle" class="button primary" aria-controls="grading" disabled>整套判分</button>
+        <a class="button" href="reading/">六级阅读拆解</a>
       </div>
     </div>
     <section id="loading-panel" class="loading-panel" role="status" aria-live="polite" aria-busy="true">

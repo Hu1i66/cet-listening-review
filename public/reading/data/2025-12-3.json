@@ -1,0 +1,2207 @@
+{
+  "id": "2025-12-3",
+  "title": "2025年12月 · 第3套",
+  "verified": true,
+  "source": "https://english-exam.lazynote.cn/cet6/paper/2025-12-3/",
+  "accessedAt": "2026-12-10",
+  "sourceSetMapping": {
+    "paperId": 144,
+    "similarity": 0.992,
+    "sectionSimilarity": {
+      "A": 0.993,
+      "B": 0.98,
+      "C1": 1.0,
+      "C2": 0.996
+    },
+    "minimumSectionSimilarity": 0.98,
+    "contentVerified": true,
+    "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+  },
+  "sections": {
+    "A": {
+      "title": "选词填空",
+      "instructions": "Directions: Read the following passage carefully and choose the best word for each blank from the word bank. You may not use any of the words in the bank more than once.",
+      "paragraphs": [
+        "It's best to think of an accent as a distinct, systematic and rule-governed way of speaking. Accent is not a ____26____ for dialect, but it's related. Dialect is an umbrella term for the way a community pronounces words, creates words, and orders words; accent refers to that first part only.",
+        "Many ____27____ presume that there is a single standard way of speaking in each country, with one single standard accent, and that this perceived standard is ____28____ the best form of speech, but linguists(语言学家) often point out that the concept of a standard accent is better understood as an ideal rather than a ____29____. In other words, no one speaks \"standard English\"; rather, it is an imagined way of using language that exists only in grammar and style books.",
+        "One reason linguists agree there is no one true standard is that, through the years, there have been ____30____ supposed standards, depending on time and place. The standard for English in British newsreels(新闻片) from the 1950s, for example, differs greatly from the standard found on American national news broadcasts today. In fact, there has never been a single standard that's been fully agreed upon — and broadcast outlets across the ____31____ have never consistently held to those standards anyway.",
+        "Even so, this idea of a standard accent is ____32____ and many workplace and educational environments perpetuate the idea that accents that ____33____ from the current standard are less appropriate, or even inappropriate. Scholars have found that southern US accent features are more accepted in ____34____ such as government, law and service-oriented workplaces, but less accepted in the technology sector. The acceptability of nonstandard accents may ____35____ with differences in class and culture, with newer or higher prestige industries expecting more standard speech in the workplace."
+      ],
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "affix"
+        },
+        {
+          "letter": "B",
+          "word": "correlate"
+        },
+        {
+          "letter": "C",
+          "word": "deviate"
+        },
+        {
+          "letter": "D",
+          "word": "domains"
+        },
+        {
+          "letter": "E",
+          "word": "influential"
+        },
+        {
+          "letter": "F",
+          "word": "inherently"
+        },
+        {
+          "letter": "G",
+          "word": "laymen"
+        },
+        {
+          "letter": "H",
+          "word": "multiple"
+        },
+        {
+          "letter": "I",
+          "word": "properties"
+        },
+        {
+          "letter": "J",
+          "word": "reality"
+        },
+        {
+          "letter": "K",
+          "word": "reciprocally"
+        },
+        {
+          "letter": "L",
+          "word": "specimen"
+        },
+        {
+          "letter": "M",
+          "word": "spectrum"
+        },
+        {
+          "letter": "N",
+          "word": "synonym"
+        },
+        {
+          "letter": "O",
+          "word": "unanimous"
+        }
+      ]
+    },
+    "B": {
+      "title": "长篇阅读",
+      "instructions": "Directions: Match each statement with the paragraph that contains the information. A paragraph may be selected more than once.",
+      "paragraphs": [
+        {
+          "letter": "A",
+          "text": "Timed traffic lights are set according to schedules that are supposed to coordinate with peak traffic hours. Cities need to monitor and update signal light time schedules at least every two years to keep these systems effective. In Los Angeles, California, an ambitious project to go a step further and synchronize(使同步) every red light in Los Angeles cost over 400 million dollars. Ask a resident of the city and they are likely to agree that saving time on the road is well worth it. If implemented nationwide, synchronization could shave 10% off traffic congestion(堵塞) and 20% off air pollution. Congestion costs time, money, and lives. Big data can help improve how millions of people safely share the road. However, none of this would be possible without the traffic light!"
+        },
+        {
+          "letter": "B",
+          "text": "The first traffic light was invented in London in the 1860's, but it was hardly recognizable — or effective. It had been adapted from the railroad signal system by a railway manager, John Peak Knight, in 1868. The railroads used red gas lights at night to signal stops and green gas lights during the daytime. Knight installed a similar gas light, semaphore(臂板信号) system near London's Westminster Bridge in December of 1868."
+        },
+        {
+          "letter": "C",
+          "text": "The life of the first traffic light signal was short-lived. A gas leak caused one of the signal lights to explode on its police officer operator within a month of being installed."
+        },
+        {
+          "letter": "D",
+          "text": "Automating traffic signals stalled after the London incident. Forty years passed before cars crowding city streets urged the development of traffic lights in the United States. London would not see another traffic light until 1929."
+        },
+        {
+          "letter": "E",
+          "text": "The United States is a car culture like no other country. Unlike most European cities that started urban planning when horses were high-tech, many cities in the United States were designed around urban sprawl, suburban tracts, and motor cars."
+        },
+        {
+          "letter": "F",
+          "text": "As traffic and cities grew, so did the race to solve growing traffic problems. The first traffic signals were semaphores. Semaphores are towers with moving arms signaling for traffic to stop or go. They could be manual or automatic. There was no consistent design. Various models were invented and put into place in cities as the need arose."
+        },
+        {
+          "letter": "G",
+          "text": "In 1912, Lester Wire was a police officer exhausted by traffic at Main Street and 200 South. He developed a manually switched stop light. The four-sided box, raised on a ten-foot pole, looked like a birdhouse and was operated manually by an officer. The officer would flip a switch to change between the dipped red and green lights."
+        },
+        {
+          "letter": "H",
+          "text": "Like the 1910 semaphore, the first electric signal used words. However, the words were no longer written on arms that raised and fell. The words \"stop\" or \"move\" were on lights. The posts lit up on each of four corner-posts around an intersection(十字路口). It was not automated, though. A booth with an operator was required to flip the switches."
+        },
+        {
+          "letter": "I",
+          "text": "The system allowed police officers to move from the middle of the street to a corner. From that vantage(有利地位), an officer could oversee the crowd. If an emergency vehicle came, the officer could flip a switch and clear the intersection by triggering all red lights. The emergency vehicle could now pass effortlessly. Finally, in San Francisco the first red and green electric light system that could be operated automatically (or manually) was introduced in 1917."
+        },
+        {
+          "letter": "J",
+          "text": "In 1920, the first three-color light system was introduced in Detroit — also known as Motor City, USA. The evolution of traffic light signals could not have a more appropriate context than Motor City. Ford Motor Company was founded in Detroit in 1903 (and other motor companies followed). Ford made cars affordable for more common people, rather than the wealthy, by creating larger scale factory production."
+        },
+        {
+          "letter": "K",
+          "text": "Stop and go were insufficient for the new volumes of cars zooming through intersections. Streets were full of new numbers of cars in addition to delivery wagons, bustling crowds, bicycles, horse-drawn carriages, and street cars. The introduction of the cautionary yellow light helped increase driver safety, decreasing accidents that come from running red lights."
+        },
+        {
+          "letter": "L",
+          "text": "Stop lights were incredibly important in chaotic city streets. Crosswalks weren't even introduced until 1951. The first pedestrian fatality in the United States was in 1899."
+        },
+        {
+          "letter": "M",
+          "text": "The development of the modern traffic light may have started in London, but it grew up in the United States. In Cleveland, an African-American inventor named Garrett Morgan came up with an affordable, patented traffic signal. The yellow light made intersections safer than the old stop and go system. The new design was inexpensive enough that it allowed the installation of a lot more lights."
+        },
+        {
+          "letter": "N",
+          "text": "Morgan sold the patent to General Electric — and the spread of the traffic light was green lighted. Green means go. It is that simple, but it's still best to check both ways for oncoming traffic that may not be paying attention or is running the light. Yellow means slow down and prepare to stop. It does not mean full-throttle(全速) ahead. While you may get away with gunning it into the intersection, running a yellow can lead to tickets and dangerous accidents. Red lights are a clear and consistent warning to stop. Even where right turns are allowed on red lights, you must come to a complete stop before turning right. You must also yield to any through traffic, which has the right of way. In most states and cities, you can take a right on red unless otherwise indicated. New York City does not allow a right on red."
+        },
+        {
+          "letter": "O",
+          "text": "Red arrows mean you cannot turn right on a red in most states. The green arrow, in these cases, is the only time you can make the turn. However, you can take a right on a red arrow after a full stop in the states of Illinois, Kansas, Louisiana, Maryland, Michigan, New Hampshire, North Dakota, Oregon, South Carolina, Utah, Washington State and Wyoming."
+        },
+        {
+          "letter": "P",
+          "text": "Flashing Red is the same as a stop sign, generally used at four-way intersections where there is minimal traffic. When arriving at a flashing red light, make a full and complete stop. Flashing Red Arrows similarly mean to stop and then proceed to take the turn. Flashing Yellow lights mean yield or signal caution, like outside of a fire station. There are no all-direction flashing yellow lights, since it is prohibited in the United States. If you have a flashing yellow light, you are to yield to oncoming traffic."
+        },
+        {
+          "letter": "Q",
+          "text": "Flashing Yellow Arrows are part of a four-signal traffic light. These are used in some states after a protected green turn signal, or arrow, but before a steady yellow arrow. When a flashing yellow arrow is shown, you can take the turn after yielding to pedestrians and traffic. Steady Yellow Arrows maintain the normal yellow light caution in three-light signals, meaning to stop or prepare to stop. In a four-signal system that has a flashing yellow arrow, the steady yellow arrow is a signal that the yield period is ending. The red arrow is about to start. Vehicles should stop if safely possible. Traffic tickets are possible for running a steady yellow arrow."
+        },
+        {
+          "letter": "R",
+          "text": "Traffic light meaning is fairly consistent across the board with various deviations. Green means it's safe to proceed (though you should still exercise caution). Yellow means caution and yield. Red means danger and stop. Always drive defensively and obey traffic signals."
+        }
+      ]
+    },
+    "C": {
+      "title": "仔细阅读",
+      "instructions": "Directions: Read each passage carefully and choose the best answer to each question from the four choices marked A, B, C and D.",
+      "articles": [
+        {
+          "id": "C1",
+          "title": "Passage One",
+          "paragraphs": [
+            {
+              "text": "Mindfulness has been shown to have a number of meaningful health benefits — it can help reduce anxiety and promote healing in those suffering from chronic illness."
+            },
+            {
+              "text": "The practice is based on an insight first described in ancient Buddhist texts that human beings have the capacity to observe experience without being caught up in it. This means simply that it is possible to observe ourselves having a craving, or a happy thought, or even a scary emotion, without reacting in the moment in a way that amplifies the feeling or sends the mind spiraling off into thinking about old memories or anticipating events."
+            },
+            {
+              "text": "This practice of mindfulness can help calm the mind and the body as we learn not to react to experience with likes and dislikes or judgments of good and bad. It does not make us cold or indifferent but more fully present."
+            },
+            {
+              "text": "One of the challenges of practicing mindfulness in our contemporary world is that there has been a profound transformation in human attention. The artist Jenny Odell argues that in our \"attention economy\" human attention has been transformed into a commodity that big corporations buy and sell. This economy rests on a technological revolution of mobile phones and social media that makes it possible for corporations to target our attention with their content at every moment."
+            },
+            {
+              "text": "The devices most people use are a perpetual diversion from the present moment. The result is that it can feel as though our ability to focus, and be fully present, has been stolen. But mindfulness can help us resist the attention economy and relish the things that make life special, like being together with those we love."
+            },
+            {
+              "text": "Most mindfulness research focuses on the individual benefits of the practice, but some scholars assert that we can not only practice mindfulness for ourselves but also practice it for others. It can help us build stronger, healthier relationships."
+            },
+            {
+              "text": "The sad truth is that living in the attention economy, most of us have become bad listeners. However, just as it is possible to watch ourselves having an experience without reacting, it's possible to watch another person have an experience without getting tied up in reactivity and judgment."
+            },
+            {
+              "text": "The gift of mindfulness is a practice of listening with compassion to others describe their experiences. To give this gift means putting away your phone, turning off social media, and setting aside other common distractions. It means practicing being fully present in another person's presence and listening to them with complete attention without judgment, while resisting the urge to make the interaction about you."
+            },
+            {
+              "text": "If we judge the value of gifts based on their price, this gift may seem worthless, but in a distracted world, it is a precious one."
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "title": "Passage Two",
+          "paragraphs": [
+            {
+              "text": "The other day I had to log into a service I hadn't used before. Since I was a new user, the website decided that it needed to check I wasn't a robot and so set me a Captcha test to determine whether the user is a person or a machine."
+            },
+            {
+              "text": "I was presented with an image of a roadside scene over which was laid a grid. My \"challenge\" was to click on each cell in the grid that contained a traffic sign. I did so, a bit irritated. Then I was presented with another image and another grid — also with a request to identify road signs. Like a lamb, I complied, after which the website accepted my input."
+            },
+            {
+              "text": "And then I realised what I had been doing was adding to a dataset for training the machine-learning software that guides self-driving cars. So, to gain access to an automated service that will benefit financially from my input, I first have to do some unpaid labor to help improve the performance of autonomous vehicles."
+            },
+            {
+              "text": "Neat, eh? But note also the delicious additional irony that the Captcha is described as an \"automated Turing test\". The Turing test was conceived, you may recall, as a way of enabling humans to determine whether a machine could respond in such a way that one couldn't tell whether it was a human or a robot. So we have wandered into a world in which machines make us do tricks to prove that we are humans!"
+            },
+            {
+              "text": "The strangest aspect of this unparalleled shift is how under-discussed it has been. The metaphor of the boiling frog comes to mind. Have we become so subtly conditioned by digital technology that we don't see what's been happening to us? Have we been conditioned to accept a world governed by \"smart\" tech, trading convenience to the point where we become a bit like machines ourselves?"
+            },
+            {
+              "text": "In a recent startling and thoughtful book, two scholars — Brett Frischmann, a law professor, and Evan Selinger, a philosopher — argue that the answer to that question is \"yes\"."
+            },
+            {
+              "text": "And they're right. There's nothing technophobic(技术恐惧的) about that. We shape our tools and then our tools shape us. Technology is supposed to provide tools that serve human ends. But, as the machine-learning Captcha demonstrates, a significant proportion of digital tech now sees (and uses) humans as means to ends that are not ours. In the process, they reduce us to the status of cheery rats running on treadmills(踏车) designed by people who do not have our interests at heart. So back to the frog metaphor. Are we smart enough to jump out before it's too late? You don't even have to Google it to know the answer."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "number": 26,
+      "localNumber": 1,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "Accent is not a ____26____ for dialect, but it's related.",
+      "options": {
+        "A": "affix",
+        "B": "correlate",
+        "C": "deviate",
+        "D": "domains",
+        "E": "influential",
+        "F": "inherently",
+        "G": "laymen",
+        "H": "multiple",
+        "I": "properties",
+        "J": "reality",
+        "K": "reciprocally",
+        "L": "specimen",
+        "M": "spectrum",
+        "N": "synonym",
+        "O": "unanimous"
+      },
+      "answer": "N",
+      "answerText": "synonym",
+      "locatingSentence": "Accent is not a ____26____ for dialect, but it's related.",
+      "locatingSentenceIndex": 2,
+      "judgmentSentence": "Accent is not a ____26____ for dialect, but it's related.",
+      "judgmentSentenceIndex": 2,
+      "explanation": "不定冠词 a 后 + for 介词框架；a synonym for 固定搭配 原文 Accent is not a __(26)__ for dialect, but it's related. Dialect is an umbrella term...; accent refers to that first part only. 说\"accent 不是 dialect 的 ___，但相关\"，紧接着解释 dialect 是包含 accent 的更大范畴——也就是两者不是同义词。a synonym for X 即\"X 的同义词\"，是英语中固定搭配，语义与逻辑双合。",
+      "wrongOptionNotes": {
+        "D": "复数形式不匹配冠词 a。domains 为复数，与不定冠词 a 不兼容；语义\"领域\"也不构成 accent 与 dialect 的术语对照。",
+        "G": "复数且指人，不合语境。laymen 为复数指\"外行人\"，与 a 不搭，且整句是在定义术语，非指代人群。",
+        "I": "复数且抽象属性义偏移。properties 复数与 a 不兼容；\"属性\"也无法解释 accent 与 dialect 的术语关系。",
+        "J": "现实义与对比关系不符。reality 指\"现实\"，原文是在做术语对比（accent 与 dialect），并非讨论虚实，且 a reality for 在此搭配生硬。",
+        "L": "样品义不合语境。specimen 指\"标本、样品\"，说\"accent 不是 dialect 的样品\"逻辑不通，且无 a specimen for 这一搭配。",
+        "M": "范围义无法对应同义对比。spectrum 指\"范围、谱系\"，与下文\"二者相关但不重合\"的同义/上下位对比不匹配。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-a/",
+        "answer": "N",
+        "raw": "N) synonym"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/blank",
+        "answer": "N",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 27,
+      "localNumber": 2,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "Many ____27____ presume that there is a single standard way of speaking in each country",
+      "options": {
+        "A": "affix",
+        "B": "correlate",
+        "C": "deviate",
+        "D": "domains",
+        "E": "influential",
+        "F": "inherently",
+        "G": "laymen",
+        "H": "multiple",
+        "I": "properties",
+        "J": "reality",
+        "K": "reciprocally",
+        "L": "specimen",
+        "M": "spectrum",
+        "N": "synonym",
+        "O": "unanimous"
+      },
+      "answer": "G",
+      "answerText": "laymen",
+      "locatingSentence": "Many ____27____ presume that there is a single standard way of speaking in each country, with one single standard accent, and that this perceived standard is ____28____ the best form of speech, but linguists(语言学家) often point out that the concept of a standard accent is better understood as an ideal rather than a ____29____.",
+      "locatingSentenceIndex": 4,
+      "judgmentSentence": "Many ____27____ presume that there is a single standard way of speaking in each country, with one single standard accent, and that this perceived standard is ____28____ the best form of speech, but linguists(语言学家) often point out that the concept of a standard accent is better understood as an ideal rather than a ____29____.",
+      "judgmentSentenceIndex": 4,
+      "explanation": "形容词 Many 后 + 之后为谓语动词 presume；外行人对应\"想当然以为\"的认知主体 Many laymen presume… 即\"许多外行人想当然以为……\"，恰好与下半句 but linguists(语言学家) often point out that the concept of a standard accent is better understood as an ideal rather than a __(29)__ 中的 linguists 构成\"外行 vs 专家\"对照，逻辑严丝合缝。",
+      "wrongOptionNotes": {
+        "D": "领域无法做\"以为\"的主体。domains 指\"领域\"，是抽象范畴，不能作 presume 的逻辑主语；且与下句 linguists 的对照对象不符。",
+        "I": "属性无法做\"以为\"的主体。properties 指\"属性、财产\"，同样是抽象概念，无法 presume；与对照结构不匹配。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-a/",
+        "answer": "G",
+        "raw": "G) laymen"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/blank",
+        "answer": "G",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 28,
+      "localNumber": 3,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "this perceived standard is ____28____ the best form of speech",
+      "options": {
+        "A": "affix",
+        "B": "correlate",
+        "C": "deviate",
+        "D": "domains",
+        "E": "influential",
+        "F": "inherently",
+        "G": "laymen",
+        "H": "multiple",
+        "I": "properties",
+        "J": "reality",
+        "K": "reciprocally",
+        "L": "specimen",
+        "M": "spectrum",
+        "N": "synonym",
+        "O": "unanimous"
+      },
+      "answer": "F",
+      "answerText": "inherently",
+      "locatingSentence": "Many ____27____ presume that there is a single standard way of speaking in each country, with one single standard accent, and that this perceived standard is ____28____ the best form of speech, but linguists(语言学家) often point out that the concept of a standard accent is better understood as an ideal rather than a ____29____.",
+      "locatingSentenceIndex": 4,
+      "judgmentSentence": "Many ____27____ presume that there is a single standard way of speaking in each country, with one single standard accent, and that this perceived standard is ____28____ the best form of speech, but linguists(语言学家) often point out that the concept of a standard accent is better understood as an ideal rather than a ____29____.",
+      "judgmentSentenceIndex": 4,
+      "explanation": "be 动词与表语形容词之间的修饰位；本质上即最佳，对应\"理想型\"叙述 原文 Many __(27)__ presume that there is a single standard way of speaking in each country, with one single standard accent, and that this perceived standard is __(28)__ the best form of speech 描述\"外行人以为感知到的标准在本质上就是最佳说话方式\"，inherently 表\"本质上、生来就是\"，正好对应这种被想当然的本体论断言。",
+      "wrongOptionNotes": {
+        "K": "相互义与单向断言不符。reciprocally 表\"相互地\"，需双向主体；句中只是单方面\"被认为是最佳\"，无相互关系可言。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-a/",
+        "answer": "F",
+        "raw": "F) inherently"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/blank",
+        "answer": "F",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 29,
+      "localNumber": 4,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "the concept of a standard accent is better understood as an ideal rather than a ____29____",
+      "options": {
+        "A": "affix",
+        "B": "correlate",
+        "C": "deviate",
+        "D": "domains",
+        "E": "influential",
+        "F": "inherently",
+        "G": "laymen",
+        "H": "multiple",
+        "I": "properties",
+        "J": "reality",
+        "K": "reciprocally",
+        "L": "specimen",
+        "M": "spectrum",
+        "N": "synonym",
+        "O": "unanimous"
+      },
+      "answer": "J",
+      "answerText": "reality",
+      "locatingSentence": "Many ____27____ presume that there is a single standard way of speaking in each country, with one single standard accent, and that this perceived standard is ____28____ the best form of speech, but linguists(语言学家) often point out that the concept of a standard accent is better understood as an ideal rather than a ____29____.",
+      "locatingSentenceIndex": 4,
+      "judgmentSentence": "Many ____27____ presume that there is a single standard way of speaking in each country, with one single standard accent, and that this perceived standard is ____28____ the best form of speech, but linguists(语言学家) often point out that the concept of a standard accent is better understood as an ideal rather than a ____29____.",
+      "judgmentSentenceIndex": 4,
+      "explanation": "rather than 后并列名词位；an ideal rather than a reality 标准口音\"更适合被理解为一种理想，而不是现实\"，ideal 与 reality 是英语中最经典的反义对子；紧接的下一句 no one speaks \"standard English\"; rather, it is an imagined way of using language that exists only in grammar and style books. 用\"想象的、只存在于语法书中\"再次坐实\"非现实\"，对照成立。",
+      "wrongOptionNotes": {
+        "I": "复数与 a 不兼容。properties 复数，违背 a + 单数名词 的语法约束；语义\"属性\"也不构成与 ideal 的对照。",
+        "L": "样品义与理想无反义对应。specimen 指\"样本、标本\"，与 ideal 不构成对照，且语义上说\"标准口音是样本\"不通。",
+        "M": "范围义与理想不对仗。spectrum 指\"频谱、范围\"，与 ideal 既无反义、也不切下句\"想象的语言用法\"语境。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-a/",
+        "answer": "J",
+        "raw": "J) reality"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/blank",
+        "answer": "J",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 30,
+      "localNumber": 5,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "through the years, there have been ____30____ supposed standards",
+      "options": {
+        "A": "affix",
+        "B": "correlate",
+        "C": "deviate",
+        "D": "domains",
+        "E": "influential",
+        "F": "inherently",
+        "G": "laymen",
+        "H": "multiple",
+        "I": "properties",
+        "J": "reality",
+        "K": "reciprocally",
+        "L": "specimen",
+        "M": "spectrum",
+        "N": "synonym",
+        "O": "unanimous"
+      },
+      "answer": "H",
+      "answerText": "multiple",
+      "locatingSentence": "One reason linguists agree there is no one true standard is that, through the years, there have been ____30____ supposed standards, depending on time and place.",
+      "locatingSentenceIndex": 6,
+      "judgmentSentence": "One reason linguists agree there is no one true standard is that, through the years, there have been ____30____ supposed standards, depending on time and place.",
+      "judgmentSentenceIndex": 6,
+      "explanation": "there have been + 空 + 复数名词；多个标准支撑\"无统一\"论点 本段中心是\"语言学家认为没有唯一真标准\"，紧跟的例子 The standard for English in British newsreels(新闻片) from the 1950s, for example, differs greatly from the standard found on American national news broadcasts today. 用\"50 年代英国 vs 当下美国\"佐证存在多个标准，multiple supposed standards 切中要害。",
+      "wrongOptionNotes": {
+        "O": "一致同意与无统一标准矛盾。unanimous 表\"一致同意的\"，若说\"存在一致同意的标准\"，与下文 there has never been a single standard that's been fully agreed upon 直接打架。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-a/",
+        "answer": "H",
+        "raw": "H) multiple"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/blank",
+        "answer": "H",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 31,
+      "localNumber": 6,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "broadcast outlets across the ____31____ have never consistently held to those standards",
+      "options": {
+        "A": "affix",
+        "B": "correlate",
+        "C": "deviate",
+        "D": "domains",
+        "E": "influential",
+        "F": "inherently",
+        "G": "laymen",
+        "H": "multiple",
+        "I": "properties",
+        "J": "reality",
+        "K": "reciprocally",
+        "L": "specimen",
+        "M": "spectrum",
+        "N": "synonym",
+        "O": "unanimous"
+      },
+      "answer": "M",
+      "answerText": "spectrum",
+      "locatingSentence": "In fact, there has never been a single standard that's been fully agreed upon — and broadcast outlets across the ____31____ have never consistently held to those standards anyway.",
+      "locatingSentenceIndex": 8,
+      "judgmentSentence": "In fact, there has never been a single standard that's been fully agreed upon — and broadcast outlets across the ____31____ have never consistently held to those standards anyway.",
+      "judgmentSentenceIndex": 8,
+      "explanation": "the + 空 + 介词短语；across the spectrum 全谱系 across the spectrum 是英语固定搭配，表\"涵盖各种类型/全谱系\"。原文意为\"全谱系的广播机构都没有始终如一地坚持那些标准\"，正好支持\"标准并未统一遵行\"的主旨。",
+      "wrongOptionNotes": {
+        "L": "标本义无范围义。specimen 指\"标本、样品\"，不能表\"涵盖范围\"，across the specimen 不成立搭配。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-a/",
+        "answer": "M",
+        "raw": "M) spectrum"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/blank",
+        "answer": "M",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 32,
+      "localNumber": 7,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "Even so, this idea of a standard accent is ____32____ and many workplace and educational environments perpetuate the idea...",
+      "options": {
+        "A": "affix",
+        "B": "correlate",
+        "C": "deviate",
+        "D": "domains",
+        "E": "influential",
+        "F": "inherently",
+        "G": "laymen",
+        "H": "multiple",
+        "I": "properties",
+        "J": "reality",
+        "K": "reciprocally",
+        "L": "specimen",
+        "M": "spectrum",
+        "N": "synonym",
+        "O": "unanimous"
+      },
+      "answer": "E",
+      "answerText": "influential",
+      "locatingSentence": "Even so, this idea of a standard accent is ____32____ and many workplace and educational environments perpetuate the idea that accents that ____33____ from the current standard are less appropriate, or even inappropriate.",
+      "locatingSentenceIndex": 9,
+      "judgmentSentence": "Even so, this idea of a standard accent is ____32____ and many workplace and educational environments perpetuate the idea that accents that ____33____ from the current standard are less appropriate, or even inappropriate.",
+      "judgmentSentenceIndex": 9,
+      "explanation": "be 动词后的表语位置；有影响力解释后文延续效应 下文 and many workplace and educational environments perpetuate the idea that accents that __(33)__ from the current standard are less appropriate 说许多职场和教育环境仍在延续这一观念——也就是这一观念\"颇有影响力\"，influential 正好统摄后文这一果。",
+      "wrongOptionNotes": {
+        "H": "多个无法搭配单数主语属性。multiple 表\"多种的\"，用于修饰可数复数或集合概念；说\"this idea is multiple\"语义不通。",
+        "O": "一致同意与全文论点冲突。全文反复强调没有统一公认的标准（there has never been a single standard that's been fully agreed upon），若说\"标准口音的观念是一致同意的\"，与上下文直接矛盾。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-a/",
+        "answer": "E",
+        "raw": "E) influential"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/blank",
+        "answer": "E",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 33,
+      "localNumber": 8,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "accents that ____33____ from the current standard are less appropriate",
+      "options": {
+        "A": "affix",
+        "B": "correlate",
+        "C": "deviate",
+        "D": "domains",
+        "E": "influential",
+        "F": "inherently",
+        "G": "laymen",
+        "H": "multiple",
+        "I": "properties",
+        "J": "reality",
+        "K": "reciprocally",
+        "L": "specimen",
+        "M": "spectrum",
+        "N": "synonym",
+        "O": "unanimous"
+      },
+      "answer": "C",
+      "answerText": "deviate",
+      "locatingSentence": "Even so, this idea of a standard accent is ____32____ and many workplace and educational environments perpetuate the idea that accents that ____33____ from the current standard are less appropriate, or even inappropriate.",
+      "locatingSentenceIndex": 9,
+      "judgmentSentence": "Even so, this idea of a standard accent is ____32____ and many workplace and educational environments perpetuate the idea that accents that ____33____ from the current standard are less appropriate, or even inappropriate.",
+      "judgmentSentenceIndex": 9,
+      "explanation": "that 从句中缺谓语 + 后接 from；deviate from 偏离当前标准 原文整段在讨论\"偏离当下标准的口音被视为不合适\"，deviate from the current standard 即\"偏离当前标准\"，词义、搭配、逻辑三处合一。",
+      "wrongOptionNotes": {
+        "A": "affix：形近 affect/attach 易诱填动词位。33 题动词位 accents that __(33)__ from the current standard 部分考生可能因 affix 看着像\"附加\"动词而误填；识破点：affix 搭配 to，不接 from，而原文给的介词是 from，立即排除。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-a/",
+        "answer": "C",
+        "raw": "C) deviate"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/blank",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 34,
+      "localNumber": 9,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "southern US accent features are more accepted in ____34____ such as government, law and service-oriented workplaces",
+      "options": {
+        "A": "affix",
+        "B": "correlate",
+        "C": "deviate",
+        "D": "domains",
+        "E": "influential",
+        "F": "inherently",
+        "G": "laymen",
+        "H": "multiple",
+        "I": "properties",
+        "J": "reality",
+        "K": "reciprocally",
+        "L": "specimen",
+        "M": "spectrum",
+        "N": "synonym",
+        "O": "unanimous"
+      },
+      "answer": "D",
+      "answerText": "domains",
+      "locatingSentence": "Scholars have found that southern US accent features are more accepted in ____34____ such as government, law and service-oriented workplaces, but less accepted in the technology sector.",
+      "locatingSentenceIndex": 10,
+      "judgmentSentence": "Scholars have found that southern US accent features are more accepted in ____34____ such as government, law and service-oriented workplaces, but less accepted in the technology sector.",
+      "judgmentSentenceIndex": 10,
+      "explanation": "介词 in 后 + such as 举例；领域作为政府/法律/服务业的上位词 government、law、service-oriented workplaces 都是社会职业\"领域\"，domains 表\"领域、范围\"正是这些行业的自然上位范畴，搭配 in domains such as ___ 在学术英语里极为常见。",
+      "wrongOptionNotes": {
+        "I": "属性义无法囊括行业举例。properties 表\"属性、财产\"，government 等并非\"属性\"，无法做其上位范畴；搭配 in properties such as government 语义不通。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-a/",
+        "answer": "D",
+        "raw": "D) domains"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/blank",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 35,
+      "localNumber": 10,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "The acceptability of nonstandard accents may ____35____ with differences in class and culture",
+      "options": {
+        "A": "affix",
+        "B": "correlate",
+        "C": "deviate",
+        "D": "domains",
+        "E": "influential",
+        "F": "inherently",
+        "G": "laymen",
+        "H": "multiple",
+        "I": "properties",
+        "J": "reality",
+        "K": "reciprocally",
+        "L": "specimen",
+        "M": "spectrum",
+        "N": "synonym",
+        "O": "unanimous"
+      },
+      "answer": "B",
+      "answerText": "correlate",
+      "locatingSentence": "The acceptability of nonstandard accents may ____35____ with differences in class and culture, with newer or higher prestige industries expecting more standard speech in the workplace.",
+      "locatingSentenceIndex": 11,
+      "judgmentSentence": "The acceptability of nonstandard accents may ____35____ with differences in class and culture, with newer or higher prestige industries expecting more standard speech in the workplace.",
+      "judgmentSentenceIndex": 11,
+      "explanation": "情态动词 may 后 + 介词 with；correlate with 与……相关联 correlate with 表\"与……相关联\"，原句意为\"非标准口音的可接受度可能与阶层和文化差异相关\"，紧跟的 with newer or higher prestige industries expecting more standard speech in the workplace 进一步说明这种相关性的具体表现，逻辑顺畅。",
+      "wrongOptionNotes": {
+        "A": "affix：形近 affect/attach 易诱填动词位。33 题动词位 accents that __(33)__ from the current standard 部分考生可能因 affix 看着像\"附加\"动词而误填；识破点：affix 搭配 to，不接 from，而原文给的介词是 from，立即排除。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-a/",
+        "answer": "B",
+        "raw": "B) correlate"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/blank",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 36,
+      "localNumber": 11,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Upon seeing a flashing yellow arrow, a driver should let pedestrians and traffic pass first before taking the turn.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O",
+        "P": "Paragraph P",
+        "Q": "Paragraph Q",
+        "R": "Paragraph R"
+      },
+      "answer": "Q",
+      "answerText": "Paragraph Q",
+      "locatingSentence": "When a flashing yellow arrow is shown, you can take the turn after yielding to pedestrians and traffic.",
+      "locatingSentenceIndex": 77,
+      "judgmentSentence": "When a flashing yellow arrow is shown, you can take the turn after yielding to pedestrians and traffic.",
+      "judgmentSentenceIndex": 77,
+      "explanation": "闪烁黄色箭头 + 先让行后转弯；flashing yellow arrow ↔ flashing yellow arrow 术语原样复现 let pedestrians and traffic pass first before taking the turn ↔ you can take the turn after yielding to pedestrians and traffic yield = 让行的同义改写",
+      "wrongOptionNotes": {
+        "A": "A段：谈信号灯同步与大数据，B 段述伦敦首盏信号灯起源，C 段讲爆炸事故，D 段说发展停滞，E 段论美国汽车文化，F 段介绍 semaphore 信号塔，G 段讲 Lester Wire 的手动信号灯，H 段提电动信号灯的「stop/move」字样，I 段仅见警察离开路口开头的残句，均未提及闪烁黄箭头与让行规则，属无中生有或答非所问",
+        "P": "P 段同样出现 flashing yellow 等词，但讨论的是 Flashing Yellow lights mean yield or signal caution 这类整盏闪黄灯，没有提“先让行后转弯”这一动作链条，所以不是题 36 的源头段。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-b/",
+        "answer": "Q",
+        "raw": "Q"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/match",
+        "answer": "Q",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 37,
+      "localNumber": 12,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "The red and green automatic traffic light system originated in an American city.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O",
+        "P": "Paragraph P",
+        "Q": "Paragraph Q",
+        "R": "Paragraph R"
+      },
+      "answer": "I",
+      "answerText": "Paragraph I",
+      "locatingSentence": "Finally, in San Francisco the first red and green electric light system that could be operated automatically (or manually) was introduced in 1917.",
+      "locatingSentenceIndex": 40,
+      "judgmentSentence": "Finally, in San Francisco the first red and green electric light system that could be operated automatically (or manually) was introduced in 1917.",
+      "judgmentSentenceIndex": 40,
+      "explanation": "首套自动红绿信号 + 美国城市；red and green automatic traffic light system ↔ the first red and green electric light system that could be operated automatically (or manually) automatic 与 automatically 同根改写 originated in an American city ↔ in San Francisco 下位地名替上位描述",
+      "wrongOptionNotes": {
+        "A": "A段：讲定时与同步系统，答非所问",
+        "B": "B段：讲伦敦最早的煤气信号灯，张冠李戴",
+        "C": "C段：讲信号灯爆炸事故，无中生有",
+        "D": "D段：讲美国发展交通灯的背景，过度推理",
+        "E": "E段：讲美国汽车文化，答非所问",
+        "F": "F段：讲早期臂板式信号机，偷换概念",
+        "G": "G 段虽也讲红绿灯 between the dipped red and green lights，但明确说 operated manually by an officer，不是 automatic，故不是题 37 源头段。",
+        "H": "H段：讲电动文字信号灯仍需人工操作，偷换概念",
+        "J": "J 段同样讲美国城市 Detroit 与首次出现，但所述是 the first three-color light system 而非题干的 “red and green automatic”，少了“两色 + 自动”这关键限定，覆盖不全。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-b/",
+        "answer": "I",
+        "raw": "I"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/match",
+        "answer": "I",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 38,
+      "localNumber": 13,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Residents of an American city tend to share the opinion that time saved on the road justifies the cost of upgrading its traffic light system.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O",
+        "P": "Paragraph P",
+        "Q": "Paragraph Q",
+        "R": "Paragraph R"
+      },
+      "answer": "A",
+      "answerText": "Paragraph A",
+      "locatingSentence": "Ask a resident of the city and they are likely to agree that saving time on the road is well worth it.",
+      "locatingSentenceIndex": 4,
+      "judgmentSentence": "Ask a resident of the city and they are likely to agree that saving time on the road is well worth it.",
+      "judgmentSentenceIndex": 4,
+      "explanation": "美国某市居民认为省时间值回升级成本；Residents of an American city tend to share the opinion ↔ Ask a resident of the city and they are likely to agree 复数与单数态度的同义改写 time saved on the road justifies the cost of upgrading its traffic light system ↔ saving time on the road is well worth it well worth it = 物有所值",
+      "wrongOptionNotes": {
+        "B": "B段：只讲伦敦最早发明，张冠李戴",
+        "C": "C段：讲信号灯爆炸，答非所问",
+        "D": "D段：讲自动化停滞，无中生有",
+        "E": "E段：讲美国汽车文化，过度推理",
+        "F": "F段：讲信号塔竞赛，偷换概念",
+        "G": "G段：讲 Wire 的手动灯，张冠李戴",
+        "H": "H段：讲文字信号，答非所问",
+        "I": "I段：内容残缺，无中生有"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-b/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/match",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 39,
+      "localNumber": 14,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Mass production of cars made it possible for ordinary people to buy them.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O",
+        "P": "Paragraph P",
+        "Q": "Paragraph Q",
+        "R": "Paragraph R"
+      },
+      "answer": "J",
+      "answerText": "Paragraph J",
+      "locatingSentence": "Ford made cars affordable for more common people, rather than the wealthy, by creating larger scale factory production.",
+      "locatingSentenceIndex": 44,
+      "judgmentSentence": "Ford made cars affordable for more common people, rather than the wealthy, by creating larger scale factory production.",
+      "judgmentSentenceIndex": 44,
+      "explanation": "汽车的大规模生产让普通人买得起；Mass production of cars ↔ creating larger scale factory production 工厂规模化生产 = 大规模生产 made it possible for ordinary people to buy them ↔ made cars affordable for more common people, rather than the wealthy affordable = made it possible to buy",
+      "wrongOptionNotes": {
+        "A": "A段：谈智能交通系统与大数据，答非所问",
+        "B": "B段：讲伦敦首盏煤气信号灯及其爆炸，张冠李戴",
+        "C": "C段：讲伦敦首盏煤气信号灯及其爆炸，张冠李戴",
+        "D": "D段：说美国发展信号灯的背景，无中生有",
+        "E": "E 段虽提及 The United States is a car culture like no other country 等汽车扩张背景，但并未陈述“大规模生产让普通人买得起汽车”这一具体机制。",
+        "F": "F段：介绍早期信号塔，答非所问",
+        "G": "G段：讲Lester Wire手动信号灯，张冠李戴",
+        "H": "H段：论电动文字信号，答非所问",
+        "I": "I段：残缺且未涉量产，无中生有"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-b/",
+        "answer": "J",
+        "raw": "J"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/match",
+        "answer": "J",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 40,
+      "localNumber": 15,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "What a traffic light means is almost the same everywhere despite some variations.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O",
+        "P": "Paragraph P",
+        "Q": "Paragraph Q",
+        "R": "Paragraph R"
+      },
+      "answer": "R",
+      "answerText": "Paragraph R",
+      "locatingSentence": "Traffic light meaning is fairly consistent across the board with various deviations.",
+      "locatingSentenceIndex": 83,
+      "judgmentSentence": "Traffic light meaning is fairly consistent across the board with various deviations.",
+      "judgmentSentenceIndex": 83,
+      "explanation": "信号灯含义到处几乎一样、有些差异；almost the same everywhere ↔ fairly consistent across the board across the board = everywhere despite some variations ↔ with various deviations with = despite 的让步同义",
+      "wrongOptionNotes": {
+        "A": "A段：讲同步信号灯的成本与效益，答非所问",
+        "B": "B段：介绍伦敦最早交通灯的来历，张冠李戴",
+        "C": "C段：说首盏信号灯因煤气泄漏爆炸，答非所问",
+        "D": "D段：谈自动化信号停滞及美国发展，答非所问",
+        "E": "E段：论美国汽车文化，无中生有",
+        "F": "F段：讲各地信号设计不一致，与题干相反",
+        "G": "G段：讲Lester Wire发明手动信号灯，张冠李戴",
+        "H": "H段：讲早期电信号用文字，答非所问",
+        "I": "I段：残缺，谈警察离开路口，答非所问"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-b/",
+        "answer": "R",
+        "raw": "R"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/match",
+        "answer": "R",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 41,
+      "localNumber": 16,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Pedestrian crossings came into being only in the mid-twentieth century.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O",
+        "P": "Paragraph P",
+        "Q": "Paragraph Q",
+        "R": "Paragraph R"
+      },
+      "answer": "L",
+      "answerText": "Paragraph L",
+      "locatingSentence": "Crosswalks weren't even introduced until 1951.",
+      "locatingSentenceIndex": 49,
+      "judgmentSentence": "Crosswalks weren't even introduced until 1951.",
+      "judgmentSentenceIndex": 49,
+      "explanation": "人行横道仅在 20 世纪中叶才出现；Pedestrian crossings ↔ Crosswalks 同义词替换 came into being only in the mid-twentieth century ↔ weren't even introduced until 1951 until 1951 = 直到 20 世纪中叶才",
+      "wrongOptionNotes": {
+        "A": "A段：谈定时信号灯与大数据，无中生有",
+        "B": "B段：讲伦敦首盏煤气信号灯，张冠李戴",
+        "C": "C段：说信号灯爆炸事故，答非所问",
+        "D": "D段：论美国汽车文化催生信号灯，偷换概念",
+        "E": "E段：讲美国城市规划，无中生有",
+        "F": "F段：讲早期臂板式信号机，张冠李戴",
+        "G": "G段：讲1912年手动信号灯，时间不符属过度推理",
+        "H": "H段：讲电动信号文字灯，答非所问",
+        "I": "I段：残缺且讲警察岗亭，无中生有"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-b/",
+        "answer": "L",
+        "raw": "L"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/match",
+        "answer": "L",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 42,
+      "localNumber": 17,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "People raced to address increasing traffic problems along with the expansion of cities and traffic.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O",
+        "P": "Paragraph P",
+        "Q": "Paragraph Q",
+        "R": "Paragraph R"
+      },
+      "answer": "F",
+      "answerText": "Paragraph F",
+      "locatingSentence": "As traffic and cities grew, so did the race to solve growing traffic problems.",
+      "locatingSentenceIndex": 20,
+      "judgmentSentence": "As traffic and cities grew, so did the race to solve growing traffic problems.",
+      "judgmentSentenceIndex": 20,
+      "explanation": "城市与交通扩张 + 解决交通问题的竞赛；People raced to address increasing traffic problems ↔ so did the race to solve growing traffic problems race + address ≈ race + solve along with the expansion of cities and traffic ↔ As traffic and cities grew expansion 是 grew 的名词化",
+      "wrongOptionNotes": {
+        "A": "A段：讲定时信号灯与大数据，属答非所问",
+        "B": "B段：述伦敦首盏信号灯及其爆炸，张冠李戴",
+        "C": "C段：述伦敦首盏信号灯及其爆炸，张冠李戴",
+        "D": "D段：说美国四十年后才发展，偷换概念",
+        "E": "E段：谈美国汽车文化，无中生有",
+        "G": "G段：讲具体发明者与操作方式，过度推理",
+        "H": "H段：讲具体发明者与操作方式，过度推理"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-b/",
+        "answer": "F",
+        "raw": "F"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/match",
+        "answer": "F",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 43,
+      "localNumber": 18,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "When the warning yellow light was introduced, driving became safer and traffic accidents reduced.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O",
+        "P": "Paragraph P",
+        "Q": "Paragraph Q",
+        "R": "Paragraph R"
+      },
+      "answer": "K",
+      "answerText": "Paragraph K",
+      "locatingSentence": "The introduction of the cautionary yellow light helped increase driver safety, decreasing accidents that come from running red lights.",
+      "locatingSentenceIndex": 47,
+      "judgmentSentence": "The introduction of the cautionary yellow light helped increase driver safety, decreasing accidents that come from running red lights.",
+      "judgmentSentenceIndex": 47,
+      "explanation": "黄灯被引入后驾驶更安全、事故减少；the warning yellow light was introduced ↔ The introduction of the cautionary yellow light warning = cautionary 同义形容词 driving became safer and traffic accidents reduced ↔ helped increase driver safety, decreasing accidents increase driver safety = 驾驶变安全；decreasing = reduced",
+      "wrongOptionNotes": {
+        "A": "A段：讲智能信号灯与大数据，B 至 H 段讲早期信号灯起源与手动装置，L 段强调红绿灯重要及行人伤亡，M 段说黄灯让路口更安全但主语是 Morgan 的设计，N 至 R 段解释各色灯含义与通行规则，均未直接说“引入黄灯后事故减少”，多为答非所问或张冠李戴"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-b/",
+        "answer": "K",
+        "raw": "K"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/match",
+        "answer": "K",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 44,
+      "localNumber": 19,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "The signal system on the railroad served as the basis for the first traffic light.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O",
+        "P": "Paragraph P",
+        "Q": "Paragraph Q",
+        "R": "Paragraph R"
+      },
+      "answer": "B",
+      "answerText": "Paragraph B",
+      "locatingSentence": "It had been adapted from the railroad signal system by a railway manager, John Peak Knight, in 1868.",
+      "locatingSentenceIndex": 10,
+      "judgmentSentence": "It had been adapted from the railroad signal system by a railway manager, John Peak Knight, in 1868.",
+      "judgmentSentenceIndex": 10,
+      "explanation": "铁路信号系统是首盏红绿灯的基础；The signal system on the railroad ↔ the railroad signal system of/on 与定语顺序的等价 served as the basis for the first traffic light ↔ It had been adapted from the railroad signal system adapted from = served as the basis for",
+      "wrongOptionNotes": {
+        "A": "A段：讲定时信号灯与大数据治堵，答非所问",
+        "C": "C段：只说煤气泄漏致信号灯爆炸，属张冠李戴",
+        "D": "D段：谈自动化停滞四十年，无中生有",
+        "E": "E段：论美国汽车文化，与题干无关",
+        "F": "F 段把最早信号灯描述为 The first traffic signals were semaphores，并没有提到 “railroad signal system” 作为基础，故不是题 44 源头段。",
+        "G": "G段：讲 1912 年 Lester Wire 手动信号灯，时间错位",
+        "H": "H段：讲首个电动信号用文字，答非所问",
+        "I": "I段：残缺且谈警察离开路口，无对应"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-b/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/match",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 45,
+      "localNumber": 20,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Even though a green light signals \"go\", attention should be paid to traffic on either side in case some driver is being careless or ignoring a red light.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N",
+        "O": "Paragraph O",
+        "P": "Paragraph P",
+        "Q": "Paragraph Q",
+        "R": "Paragraph R"
+      },
+      "answer": "N",
+      "answerText": "Paragraph N",
+      "locatingSentence": "Green means go. It is that simple, but it's still best to check both ways for oncoming traffic that may not be paying attention or is running the light.",
+      "locatingSentenceIndex": 56,
+      "judgmentSentence": "Green means go. It is that simple, but it's still best to check both ways for oncoming traffic that may not be paying attention or is running the light.",
+      "judgmentSentenceIndex": 56,
+      "explanation": "绿灯也要留意两侧、防有人闯红；Even though a green light signals \"go\" ↔ Green means go. It is that simple “signals go” 与 “means go” 同义 attention should be paid to traffic on either side ↔ it's still best to check both ways for oncoming traffic both ways = either side，check = pay attention in case some driver is being careless or ignoring a red light ↔ may not be paying attention or is running the light running the light = ignoring a red light；not paying attention = careless",
+      "wrongOptionNotes": {
+        "A": "A段：谈信号灯同步化与大数据，答非所问",
+        "B": "B段：讲1868年伦敦首盏煤气信号灯发明，张冠李戴",
+        "C": "C段：仅述首灯爆炸事故，无中生有",
+        "D": "D段：说美国发展延迟，与题干无关",
+        "E": "E段：论美国汽车文化，答非所问",
+        "F": "F段：介绍早期信号塔，偷换概念",
+        "G": "G段：讲1912年手动信号灯，张冠李戴",
+        "H": "H段：谈电动信号文字，词性误用",
+        "I": "I段：述警察岗亭系统，过度推理",
+        "R": "R 段虽提及 Green means it's safe to proceed (though you should still exercise caution)，但没有具体说“两侧来车”和“有人闯红灯”，覆盖不到题干这两个关键细节。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-b/",
+        "answer": "N",
+        "raw": "N"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/match",
+        "answer": "N",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 46,
+      "localNumber": 21,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What do we learn from the passage about practicing mindfulness?",
+      "options": {
+        "A": "It triggers our mind to reflect on past experiences or anticipate future events.",
+        "B": "It focuses our attention on the present moment without making judgments.",
+        "C": "It concentrates our mind on our personal feelings, happy or scary.",
+        "D": "It helps our mind to stay calm when facing judgments from others."
+      },
+      "answer": "B",
+      "answerText": "It focuses our attention on the present moment without making judgments.",
+      "locatingSentence": "This means simply that it is possible to observe ourselves having a craving, or a happy thought, or even a scary emotion, without reacting in the moment in a way that amplifies the feeling or sends the mind spiraling off into thinking about old memories or anticipating events.",
+      "locatingSentenceIndex": 3,
+      "judgmentSentence": "observe ourselves having a craving, or a happy thought, or even a scary emotion, without reacting in the moment",
+      "judgmentSentenceIndex": 3,
+      "explanation": "What do we learn from the passage about practicing mindfulness 问的是文章关于 mindfulness 的客观陈述，没有 infer/imply/mainly 这类信号，是一道关于 mindfulness 本质特征的细节题。；What do we learn from the passage about practicing mindfulness? 主干是 What do we learn from the passage，about practicing mindfulness 是介词短语后置补充询问对象，结构直白无陷阱。；预判落在「观察当下、不卷入、不评判」三点上，focuses our attention on the present moment without making judgments 把前两点合在一句里全覆盖，是定位句的紧贴改写。",
+      "wrongOptionNotes": {
+        "A": "与原文相反。原文 without … sends the mind spiraling off into thinking about old memories or anticipating events 明确把「回想旧事 / 预期未来」放在否定结构里，是正念要避免的，A 把它说成正念的作用，恰好与原文相反。",
+        "C": "偷换概念。原文 observe ourselves having a craving, or a happy thought, or even a scary emotion, without reacting in the moment 强调观察情绪而不卷入，C 项却说「把注意力集中在个人情绪上」，把「观察」偷换成「集中」，两者一冷静一沉浸，语义错位。",
+        "D": "张冠李戴。原文谈的是「自己不对体验作好坏评判」（judgments of good and bad），并未涉及「他人评判我们」，D 项把评判主体从「自我」换成「他人」，无原文依据。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-c/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/reading-1",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 47,
+      "localNumber": 22,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What do we see in today's \"attention economy\" according to Jenny Odell?",
+      "options": {
+        "A": "Focus on technological advances continuously updates products and services.",
+        "B": "People's attention is turned into something that can be bought and sold.",
+        "C": "Businesses profit from selling mobile phones and revolutionizing social media.",
+        "D": "People tend to purchase products and services without careful thinking."
+      },
+      "answer": "B",
+      "answerText": "People's attention is turned into something that can be bought and sold.",
+      "locatingSentence": "The artist Jenny Odell argues that in our \"attention economy\" human attention has been transformed into a commodity that big corporations buy and sell.",
+      "locatingSentenceIndex": 7,
+      "judgmentSentence": "human attention has been transformed into a commodity that big corporations buy and sell",
+      "judgmentSentenceIndex": 7,
+      "explanation": "What do we see in today's attention economy according to Jenny Odell 用 according to 把答案归到 Jenny Odell 名下，是事实归属型细节题。；What do we see in today's \"attention economy\" according to Jenny Odell? 主干 What do we see in today's attention economy，according to Jenny Odell 是把观点归属到具体人物的状语，关键在于答案必须落到 Odell 的话上，而不是文章自己说的。；选项 B 几乎是 Odell 原话的一对一改写，主语、动词、对象、属性四要素全对齐，是 according to 型细节题里最干净的同义替换。",
+      "wrongOptionNotes": {
+        "A": "偷换概念。原文 This economy rests on a technological revolution of mobile phones and social media that makes it possible for corporations to target our attention with their content at every moment 说技术革命让公司能持续抢占注意力，没说技术让产品/服务持续更新，A 项偷换了技术革命的作用。",
+        "C": "偷换概念。原文 buy and sell 的宾语是 human attention（人的注意力），C 项把宾语偷换成 mobile phones and social media，是把抽象对象偷换成具体技术，正好踩中考生「具象更易接受」的认知偏误。",
+        "D": "无中生有。原文谈的是公司买卖「人的注意力」，并未谈消费者本身是否冲动消费；D 项关于「人们购买商品不细想」属凭空生造。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-c/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/reading-1",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 48,
+      "localNumber": 23,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What happens with the prevalent use of mobile phones or social media?",
+      "options": {
+        "A": "They keep distracting users from the here and now.",
+        "B": "They render users incapable of resisting temptation.",
+        "C": "They rob users of their ability to observe experience.",
+        "D": "They tempt users to endorse the attention economy."
+      },
+      "answer": "A",
+      "answerText": "They keep distracting users from the here and now.",
+      "locatingSentence": "The devices most people use are a perpetual diversion from the present moment.",
+      "locatingSentenceIndex": 9,
+      "judgmentSentence": "The devices most people use are a perpetual diversion from the present moment",
+      "judgmentSentenceIndex": 9,
+      "explanation": "What happens with the prevalent use of mobile phones or social media 直接问 What happens，是问客观结果，属于细节题。；What happens with the prevalent use of mobile phones or social media? 主干 What happens，with the prevalent use of… 是介词短语作伴随状语，相当于 when… are widely used，结构平实。；A 项两个核心语义点（keep distracting、from the here and now）与原文 perpetual diversion、from the present moment 一一对应，是定位句的紧贴改写。",
+      "wrongOptionNotes": {
+        "B": "过度推断。原文 But mindfulness can help us resist the attention economy 谈的是正念能帮我们抵抗，B 项却说设备让用户「彻底失去抵御诱惑的能力」，把「分心」夸大为「丧失抵抗力」，无原文依据。",
+        "C": "张冠李戴。原文 our ability to focus, and be fully present, has been stolen 谈被偷走的是「专注、全在当下」的能力，而 capacity to observe experience 才是 observe experience 的能力，C 项把两者混在一起，张冠李戴。",
+        "D": "无中生有。原文只说设备让人分心、注意力被卖，没说设备诱使用户主动「支持/认同」注意力经济，D 项凭空多出一个「用户主动认同」的环节。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-c/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/reading-1",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 49,
+      "localNumber": 24,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What benefit can practicing mindfulness bring to us according to some scholars?",
+      "options": {
+        "A": "It prevents us from making arbitrary judgments about others.",
+        "B": "It shifts our attention from material things to spiritual pursuits.",
+        "C": "It is conducive to our forging better interpersonal relationships.",
+        "D": "It is helpful in regaining our ability to enjoy what we have in life."
+      },
+      "answer": "C",
+      "answerText": "It is conducive to our forging better interpersonal relationships.",
+      "locatingSentence": "Most mindfulness research focuses on the individual benefits of the practice, but some scholars assert that we can not only practice mindfulness for ourselves but also practice it for others. It can help us build stronger, healthier relationships.",
+      "locatingSentenceIndex": 12,
+      "judgmentSentence": "help us build stronger, healthier relationships",
+      "judgmentSentenceIndex": 13,
+      "explanation": "What benefit can practicing mindfulness bring to us according to some scholars 用 according to some scholars 归属信息源，是出处型细节题。；What benefit can practicing mindfulness bring to us according to some scholars? 主干 What benefit can practicing mindfulness bring to us，according to some scholars 是把观点归到学者群体的状语，注意不要把作者自己其它段落的好处当成学者说的。；C 项把学者观点收束句 help us build stronger, healthier relationships 完整改写成 conducive to our forging better interpersonal relationships，主体、动作、对象逐项对齐。",
+      "wrongOptionNotes": {
+        "A": "张冠李戴。「不作评判」是 P3 谈 mindfulness 个体效用时的内容，而 Q49 问的是 some scholars 的观点；把 P3 的句子嫁接到学者名下属于张冠李戴，且 prevent us from making arbitrary judgments about others 也夸大了原文「自己不评判体验」的限定。",
+        "B": "无中生有。原文没有把好处归结为「从物质转向精神追求」，B 项凭空生造一组对立维度。",
+        "D": "张冠李戴。「重拾享受生活的能力」对应 relish the things that make life special, like being together with those we love，是作者自己的论述而非 some scholars 的观点；嫁接到学者名下属于张冠李戴。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-c/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/reading-1",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 50,
+      "localNumber": 25,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What does the author suggest we do in another person's presence?",
+      "options": {
+        "A": "Share each other's experience frankly and compassionately.",
+        "B": "Pay full attention to establishing close relationships with them.",
+        "C": "Be attentive listeners while refraining from making judgments.",
+        "D": "Remind them of the distraction from mobile phones and social media."
+      },
+      "answer": "C",
+      "answerText": "Be attentive listeners while refraining from making judgments.",
+      "locatingSentence": "It means practicing being fully present in another person's presence and listening to them with complete attention without judgment, while resisting the urge to make the interaction about you.",
+      "locatingSentenceIndex": 18,
+      "judgmentSentence": "listening to them with complete attention without judgment",
+      "judgmentSentenceIndex": 18,
+      "explanation": "What does the author suggest we do in another person's presence 问的是作者对一个具体场景给出的具体做法，是建议型细节题。；What does the author suggest we do in another person's presence? 主干 What does the author suggest we do，in another person's presence 是地点状语；suggest 后接省略 that 的从句 we do…，注意 suggest 在此为「建议」义、不是「暗示」义。；C 项把作者建议的两项核心动作（with complete attention、without judgment）都直接对应到选项的两个分句，是同义改写最紧贴的一项。",
+      "wrongOptionNotes": {
+        "A": "与原文相反。原文 resisting the urge to make the interaction about you 明确要求克制把谈话拉回到「自己」，强调单向倾听对方；A 项却说 share each other's experience 双向分享，与原文要求方向相反。",
+        "B": "偷换概念。原文要求把全部注意力放在对方的体验上，目的是「以正念之心送出倾听这一礼物」（practicing being fully present in another person's presence）；B 项却把目的偷换成 establishing close relationships with them——这是 Q49 的话题，且原文未把它定为这一场景的目的。",
+        "D": "无中生有。原文要求自己 putting away your phone, turning off social media, and setting aside other common distractions，即「自己」放下手机，并未要求去提醒对方；D 项把动作主体从「自己」偷换到「提醒他人」，无原文依据。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-c/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/reading-1",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 51,
+      "localNumber": 26,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "How did the author respond to the Captcha test?",
+      "options": {
+        "A": "He clicked on the cells randomly.",
+        "B": "He accepted the challenge readily.",
+        "C": "He completed it confidently.",
+        "D": "He worked on it submissively."
+      },
+      "answer": "D",
+      "answerText": "He worked on it submissively.",
+      "locatingSentence": "Like a lamb, I complied, after which the website accepted my input.",
+      "locatingSentenceIndex": 7,
+      "judgmentSentence": "Like a lamb, I complied",
+      "judgmentSentenceIndex": 7,
+      "explanation": "How did the author respond to the Captcha test? 问的是作者在原文里具体做了什么、什么态度，需要回到原文找事实，而不是推断或概括。；How did the author respond to the Captcha test? 句式平铺直叙，主谓宾清楚，无陷阱。；预判要的就是\"顺从地照做\"，He worked on it submissively. 是唯一把这层顺从语气保留下来的选项。",
+      "wrongOptionNotes": {
+        "A": "偷换概念。clicked on the cells randomly 说作者随机点，但原文 My \"challenge\" was to click on each cell in the grid that contained a traffic sign. I did so 显示作者是按规则点含交通标志的格子，并不是随机。",
+        "B": "与原文相反。accepted the challenge readily 说\"欣然接受\"，但原文 I did so, a bit irritated 明示作者是带着不快接受的，二者情绪极性相反。",
+        "C": "无中生有。completed it confidently 说\"自信地完成\"，但原文从未描写作者的信心，只说他不情愿地照办；自信纯属添加。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-c-2/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/reading-2",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 52,
+      "localNumber": 27,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What is ironic about the Captcha test?",
+      "options": {
+        "A": "A machine can respond to the test as well as humans do.",
+        "B": "A machine can outperform humans in object identification.",
+        "C": "A test designed to test machines is now used by machines to test humans.",
+        "D": "A test conceived to tell a human from a robot can now do tricks humans can't."
+      },
+      "answer": "C",
+      "answerText": "A test designed to test machines is now used by machines to test humans.",
+      "locatingSentence": "But note also the delicious additional irony that the Captcha is described as an \"automated Turing test\". The Turing test was conceived, you may recall, as a way of enabling humans to determine whether a machine could respond in such a way that one couldn't tell whether it was a human or a robot. So we have wandered into a world in which machines make us do tricks to prove that we are humans!",
+      "locatingSentenceIndex": 11,
+      "judgmentSentence": "The Turing test was conceived, you may recall, as a way of enabling humans to determine whether a machine could respond",
+      "judgmentSentenceIndex": 12,
+      "explanation": "What is ironic about the Captcha test? 要求回到原文找出作者点明讽刺的那一句，是事实层细节。；What is ironic about the Captcha test? 结构简单，is 后跟形容词作表语，无陷阱。；预判要的就是\"测机器→测人\"的角色反转，A test designed to test machines is now used by machines to test humans. 一句话把这一组对调说清楚。",
+      "wrongOptionNotes": {
+        "A": "答非所问。A machine can respond to the test as well as humans do 是\"机器答得和人一样好\"，但原文讽刺的是\"角色反转\"，不是机器表现优秀。",
+        "B": "无中生有。A machine can outperform humans in object identification 说\"机器在物体识别上胜过人类\"，但原文没做这种性能比较，纯属添加。",
+        "D": "张冠李戴。A test conceived to tell a human from a robot can now do tricks humans can't 说\"测试现在能耍出人耍不出的把戏\"，主体被换成了\"测试\"，但原文是 machines make us do tricks——机器让我们耍把戏，主体错位。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-c-2/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/reading-2",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 53,
+      "localNumber": 28,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "Why does the author use the metaphor of the boiling frog?",
+      "options": {
+        "A": "To show that humans are unwilling to trade convenience for control by smart tech.",
+        "B": "To show that humans are unaware of the potential danger brought by smart tech.",
+        "C": "To question whether humans are conditioned to accept digital tech.",
+        "D": "To question whether humans are as vulnerable as the boiling frog."
+      },
+      "answer": "B",
+      "answerText": "To show that humans are unaware of the potential danger brought by smart tech.",
+      "locatingSentence": "The metaphor of the boiling frog comes to mind. Have we become so subtly conditioned by digital technology that we don't see what's been happening to us?",
+      "locatingSentenceIndex": 15,
+      "judgmentSentence": "Have we become so subtly conditioned by digital technology that we don't see what's been happening to us?",
+      "judgmentSentenceIndex": 16,
+      "explanation": "Why does the author use the metaphor of the boiling frog? 问的是\"作者为什么用\"这个比喻，需要从比喻所在语境向上提炼一步作者意图。；Why does the author use the metaphor of the boiling frog? 标准疑问句结构，of 短语作 metaphor 的后置定语，无陷阱。；温水煮青蛙寓意的核心就是\"察觉不到\"，To show that humans are unaware of the potential danger brought by smart tech. 同时覆盖\"潜在危险\"与\"未察觉\"两层，最贴合作者意图。",
+      "wrongOptionNotes": {
+        "A": "与原文相反。humans are unwilling to trade convenience for control by smart tech 说人\"不愿\"用便利换控制，但原文 trading convenience to the point where we become a bit like machines ourselves 显示人正在交换，不是不愿；极性翻转。",
+        "C": "偷换概念。To question whether humans are conditioned to accept digital tech 说作者\"质疑\"人是否被驯化，但原文虽用反问，立场是倾向于\"已被驯化\"，并不是中立质疑。",
+        "D": "偷换概念。To question whether humans are as vulnerable as the boiling frog 把比喻意图框成\"人是否像青蛙一样脆弱\"，但温水煮青蛙寓意的核心是\"察觉不到\"而非\"脆弱\"，焦点跑偏。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-c-2/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/reading-2",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 54,
+      "localNumber": 29,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "Why does the author think that Brett Frischmann and Evan Selinger are right?",
+      "options": {
+        "A": "A large part of digital tech is now making use of humans to meet its own ends.",
+        "B": "Humans are now fast locked in a race against digital tech to control the world.",
+        "C": "Digital tech can serve human needs in ways previously thought impossible.",
+        "D": "Digital tech is now doing thinking while humans are doing repetitive work."
+      },
+      "answer": "A",
+      "answerText": "A large part of digital tech is now making use of humans to meet its own ends.",
+      "locatingSentence": "And they're right. There's nothing technophobic(技术恐惧的) about that. We shape our tools and then our tools shape us. Technology is supposed to provide tools that serve human ends. But, as the machine-learning Captcha demonstrates, a significant proportion of digital tech now sees (and uses) humans as means to ends that are not ours.",
+      "locatingSentenceIndex": 19,
+      "judgmentSentence": "now sees (and uses) humans as means to ends that are not ours",
+      "judgmentSentenceIndex": 23,
+      "explanation": "Why does the author think that Brett Frischmann and Evan Selinger are right? 要求回到原文找作者表态后紧接给出的论据句，属事实细节。；Why does the author think that Brett Frischmann and Evan Selinger are right? 是疑问句 + that 引导的宾语从句，think 后省略 that 也成立，主干清晰，无陷阱。；预判要的是\"技术把人当工具达成自身目的\"，A large part of digital tech is now making use of humans to meet its own ends. 同时覆盖\"相当大一部分\"+\"利用人\"+\"达成自身目的\"三个要点，与原文逐一吻合。",
+      "wrongOptionNotes": {
+        "B": "无中生有。Humans are now fast locked in a race against digital tech to control the world 说\"人在与数字技术赛跑争夺世界控制\"，但原文从未把人与技术描绘成赛跑或争控关系。",
+        "C": "与原文相反。Digital tech can serve human needs in ways previously thought impossible 在赞美技术服务人类的能力，但作者 But 之后说的恰是相反——技术正反过来利用人。",
+        "D": "过度推断。Digital tech is now doing thinking while humans are doing repetitive work 把人机的工作分工说成\"技术思考、人重复劳动\"，原文虽然提到作者做了 some unpaid labor，但并未把它对立到\"技术负责思考\"的层面。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-c-2/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/reading-2",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 55,
+      "localNumber": 30,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What does the author imply by asking \"Are we smart enough to jump out before it's too late?\" at the end of the passage?",
+      "options": {
+        "A": "It is not sensible to expect digital tech to take humans' interest to heart.",
+        "B": "It is hard to say whether technology or humans will get the upper hand.",
+        "C": "We may have to search the web to get the answer to the question.",
+        "D": "We may not awake in time to the danger digital tech poses to us."
+      },
+      "answer": "D",
+      "answerText": "We may not awake in time to the danger digital tech poses to us.",
+      "locatingSentence": "So back to the frog metaphor. Are we smart enough to jump out before it's too late? You don't even have to Google it to know the answer.",
+      "locatingSentenceIndex": 25,
+      "judgmentSentence": "Have we become so subtly conditioned by digital technology that we don't see what's been happening to us?",
+      "judgmentSentenceIndex": 16,
+      "explanation": "What does the author imply by asking... 中的 imply 明确要求由作者的反问句推导言外之意，不能停在字面。；What does the author imply by asking \"Are we smart enough to jump out before it's too late?\" at the end of the passage? 主干是 What does the author imply，by asking... 是方式状语，引号内是反问句（rhetorical question），表达否定意味，是理解全题的关键。；预判要的是\"恐怕来不及醒悟\"，We may not awake in time to the danger digital tech poses to us. 把\"反问 → 否定断言\"与\"温水煮青蛙 → 数字技术的危险\"两层一起兜住，是唯一贴着原文走一步的推断。",
+      "wrongOptionNotes": {
+        "A": "答非所问。It is not sensible to expect digital tech to take humans' interest to heart 在评判\"指望技术为人着想是否明智\"，对象是技术；但题干反问的主语是 we——问的是人是否够聪明，主体偏移。",
+        "B": "偷换概念。It is hard to say whether technology or humans will get the upper hand 把作者立场说成\"难说人机谁占上风\"，但原文反问 + 反讽尾句强烈暗示作者倾向悲观，并非中立。",
+        "C": "与原文相反。We may have to search the web to get the answer to the question 字面理解了 You don't even have to Google it——把\"不用搜也知道\"反向解成\"必须搜才知道\"。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-12-3/part3-section-c-2/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 144,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/144/reading-2",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 144,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.993,
+          "B": 0.98,
+          "C1": 1.0,
+          "C2": 0.996
+        },
+        "minimumSectionSimilarity": 0.98,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    }
+  ],
+  "summary": {
+    "questionCount": 30,
+    "verifiedCount": 30,
+    "unverifiedCount": 0,
+    "rawScore": 248.5
+  }
+}

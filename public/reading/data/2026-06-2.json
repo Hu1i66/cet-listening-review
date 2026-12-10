@@ -1,0 +1,2122 @@
+{
+  "id": "2026-06-2",
+  "title": "2026年6月 · 第2套",
+  "verified": true,
+  "source": "https://english-exam.lazynote.cn/cet6/paper/2026-06-2/",
+  "accessedAt": "2026-12-10",
+  "sourceSetMapping": {
+    "paperId": 146,
+    "similarity": 0.996,
+    "sectionSimilarity": {
+      "A": 1.0,
+      "B": 0.983,
+      "C1": 1.0,
+      "C2": 1.0
+    },
+    "minimumSectionSimilarity": 0.983,
+    "contentVerified": true,
+    "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+  },
+  "sections": {
+    "A": {
+      "title": "选词填空",
+      "instructions": "Directions: Read the following passage carefully and choose the best word for each blank from the word bank. You may not use any of the words in the bank more than once.",
+      "paragraphs": [
+        "Most financial crises have plenty in common: they tend to start in the banking sector and involve excessive borrowing, together with an asset bubble. The ____26____ crisis of 2008 was no different, with the asset bubble focused on US real estate. But my research suggests this crisis had another ____27____ cause—that some people in the banking sector were playing or \"gaming\" the system for their own financial gain.",
+        "The game being played had several important features. The first was the deliberate complexity of the financial products at its core. Then there are the ____28____ biases that permeate decision-making at all levels of the banking industry. Banking often attracts people with certain personality ____29____, including those who are overconfident and take excessive risks.",
+        "Such people tend to like complexity for its own sake, but they often do not fully understand the ____30____ of that complexity for the stability of the financial system as a whole. Often they do not care—they are primarily interested in gaming the system to ____31____ their bonuses.",
+        "The next element is risk. There are parts of the banking sector that will always be ____32____ to risk, but many bankers have come to feel immune to its potential impact, because they ____33____ that, however recklessly banks behave, governments will always be there to bail them out.",
+        "Gaming in the banking sector seems virtually impossible to ____34____. The only effective measure to end it would be to make bankers ____35____ liable for losses, but no government has ever passed such a law, and no single government could do so on its own, since this would immediately cause their entire national banking sector to move wholesale to another jurisdiction."
+      ],
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "behavioural"
+        },
+        {
+          "letter": "B",
+          "word": "eliminate"
+        },
+        {
+          "letter": "C",
+          "word": "fragile"
+        },
+        {
+          "letter": "D",
+          "word": "global"
+        },
+        {
+          "letter": "E",
+          "word": "implications"
+        },
+        {
+          "letter": "F",
+          "word": "maximise"
+        },
+        {
+          "letter": "G",
+          "word": "overlapping"
+        },
+        {
+          "letter": "H",
+          "word": "personally"
+        },
+        {
+          "letter": "I",
+          "word": "presume"
+        },
+        {
+          "letter": "J",
+          "word": "prone"
+        },
+        {
+          "letter": "K",
+          "word": "prototypes"
+        },
+        {
+          "letter": "L",
+          "word": "reassure"
+        },
+        {
+          "letter": "M",
+          "word": "skeptically"
+        },
+        {
+          "letter": "N",
+          "word": "traits"
+        },
+        {
+          "letter": "O",
+          "word": "underlying"
+        }
+      ]
+    },
+    "B": {
+      "title": "长篇阅读",
+      "instructions": "Directions: Match each statement with the paragraph that contains the information. A paragraph may be selected more than once.",
+      "paragraphs": [
+        {
+          "letter": "A",
+          "text": "Five hundred years ago, forests covered much of the Iberian peninsula. But that soon changed. Centuries of wars and invasions, agricultural expansion and woodcutting for firewood and shipping wiped out most of the woods and transformed places like Matamorisca, a small village in northern Spain, into degraded landscapes."
+        },
+        {
+          "letter": "B",
+          "text": "The region's dry climate and depleted soils would be a recipe for disaster in your average program to replant trees, but for the Amsterdam-based Land Life Company it's an ideal place. \"We typically operate where nature does not come back by itself,\" says Jurrian Ruys, its CEO. \"We go where there are rougher conditions in terms of weather, with rough or very hot summers.\" In Matamorisca, they intervened in 17 barren hectares owned by the regional government and peppered them with their signature device: a biodegradable(可生物降解的) cardboard container they call the cocoon which can hold 25 litres of water underground to aid a seedling's first year. Around 16,000 trees, including oaks, ashes, walnuts, rowans, and whitebeams, were planted in May 2018, and the company reports that 96% of them survived that year's burning hot summer without extra irrigation, a critical milestone for a young tree."
+        },
+        {
+          "letter": "C",
+          "text": "\"Does nature return by itself?\" asks Arnout Asjes, Land Life Company's chief technology officer, who oversees a mix of drone(无人机) and satellite imagery, big data analysis, soil enhancement, QR(二维码) tagging and site-specific tree configuration designs. \"Probably, but it can take decades or hundreds of years, so we are speeding things up.\""
+        },
+        {
+          "letter": "D",
+          "text": "His company belongs to a global movement of organisations trying to save degraded or deforested areas, ranging from fertile tropical lowlands to dry hills in temperate(温带的) regions. Spurred by global biodiversity loss and climate change, these groups are pushing the boundary of how to revive forest cover. \"It's not a theoretical proposition,\" says Walter Vergara, a forest and climate specialist at the World Resources Institute(WRI). \"It requires the right incentives, the right stakeholders, the right analysis and sufficient capital, but it can happen.\""
+        },
+        {
+          "letter": "E",
+          "text": "How these factors come together for a particular project—and whether saving destroyed woods is even possible—depends on what kind of ecosystem you have in mind. Secondary forests in the Amazon are different from Texas pines recovering after wildfires or the Arctic timber woods that cover much of Sweden. Each provides different reasons for reforestation programs and each has particular needs. In the dry conditions around Matamorisca and similar areas in Spain, Land Life Company worries about rapid desertification(沙漠化). As its focus is on restoring an ecosystem, it works with organisations that don't expect their money back."
+        },
+        {
+          "letter": "F",
+          "text": "With around 600 hectares replanted around the world since 2015 and another 1,100 planned for this year, the company's drive fits into the Bonn Challenge, a global effort to restore 150 million hectares of the world's deforested and degraded land by 2020. That's an area roughly the size of Iran or Mongolia. By 2030, the goal is to reach 350 million hectares—20% more land than India. These targets include both the rehabilitation of forested areas that have lost density or look a bit weak (a process known as 'restoration' in forestry jargon) and the recovery of forest cover in areas where it was completely cleared (what's known as 'reforestation')."
+        },
+        {
+          "letter": "G",
+          "text": "That global target is broken into smaller pieces and takes shape in Latin America as the 20x20 Initiative, an effort to contribute 20 million hectares to the overall goal by initiating small to medium projects with the political backing of governments. Unlike Land Life Company, this region-wide project makes the economic and business case for reforestation, even though they are after biodiversity conservation. \"You need to bring in private sector money,\" says WRI's Vergara, who leads the initiative, \"and that capital needs to see a return on their investment.\" A study he led predicts Latin America would see an estimated net present value of about $23bn over a 50-year period if it reaches its goal."
+        },
+        {
+          "letter": "H",
+          "text": "Money can come from timber sales in sustainably managed forests or from harvesting 'non-wood products' like nuts, oils and fruits from the trees. You can take note of how much carbon dioxide your forest is capturing and sell carbon credits to companies keen to offset their emissions. Or you can even grow the forest hoping that biodiversity will attract ecotourists who'd pay for lodging, birdwatching tours and meals."
+        },
+        {
+          "letter": "I",
+          "text": "Still, these backers are not your high-street bank. Money for the 20x20 Initiative comes mostly from financial organisations with triple goal—a modest return on their investment, environmental benefits and social gains—known as impact investors. Take the German fund 12Tree for instance, one of the 20x20 partners. It put $9.5 million into Cuango, a 1,455-hectare property on the Caribbean coast of Panama that combines a commercial cocoa tree plantation with timber extraction from a sustainably managed secondary forest. With their money, they reforested a former cattle ranch, provided high-quality jobs for the surrounding communities and made a return on their investment."
+        },
+        {
+          "letter": "J",
+          "text": "Even on land cleared decades ago and currently used by farmers, some crops can coexist with the forest, if you find the right balance. Although not technically reforestation, agroforestry (a system of land use in which harvestable trees or shrubs are grown among or around crops or on pasture land, as a means of preserving or enhancing the productivity of the land) provides an opportunity for small-holder farmers to sustain their livelihoods while adding some forest cover to their farms."
+        },
+        {
+          "letter": "K",
+          "text": "A global project called Breedcafs is studying how trees behave in coffee farms, hoping to find crop varieties that manage to grow under the shade of trees. Coffee grows naturally in such forests, so copying that in farms is taking the crop back to its roots. \"By reintroducing trees in the landscape, we impact positively humidity, rain capture, soil conservation and biodiversity preservation,\" says coffee expert Benoit Bertrand, who leads the project from the French Agricultural Research Centre for International Development. Bertrand is analysing which of dozens of coffee varieties fits better for this system. A similar approach can be applied to land with cocoa, vanilla and fruit trees."
+        },
+        {
+          "letter": "L",
+          "text": "Not every piece of land is fit for reforestation. Vergara's partners look for safe investments, and even Land Life Company only runs major projects in what they consider \"low-risk\" countries. \"We tend to avoid large-scale operations in countries in some parts of the Middle East or Africa where the permanence is not secured,\" says Ruys."
+        },
+        {
+          "letter": "M",
+          "text": "But in the right location, perhaps all you need is time. In the Central Pacific of Costa Rica, the 330-hectare National Wildlife Refuge Baru looks nothing like the cattle ranch it was before 1987, when Jack Ewing decided to turn this large estate into an ecotourism destination. Instead of intervening, a friend told him to let nature have its way. Baru's former grazing lands are now thriving woods and the property boasts over 150 hectares of secondary forests with no intervention from humans. In the past 10 years, animals such as howling monkeys, scarlet macaws and even migratory cougars have returned to the refuge's land, boosting tourism and revitalising the ecosystem. Ewing, now 75, explains this success using the words his friend chose three decades ago: \"In Costa Rica, when you stop managing the shrubs, the jungle comes back for its revenge.\""
+        }
+      ]
+    },
+    "C": {
+      "title": "仔细阅读",
+      "instructions": "Directions: Read each passage carefully and choose the best answer to each question from the four choices marked A, B, C and D.",
+      "articles": [
+        {
+          "id": "C1",
+          "title": "Passage One",
+          "paragraphs": [
+            {
+              "text": "What does self-discipline look like at work? Sometimes, it's the ability to resist temptation, such as distractions to avoid a particular task. Other times it's the ability to persist with a task when your energy and motivation seem low."
+            },
+            {
+              "text": "What do you believe about the nature of your own self-discipline? Is it something that runs on internal energy that is spent with use? Or is it something that is bolstered as you apply it and persist?"
+            },
+            {
+              "text": "Your answer matters, as it determines how much self-discipline you experience. For years, research in psychology pointed to self-control as a resource that is depleted with use and needs to be restored through breaks, rest, or sleep. More recently, however, research points to the importance of mindset. If you view self-discipline as an expendable resource, your willpower tends to fade with use. If you believe that exercising your self-control strengthens and fuels it, that is more likely to be your experience as you resist temptation or push yourself to get something done that is not appealing."
+            },
+            {
+              "text": "If you don't already view self-discipline as a force that feeds itself, what might you do? Reflect on times that you had initial difficulty resisting temptation, getting started on something, or sticking with it, but pushed ahead and accomplished the task or met the goal. That's the kind of experience we're talking about with this particular belief about self-discipline, and you've already had such an experience, so you've shown that it's possible. When you feel your willpower and motivation fading, remind yourself of those previous experiences and imagine the same happening now."
+            },
+            {
+              "text": "What if your experiences have always seemed to indicate that your self-control diminishes with use, and you need breaks to recharge? There's nothing wrong with that as long as you can afford to take those breaks. If not, remind yourself that not everyone experiences self-discipline as a depletable resource and that your experience might be different if you focus on gathering more energy at this point rather than focusing on how difficult it is to continue or the need for a break."
+            },
+            {
+              "text": "Also, if you know someone who is a role model of self-discipline, picture that person in your situation, persisting in the task. Regardless of how you do it, as you push forward to continue to accomplish progress, be sure to mentally reinforce yourself by taking pride in your ability to exert more willpower as you persist."
+            },
+            {
+              "text": "The benefits of exerting willpower are cumulative. Your self-discipline is akin to a muscle, and each time you resist temptation or persist in a task despite a lack of motivation, you strengthen that muscle, leading to less effort and resistance in similar instances in the future."
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "title": "Passage Two",
+          "paragraphs": [
+            {
+              "text": "Smartphones have always posed challenges for parents of teens. From social media apps to excessive screen time, the digital world is as threatening as the physical."
+            },
+            {
+              "text": "A new study shows that about half of parents of teens are worried about their teens being exposed to explicit content online. This is a valid concern, of course. But there are ways to alleviate the spread of explicit content, from changing the settings in their kids' phone to monitoring such content with apps like Bark."
+            },
+            {
+              "text": "Just as alarming, if not more so, is that the amount of time teens spend on social media can lead to anxiety and depression."
+            },
+            {
+              "text": "Excessive screen time has detrimental effects, for a lot of obvious reasons. Constant media consumption inhibits healthy activities associated with childhood, like spending time outside, exercising, talking to friends and family. If it interferes with sleep, that's even worse."
+            },
+            {
+              "text": "Ample research shows too much smartphone use produces significant anxiety, depression, and feelings of isolation in teens. Teens log on to social media or spend time online trying to make connections, but end up feeling more alone and sad than ever. Faceless communication not only produces feelings of isolation and loneliness but increases instances of online bullying and susceptibility to criminal conducts."
+            },
+            {
+              "text": "Though I've banned most social media, I've still battled smartphone time with my own kids. A lot of the time I wish I could throw my kids' smartphones into the nearest lake. The convenience of communication—when they need a ride home from school after practice, for instance—often feels like it isn't worth the battle to keep their screen time low and productive, and continue to encourage \"real-life\" activities outside and with friends and family. I understand the addiction and often tell them I'm not sure how I would have handled having a smartphone as a teen. As an adult, I too, struggle with overuse."
+            },
+            {
+              "text": "In a recent TV interview to promote a new film about a mother and daughter navigating social media use, actress Kate Winslet expressed her view on teens and social media—and her concern mirrors the trends. \"I do definitely feel that the world of social media is frightening to parents because we don't really know what's there,\" she said. \"We don't know how our children are using it. We don't know the effects that it's really having on them.\""
+            },
+            {
+              "text": "I don't think the U.S. government should regulate social media and teen smartphone use, but it is a vital topic for parents to understand and take seriously. Unfortunately, now, parents don't just have to worry about real-world dangers, but all the ones sneaking online and the effects they have on teenagers and their mental health."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "number": 26,
+      "localNumber": 1,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "The ____26____ crisis of 2008 was no different",
+      "options": {
+        "A": "behavioural",
+        "B": "eliminate",
+        "C": "fragile",
+        "D": "global",
+        "E": "implications",
+        "F": "maximise",
+        "G": "overlapping",
+        "H": "personally",
+        "I": "presume",
+        "J": "prone",
+        "K": "prototypes",
+        "L": "reassure",
+        "M": "skeptically",
+        "N": "traits",
+        "O": "underlying"
+      },
+      "answer": "D",
+      "answerText": "global",
+      "locatingSentence": "The ____26____ crisis of 2008 was no different, with the asset bubble focused on US real estate.",
+      "locatingSentenceIndex": 2,
+      "judgmentSentence": "The ____26____ crisis of 2008 was no different, with the asset bubble focused on US real estate.",
+      "judgmentSentenceIndex": 2,
+      "explanation": "冠词与名词之间锁形容词；2008年全球金融危机 \"2008年全球金融危机\"是常识性固定表述；文本证据同样充分——上句 Most financial crises have plenty in common 谈\"多数金融危机\"的共性，本句说这场危机 no different（也不例外），是在把单场危机放进普遍、整体的尺度里讨论，global 与 Most financial crises 的宏阔范围呼应。",
+      "wrongOptionNotes": {
+        "A": "主题词提前抢跑。全文确实讲行为因素，很多考生会因此把 behavioural 按在这里——但 26 空修饰的是\"危机\"的规模/范围维度，行为分析后文才展开；behavioural crisis 非惯用表达，behavioural 真正的家在 28 空 the ___ biases。",
+        "C": "fragile不修饰危机。fragile 意为\"脆弱的\"，惯用 fragile economy / system；crisis 本身是坏事，再说\"脆弱的危机\"逻辑别扭。",
+        "G": "重叠的危机无文本支撑。overlapping 意为\"重叠的\"，文中没有任何\"多场危机重叠\"的信息；2008 是一场特定危机，overlapping 属无中生有。",
+        "J": "prone必带to不作前置定语。prone 的惯用结构是 be prone to sth，几乎不直接放名词前作定语（a prone crisis 不成立）；它的正确位置在 32 空 be ___ to risk 的框架里。",
+        "M": "skeptically：35空的唯一副词对手。35 空副词二选一，skeptically 是另一个。识破靠搭配：skeptically 修饰 say、view 等言行动词，不能修饰形容词 liable；make bankers __(35)__ liable for losses 要的是\"个人担责\"，\"怀疑地担责\"既非搭配也无语义。",
+        "O": "underlying修饰原因不修饰危机。underlying 意为\"根本的、潜在的\"，惯用 underlying cause / reason；修饰 crisis 语义勉强，而它正是 27 空 another ___ cause 的标准答案。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-a/",
+        "answer": "D",
+        "raw": "D) global"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/blank",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 27,
+      "localNumber": 2,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "this crisis had another ____27____ cause—that some people in the banking sector were playing or \"gaming\" the system for their own financial gain",
+      "options": {
+        "A": "behavioural",
+        "B": "eliminate",
+        "C": "fragile",
+        "D": "global",
+        "E": "implications",
+        "F": "maximise",
+        "G": "overlapping",
+        "H": "personally",
+        "I": "presume",
+        "J": "prone",
+        "K": "prototypes",
+        "L": "reassure",
+        "M": "skeptically",
+        "N": "traits",
+        "O": "underlying"
+      },
+      "answer": "O",
+      "answerText": "underlying",
+      "locatingSentence": "But my research suggests this crisis had another ____27____ cause—that some people in the banking sector were playing or \"gaming\" the system for their own financial gain.",
+      "locatingSentenceIndex": 3,
+      "judgmentSentence": "But my research suggests this crisis had another ____27____ cause—that some people in the banking sector were playing or \"gaming\" the system for their own financial gain.",
+      "judgmentSentenceIndex": 3,
+      "explanation": "another与名词之间锁形容词；表层共性之下的根本原因 首段先说这场危机与多数危机有共性（银行业、过度借贷、资产泡沫），随即 But 转折：But my research suggests this crisis had another __(27)__ cause——在众目所见的共性原因**之外/之下**还有一个\"根本的\"原因。underlying（根本的、潜藏的）正好承载 But 的对比：表面原因人尽皆知，underlying cause 才是作者研究的新发现；破折号后\"银行从业者为私利操纵系统\"正是这个深层原因的内容。",
+      "wrongOptionNotes": {
+        "A": "主题词眼熟乱选。本卷最阴的干扰：全文确实讲行为因素，behavioural cause 看似点题——但破折号引出的解释强调的是\"此前未被点破的深层原因\"，重在\"潜藏\"而非\"行为的\"；且 28 空 the ___ biases 只能由 behavioural 填（behavioural biases 是行为金融学术语），在此提前用掉它，28 空将无词可填。",
+        "C": "脆弱的原因搭配不通。fragile 修饰 cause 语义不通——\"脆弱的原因\"既非惯用搭配，也与破折号后的操纵行为无关。",
+        "G": "重叠的原因无中生有。文中只讲\"另一个\"原因，没有任何\"多个原因重叠\"的信息，overlapping 属无中生有。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-a/",
+        "answer": "O",
+        "raw": "O) underlying"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/blank",
+        "answer": "O",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 28,
+      "localNumber": 3,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "Then there are the ____28____ biases that permeate decision-making at all levels of the banking industry",
+      "options": {
+        "A": "behavioural",
+        "B": "eliminate",
+        "C": "fragile",
+        "D": "global",
+        "E": "implications",
+        "F": "maximise",
+        "G": "overlapping",
+        "H": "personally",
+        "I": "presume",
+        "J": "prone",
+        "K": "prototypes",
+        "L": "reassure",
+        "M": "skeptically",
+        "N": "traits",
+        "O": "underlying"
+      },
+      "answer": "A",
+      "answerText": "behavioural",
+      "locatingSentence": "Then there are the ____28____ biases that permeate decision-making at all levels of the banking industry.",
+      "locatingSentenceIndex": 6,
+      "judgmentSentence": "Then there are the ____28____ biases that permeate decision-making at all levels of the banking industry.",
+      "judgmentSentenceIndex": 6,
+      "explanation": "the与名词之间锁形容词；行为偏差渗透各级决策 behavioural biases（行为偏差）是行为经济学/金融学的标准术语，指人的系统性心理偏差；下句 Banking often attracts people with certain personality __(29)__, including those who are overconfident and take excessive risks 的\"过度自信、冒大险\"正是 behavioural biases 的具体表现，与空后的 permeate decision-making（渗透各级决策）浑然一体。",
+      "wrongOptionNotes": {
+        "C": "脆弱的偏差语义错位。fragile 修饰的是系统、经济等会\"破碎\"的实体，biases（偏差）无所谓脆弱与否；\"脆弱的偏差渗透决策\"语义不通。",
+        "G": "重叠的偏差似是而非。overlapping biases 字面上能组合，是最后的诱惑；但下文所举\"过度自信、爱冒险\"是类型不同的偏差而非\"互相重叠\"，且 overlapping 与\"渗透各级决策\"的普遍性描写无关——文中没有任何\"重叠\"信息。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-a/",
+        "answer": "A",
+        "raw": "A) behavioural"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/blank",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 29,
+      "localNumber": 4,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "Banking often attracts people with certain personality ____29____",
+      "options": {
+        "A": "behavioural",
+        "B": "eliminate",
+        "C": "fragile",
+        "D": "global",
+        "E": "implications",
+        "F": "maximise",
+        "G": "overlapping",
+        "H": "personally",
+        "I": "presume",
+        "J": "prone",
+        "K": "prototypes",
+        "L": "reassure",
+        "M": "skeptically",
+        "N": "traits",
+        "O": "underlying"
+      },
+      "answer": "N",
+      "answerText": "traits",
+      "locatingSentence": "Banking often attracts people with certain personality ____29____, including those who are overconfident and take excessive risks.",
+      "locatingSentenceIndex": 7,
+      "judgmentSentence": "Banking often attracts people with certain personality ____29____, including those who are overconfident and take excessive risks.",
+      "judgmentSentenceIndex": 7,
+      "explanation": "personality后缺中心名词；personality traits固定搭配 personality traits（人格特质）是心理学与日常英语的固定搭配；更直接的证据在空后：including those who are overconfident and take excessive risks 用 including 举例——过度自信、冒大险正是\"人格特质\"的具体内容，例子在给空位下定义。",
+      "wrongOptionNotes": {
+        "E": "与personality不构成搭配。implications 意为\"影响、含义\"，惯用 implications of/for sth；personality implications 不是惯用表达，且后文所举\"过度自信、爱冒险\"是人自身的特质，不是某种\"影响\"。",
+        "K": "原型与人格描写脱节。prototypes 指产品或模型的\"原型、雏形\"，是具体物；银行业吸引的是具有某些人格特质的人，\"人格原型\"与 overconfident、take excessive risks 的描写对不上。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-a/",
+        "answer": "N",
+        "raw": "N) traits"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/blank",
+        "answer": "N",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 30,
+      "localNumber": 5,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "they often do not fully understand the ____30____ of that complexity for the stability of the financial system as a whole",
+      "options": {
+        "A": "behavioural",
+        "B": "eliminate",
+        "C": "fragile",
+        "D": "global",
+        "E": "implications",
+        "F": "maximise",
+        "G": "overlapping",
+        "H": "personally",
+        "I": "presume",
+        "J": "prone",
+        "K": "prototypes",
+        "L": "reassure",
+        "M": "skeptically",
+        "N": "traits",
+        "O": "underlying"
+      },
+      "answer": "E",
+      "answerText": "implications",
+      "locatingSentence": "Such people tend to like complexity for its own sake, but they often do not fully understand the ____30____ of that complexity for the stability of the financial system as a whole.",
+      "locatingSentenceIndex": 8,
+      "judgmentSentence": "Such people tend to like complexity for its own sake, but they often do not fully understand the ____30____ of that complexity for the stability of the financial system as a whole.",
+      "judgmentSentenceIndex": 8,
+      "explanation": "the与of夹出名词；复杂性对稳定的后果 implications of A for B（A对B的影响/后果）是高频双介词搭配，与空后的 of that complexity for the stability 框架完全吻合；\"他们并不完全理解那种复杂性对整个金融体系稳定性的影响\"，又与下句 Often they do not care 衔接自然——不理解影响，所以不在乎。",
+      "wrongOptionNotes": {
+        "K": "原型与抽象语境不符。prototypes 指具体产品/模型的\"原型\"，而本空要接的是抽象概念 complexity 与 stability 之间的关系；\"复杂性的原型\"语义不通。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-a/",
+        "answer": "E",
+        "raw": "E) implications"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/blank",
+        "answer": "E",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 31,
+      "localNumber": 6,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "they are primarily interested in gaming the system to ____31____ their bonuses",
+      "options": {
+        "A": "behavioural",
+        "B": "eliminate",
+        "C": "fragile",
+        "D": "global",
+        "E": "implications",
+        "F": "maximise",
+        "G": "overlapping",
+        "H": "personally",
+        "I": "presume",
+        "J": "prone",
+        "K": "prototypes",
+        "L": "reassure",
+        "M": "skeptically",
+        "N": "traits",
+        "O": "underlying"
+      },
+      "answer": "F",
+      "answerText": "maximise",
+      "locatingSentence": "Often they do not care—they are primarily interested in gaming the system to ____31____ their bonuses.",
+      "locatingSentenceIndex": 9,
+      "judgmentSentence": "Often they do not care—they are primarily interested in gaming the system to ____31____ their bonuses.",
+      "judgmentSentenceIndex": 9,
+      "explanation": "目的不定式to后接动词原形；操纵系统为了奖金最大化 全文主旨即银行家为私利操纵系统：playing or \"gaming\" the system for their own financial gain。操纵系统的目的自然是让自己的奖金**最大化**，maximise their bonuses 与 for their own financial gain 同义呼应，主旨与搭配双重锁定。",
+      "wrongOptionNotes": {
+        "B": "逻辑指向相反。eliminate 意为\"消除\"，eliminate their bonuses＝取消自己的奖金，与 for their own financial gain 的逐利动机完全相反——典型\"正话反说\"型干扰。",
+        "I": "接不了bonuses这个宾语。presume 作\"假定\"讲时多接 that 从句或 presume sth to be；presume their bonuses（\"假定他们的奖金\"）语义不通，操纵系统不是为了\"假定奖金\"。",
+        "L": "宾语须为人。reassure 的宾语通常是人（reassure sb），意为\"使某人安心\"；reassure their bonuses 搭配不成立，\"让奖金安心\"拟人化得毫无道理。",
+        "M": "skeptically：35空的唯一副词对手。35 空副词二选一，skeptically 是另一个。识破靠搭配：skeptically 修饰 say、view 等言行动词，不能修饰形容词 liable；make bankers __(35)__ liable for losses 要的是\"个人担责\"，\"怀疑地担责\"既非搭配也无语义。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-a/",
+        "answer": "F",
+        "raw": "F) maximise"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/blank",
+        "answer": "F",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 32,
+      "localNumber": 7,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "There are parts of the banking sector that will always be ____32____ to risk",
+      "options": {
+        "A": "behavioural",
+        "B": "eliminate",
+        "C": "fragile",
+        "D": "global",
+        "E": "implications",
+        "F": "maximise",
+        "G": "overlapping",
+        "H": "personally",
+        "I": "presume",
+        "J": "prone",
+        "K": "prototypes",
+        "L": "reassure",
+        "M": "skeptically",
+        "N": "traits",
+        "O": "underlying"
+      },
+      "answer": "J",
+      "answerText": "prone",
+      "locatingSentence": "There are parts of the banking sector that will always be ____32____ to risk, but many bankers have come to feel immune to its potential impact, because they ____33____ that, however recklessly banks behave, governments will always be there to bail them out.",
+      "locatingSentenceIndex": 11,
+      "judgmentSentence": "There are parts of the banking sector that will always be ____32____ to risk, but many bankers have come to feel immune to its potential impact, because they ____33____ that, however recklessly banks behave, governments will always be there to bail them out.",
+      "judgmentSentenceIndex": 11,
+      "explanation": "be与to夹出表语形容词；be prone to固定搭配 be prone to sth（易于遭受……）是词典级固定搭配，\"银行业总有些部分永远容易遭受风险\"；且与后半句 but many bankers have come to feel immune to its potential impact 的 immune to（对……免疫）形成对照：客观上 prone to risk、主观上 feel immune——but 转折严丝合缝。",
+      "wrongOptionNotes": {
+        "A": "behavioural不作表语接to。behavioural（行为的）只作前置定语修饰名词（behavioural biases），be behavioural to risk 结构不成立。",
+        "C": "fragile to搭配不地道。fragile 语义上与 risk 沾边、最具迷惑性；但英语惯用 be fragile 单独作表语或 be vulnerable to，be fragile to risk 不是地道搭配——六级常考\"词义对但搭配错\"这一坑。",
+        "G": "与risk语义不接。overlapping（重叠的）与 risk 连用语义不通，银行部门\"重叠于风险\"不知所云。",
+        "O": "不作表语形容词接to。underlying（潜在的）多作前置定语（underlying cause），be underlying to risk 结构不成立。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-a/",
+        "answer": "J",
+        "raw": "J) prone"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/blank",
+        "answer": "J",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 33,
+      "localNumber": 8,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "because they ____33____ that, however recklessly banks behave, governments will always be there to bail them out",
+      "options": {
+        "A": "behavioural",
+        "B": "eliminate",
+        "C": "fragile",
+        "D": "global",
+        "E": "implications",
+        "F": "maximise",
+        "G": "overlapping",
+        "H": "personally",
+        "I": "presume",
+        "J": "prone",
+        "K": "prototypes",
+        "L": "reassure",
+        "M": "skeptically",
+        "N": "traits",
+        "O": "underlying"
+      },
+      "answer": "I",
+      "answerText": "presume",
+      "locatingSentence": "There are parts of the banking sector that will always be ____32____ to risk, but many bankers have come to feel immune to its potential impact, because they ____33____ that, however recklessly banks behave, governments will always be there to bail them out.",
+      "locatingSentenceIndex": 11,
+      "judgmentSentence": "There are parts of the banking sector that will always be ____32____ to risk, but many bankers have come to feel immune to its potential impact, because they ____33____ that, however recklessly banks behave, governments will always be there to bail them out.",
+      "judgmentSentenceIndex": 11,
+      "explanation": "主语后缺谓语且接that从句；他们认定政府必兜底 that 从句的内容 however recklessly banks behave, governments will always be there to bail them out（无论银行多鲁莽，政府总会救助）正是银行家一种想当然的认定；正因为 presume 如此，上句 many bankers have come to feel immune to its potential impact（觉得风险伤不到自己）才成立，因果链完整。",
+      "wrongOptionNotes": {
+        "L": "句式结构不成立。reassure 的正确结构是 reassure sb that...（使某人相信……），必须带人作宾语；they reassure that... 缺宾语、结构不成立——两个词义虽都沾\"相信\"的边，句式直接判生死。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-a/",
+        "answer": "I",
+        "raw": "I) presume"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/blank",
+        "answer": "I",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 34,
+      "localNumber": 9,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "Gaming in the banking sector seems virtually impossible to ____34____",
+      "options": {
+        "A": "behavioural",
+        "B": "eliminate",
+        "C": "fragile",
+        "D": "global",
+        "E": "implications",
+        "F": "maximise",
+        "G": "overlapping",
+        "H": "personally",
+        "I": "presume",
+        "J": "prone",
+        "K": "prototypes",
+        "L": "reassure",
+        "M": "skeptically",
+        "N": "traits",
+        "O": "underlying"
+      },
+      "answer": "B",
+      "answerText": "eliminate",
+      "locatingSentence": "Gaming in the banking sector seems virtually impossible to ____34____.",
+      "locatingSentenceIndex": 12,
+      "judgmentSentence": "Gaming in the banking sector seems virtually impossible to ____34____.",
+      "judgmentSentenceIndex": 12,
+      "explanation": "impossible to后接动词原形；操纵行为几乎无法消除 主语 Gaming（操纵行为）是空位的逻辑宾语，\"银行业的操纵行为几乎不可能被__\"；下句 The only effective measure to end it 的 end it（终结它）正是 eliminate 的同义改写，语义直接锁定——只有\"消除/终结\"才接得上\"唯一有效办法\"。",
+      "wrongOptionNotes": {
+        "I": "与行为现象搭配无义。\"几乎不可能去假定操纵行为\"语义不通；presume 的宾语应是某个判断或事实，不是一种行为现象，且 presume 更合 33 空 they ___ that 从句的句式。",
+        "L": "宾语须为人且逻辑相反。reassure 意为\"使安心\"，宾语须是人；\"不可能去安抚操纵行为\"搭配不当，且与下句\"终结它\"的指向相反。",
+        "M": "skeptically：35空的唯一副词对手。35 空副词二选一，skeptically 是另一个。识破靠搭配：skeptically 修饰 say、view 等言行动词，不能修饰形容词 liable；make bankers __(35)__ liable for losses 要的是\"个人担责\"，\"怀疑地担责\"既非搭配也无语义。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-a/",
+        "answer": "B",
+        "raw": "B) eliminate"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/blank",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 35,
+      "localNumber": 10,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "The only effective measure to end it would be to make bankers ____35____ liable for losses",
+      "options": {
+        "A": "behavioural",
+        "B": "eliminate",
+        "C": "fragile",
+        "D": "global",
+        "E": "implications",
+        "F": "maximise",
+        "G": "overlapping",
+        "H": "personally",
+        "I": "presume",
+        "J": "prone",
+        "K": "prototypes",
+        "L": "reassure",
+        "M": "skeptically",
+        "N": "traits",
+        "O": "underlying"
+      },
+      "answer": "H",
+      "answerText": "personally",
+      "locatingSentence": "The only effective measure to end it would be to make bankers ____35____ liable for losses, but no government has ever passed such a law, and no single government could do so on its own, since this would immediately cause their entire national banking sector to move wholesale to another jurisdiction.",
+      "locatingSentenceIndex": 13,
+      "judgmentSentence": "The only effective measure to end it would be to make bankers ____35____ liable for losses, but no government has ever passed such a law, and no single government could do so on its own, since this would immediately cause their entire national banking sector to move wholesale to another jurisdiction.",
+      "judgmentSentenceIndex": 13,
+      "explanation": "修饰形容词liable须用副词；personally liable法律追责搭配 本段谈\"终结操纵的唯一有效办法是让银行家__对损失负责\"，下句 but no government has ever passed such a law 表明这是在讲法律层面的追责；personally liable（个人承担法律责任）是法律英语惯用搭配，\"追到个人\"才解释了为何没有政府敢立此法。",
+      "wrongOptionNotes": {
+        "M": "词义与搭配双不符。skeptically 意为\"怀疑地\"，惯常修饰 say、look at 这类言行动词；skeptically liable 既非常见搭配，\"怀疑地承担责任\"语义也不成立，且与下文追责语境完全脱节。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-a/",
+        "answer": "H",
+        "raw": "H) personally"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/blank",
+        "answer": "H",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 36,
+      "localNumber": 11,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Land Life Company's efforts fit into the global goal to restore millions of hectares of the world's deforested and degraded land.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "F",
+      "answerText": "Paragraph F",
+      "locatingSentence": "With around 600 hectares replanted around the world since 2015 and another 1,100 planned for this year, the company's drive fits into the Bonn Challenge, a global effort to restore 150 million hectares of the world's deforested and degraded land by 2020.",
+      "locatingSentenceIndex": 19,
+      "judgmentSentence": "With around 600 hectares replanted around the world since 2015 and another 1,100 planned for this year, the company's drive fits into the Bonn Challenge, a global effort to restore 150 million hectares of the world's deforested and degraded land by 2020.",
+      "judgmentSentenceIndex": 19,
+      "explanation": "Bonn Challenge / millions of hectares；Land Life Company's efforts ↔ the company's drive 同義替換 efforts = drive fit into the global goal ↔ fits into the Bonn Challenge, a global effort global goal 被具體化為 Bonn Challenge to restore millions of hectares of the world's deforested and degraded land ↔ to restore 150 million hectares of the world's deforested and degraded land 數字具體化",
+      "wrongOptionNotes": {
+        "A": "A段：仅述森林消失的历史背景，未提及全球恢复目标，属答非所问",
+        "B": "peppered them with their signature device 等內容聚焦 cocoon 技術與2018年造林，並未出現 Bonn Challenge 或百萬公頃目標。",
+        "C": "C段：讲技术手段与加速自然恢复，与全球目标无关，属答非所问",
+        "D": "D段：虽提及全球运动与WRI专家观点，但\"fits into the Bonn Challenge\"的主体是Land Life公司而非该运动整体，属张冠李戴",
+        "E": "E段：讨论不同生态系统差异与资金模式，未涉及具体恢复面积目标，属过度推理"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-b/",
+        "answer": "F",
+        "raw": "F"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/match",
+        "answer": "F",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 37,
+      "localNumber": 12,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Planting trees or shrubs together with crops can help improve the yield of the land, while offering small-scale farmers a chance to make a living.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "J",
+      "answerText": "Paragraph J",
+      "locatingSentence": "Although not technically reforestation, agroforestry (a system of land use in which harvestable trees or shrubs are grown among or around crops or on pasture land, as a means of preserving or enhancing the productivity of the land) provides an opportunity for small-holder farmers to sustain their livelihoods while adding some forest cover to their farms.",
+      "locatingSentenceIndex": 35,
+      "judgmentSentence": "Although not technically reforestation, agroforestry (a system of land use in which harvestable trees or shrubs are grown among or around crops or on pasture land, as a means of preserving or enhancing the productivity of the land) provides an opportunity for small-holder farmers to sustain their livelihoods while adding some forest cover to their farms.",
+      "judgmentSentenceIndex": 35,
+      "explanation": "trees or shrubs with crops / small-scale farmers；Planting trees or shrubs together with crops ↔ trees or shrubs are grown among or around crops 動作與對象的同義改寫 help improve the yield of the land ↔ enhancing the productivity of the land yield 與 productivity 同義 offering small-scale farmers a chance to make a living ↔ provides an opportunity for small-holder farmers to sustain their livelihoods 句式重構＋同義替換",
+      "wrongOptionNotes": {
+        "K": "A global project called Breedcafs is studying how trees behave in coffee farms 雖涉及 trees 與 crops，但聚焦尋找咖啡品種，未提及 small-holder farmers 或維持生計。",
+        "M": "M段：或讲战争毁林、公司技术、全球运动、生态系统差异等，均未提及农林复合经营，属无中生有或答非所问"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-b/",
+        "answer": "J",
+        "raw": "J"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/match",
+        "answer": "J",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 38,
+      "localNumber": 13,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "One reforestation project bases its argument on economic benefits and investment returns.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "G",
+      "answerText": "Paragraph G",
+      "locatingSentence": "\"You need to bring in private sector money,\" says WRI's Vergara, who leads the initiative, \"and that capital needs to see a return on their investment.\" A study he led predicts Latin America would see an estimated net present value of about $23bn over a 50-year period if it reaches its goal.",
+      "locatingSentenceIndex": 25,
+      "judgmentSentence": "\"You need to bring in private sector money,\" says WRI's Vergara, who leads the initiative, \"and that capital needs to see a return on their investment.\" A study he led predicts Latin America would see an estimated net present value of about $23bn over a 50-year period if it reaches its goal.",
+      "judgmentSentenceIndex": 25,
+      "explanation": "economic benefits / investment returns；One reforestation project ↔ this region-wide project 概括指代 bases its argument on economic benefits ↔ makes the economic and business case for reforestation argument 與 case 同義 and investment returns ↔ that capital needs to see a return on their investment 投資回報的同義表達",
+      "wrongOptionNotes": {
+        "A": "A段：仅叙述森林被破坏的历史，属答非所问",
+        "B": "B段：介绍 Land Life Company 的技术与存活率，未提经济回报，属无中生有",
+        "C": "C段：讲自然恢复缓慢，与题干无关，属答非所问",
+        "D": "D段：虽提到资本，但强调“right incentives”等条件，未明确主张经济回报，属过度推理",
+        "E": "E段：说该公司合作方“don't expect their money back”，与题干相反，属偷换概念",
+        "F": "F段：仅列复垦面积数据，属无中生有",
+        "H": "Money can come from timber sales 等雖談經濟回報，但它是「如何賺錢」的清單，而非「某項目以經濟回報為論證」的陳述。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-b/",
+        "answer": "G",
+        "raw": "G"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/match",
+        "answer": "G",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 39,
+      "localNumber": 14,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "With time, nature may return to its original state without human intervention if the location is appropriate.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "M",
+      "answerText": "Paragraph M",
+      "locatingSentence": "But in the right location, perhaps all you need is time. In the Central Pacific of Costa Rica, the 330-hectare National Wildlife Refuge Baru looks nothing like the cattle ranch it was before 1987, when Jack Ewing decided to turn this large estate into an ecotourism destination. Instead of intervening, a friend told him to let nature have its way. Baru's former grazing lands are now thriving woods and the property boasts over 150 hectares of secondary forests with no intervention from humans.",
+      "locatingSentenceIndex": 44,
+      "judgmentSentence": "But in the right location, perhaps all you need is time. In the Central Pacific of Costa Rica, the 330-hectare National Wildlife Refuge Baru looks nothing like the cattle ranch it was before 1987, when Jack Ewing decided to turn this large estate into an ecotourism destination. Instead of intervening, a friend told him to let nature have its way. Baru's former grazing lands are now thriving woods and the property boasts over 150 hectares of secondary forests with no intervention from humans.",
+      "judgmentSentenceIndex": 44,
+      "explanation": "without human intervention / appropriate location；With time, nature may return to its original state ↔ Baru's former grazing lands are now thriving woods and the property boasts over 150 hectares of secondary forests 語義概括 without human intervention ↔ no intervention from humans 同義改寫 if the location is appropriate ↔ in the right location 同義替換",
+      "wrongOptionNotes": {
+        "A": "A段：仅讲森林被毁的历史背景，属答非所问",
+        "B": "B段：强调 Land Life Company 在自然无法自行恢复之地进行人工干预，与题干语义相反，属偷换概念",
+        "C": "it can take decades or hundreds of years, so we are speeding things up 與題幹的 without human intervention 方向相反。",
+        "D": "D段：讲的是全球组织行动及所需条件，与题干无关，属无中生有",
+        "E": "E段：讨论不同生态系统的差异与资金问题，属张冠李戴",
+        "F": "F段：仅列复垦面积数据，属答非所问",
+        "L": "L段：原文未提供，无法对应题干，均属无中生有"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-b/",
+        "answer": "M",
+        "raw": "M"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/match",
+        "answer": "M",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 40,
+      "localNumber": 15,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "According to a forest and climate expert, the revival of forest cover can take place under the necessary conditions.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "D",
+      "answerText": "Paragraph D",
+      "locatingSentence": "Spurred by global biodiversity loss and climate change, these groups are pushing the boundary of how to revive forest cover.",
+      "locatingSentenceIndex": 11,
+      "judgmentSentence": "Spurred by global biodiversity loss and climate change, these groups are pushing the boundary of how to revive forest cover.",
+      "judgmentSentenceIndex": 11,
+      "explanation": "forest and climate expert / necessary conditions；According to a forest and climate expert ↔ says Walter Vergara, a forest and climate specialist at the World Resources Institute(WRI) 身份同義替換 the revival of forest cover ↔ revive forest cover 名詞化 can take place under the necessary conditions ↔ It requires the right incentives, the right stakeholders, the right analysis and sufficient capital, but it can happen 語義概括",
+      "wrongOptionNotes": {
+        "A": "A段：只讲森林遭破坏的历史，答非所问",
+        "B": "B段：介绍 cocoon 装置与种树成果，张冠李戴",
+        "C": "C段：讲自然恢复耗时久、需人为加速，与题干\"在必要条件下可以恢复\"角度不同，属过度推理",
+        "E": "E段：讨论不同生态系统的差异与资金问题，偷换概念",
+        "F": "F段：仅列复种面积数据，无中生有",
+        "G": "'You need to bring in private sector money,' says WRI's Vergara 與題幹的 revival of forest cover can take place under necessary conditions 話題不同。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-b/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/match",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 41,
+      "localNumber": 16,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "One company runs its major operations exclusively in countries where risks are not high.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "L",
+      "answerText": "Paragraph L",
+      "locatingSentence": "\"We tend to avoid large-scale operations in countries in some parts of the Middle East or Africa where the permanence is not secured,\" says Ruys.",
+      "locatingSentenceIndex": 43,
+      "judgmentSentence": "\"We tend to avoid large-scale operations in countries in some parts of the Middle East or Africa where the permanence is not secured,\" says Ruys.",
+      "judgmentSentenceIndex": 43,
+      "explanation": "risks are not high / major operations；One company ↔ Land Life Company 上下文指代 runs its major operations ↔ only runs major projects 同義替換 exclusively in countries where risks are not high ↔ in what they consider 'low-risk' countries 同義替換＋語序調整",
+      "wrongOptionNotes": {
+        "A": "A段：仅述森林遭破坏的历史背景，未提及公司运营策略，属无中生有",
+        "B": "B段：虽提及该公司在西班牙干旱地区植树，但强调其专挑自然难以自行恢复的恶劣环境，与题干 “risks are not high” 相悖，属答非所问",
+        "C": "C段：讲技术官阐述加速自然恢复的理念，未涉及国家风险选择，属无中生有",
+        "D": "D段：借 WRI 专家之口谈全球森林恢复运动的条件，未提该公司项目分布，属张冠李戴",
+        "E": "E段：论不同生态系统决定修复方式及与不求回报的组织合作，与风险高低无关，属过度推理",
+        "F": "F段：仅列复垦面积与波恩挑战目标，未涉运营国家风险，属无中生有",
+        "G": "Unlike Land Life Company, this region-wide project makes the economic and business case for reforestation 雖提及 Land Life Company，但對比的是經濟模式，不是風險標準。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-b/",
+        "answer": "L",
+        "raw": "L"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/match",
+        "answer": "L",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 42,
+      "localNumber": 17,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Left alone, nature may take scores of years or even centuries to repair itself.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "C",
+      "answerText": "Paragraph C",
+      "locatingSentence": "\"Does nature return by itself?\" asks Arnout Asjes, Land Life Company's chief technology officer, who oversees a mix of drone(无人机) and satellite imagery, big data analysis, soil enhancement, QR(二维码) tagging and site-specific tree configuration designs. \"Probably, but it can take decades or hundreds of years, so we are speeding things up.\"",
+      "locatingSentenceIndex": 8,
+      "judgmentSentence": "\"Does nature return by itself?\" asks Arnout Asjes, Land Life Company's chief technology officer, who oversees a mix of drone(无人机) and satellite imagery, big data analysis, soil enhancement, QR(二维码) tagging and site-specific tree configuration designs. \"Probably, but it can take decades or hundreds of years, so we are speeding things up.\"",
+      "judgmentSentenceIndex": 8,
+      "explanation": "scores of years or even centuries；Left alone, nature may take scores of years or even centuries to repair itself ↔ 'Does nature return by itself?' asks Arnout Asjes...'Probably, but it can take decades or hundreds of years' 多組同義替換疊加",
+      "wrongOptionNotes": {
+        "A": "A段：仅述森林被毁历史，属答非所问",
+        "B": "B段：介绍 cocoon 装置与植树成果，属张冠李戴",
+        "D": "D段：论全球组织行动条件，属无中生有",
+        "E": "E段：比较不同生态系统需求，属偷换概念",
+        "F": "F段：列复垦面积数据，与自然自愈时间无关，属答非所问",
+        "M": "But in the right location, perhaps all you need is time 與 no intervention from humans 強調的是不介入即可恢復，而非「需要數十到數百年」。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-b/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/match",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 43,
+      "localNumber": 18,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Economic returns can be derived from selling timber and non-wood products as well as carbon credits.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "H",
+      "answerText": "Paragraph H",
+      "locatingSentence": "Money can come from timber sales in sustainably managed forests or from harvesting 'non-wood products' like nuts, oils and fruits from the trees. You can take note of how much carbon dioxide your forest is capturing and sell carbon credits to companies keen to offset their emissions. Or you can even grow the forest hoping that biodiversity will attract ecotourists who'd pay for lodging, birdwatching tours and meals.",
+      "locatingSentenceIndex": 26,
+      "judgmentSentence": "Money can come from timber sales in sustainably managed forests or from harvesting 'non-wood products' like nuts, oils and fruits from the trees. You can take note of how much carbon dioxide your forest is capturing and sell carbon credits to companies keen to offset their emissions. Or you can even grow the forest hoping that biodiversity will attract ecotourists who'd pay for lodging, birdwatching tours and meals.",
+      "judgmentSentenceIndex": 26,
+      "explanation": "timber / non-wood products / carbon credits；Economic returns ↔ Money can come from 語義概括 selling timber ↔ timber sales 動名詞轉換 non-wood products ↔ 'non-wood products' 原樣復現 carbon credits ↔ sell carbon credits 原樣復現",
+      "wrongOptionNotes": {
+        "A": "A段：讲森林被毁的历史，B 段介绍 cocoon 技术与植树成果，C 段谈加速自然恢复，D 段讲全球复林运动，E 段比较不同生态系统，均只字未提木材销售、非木材产品或碳信用等经济收益，属答非所问，故全部排除",
+        "I": "Take the German fund 12Tree for instance 舉例說明投資回報，但沒有並列出 timber、non-wood products、carbon credits 這三項。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-b/",
+        "answer": "H",
+        "raw": "H"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/match",
+        "answer": "H",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 44,
+      "localNumber": 19,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "A study is under way across the world to look for crops that can grow among trees.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "K",
+      "answerText": "Paragraph K",
+      "locatingSentence": "\"By reintroducing trees in the landscape, we impact positively humidity, rain capture, soil conservation and biodiversity preservation,\" says coffee expert Benoit Bertrand, who leads the project from the French Agricultural Research Centre for International Development.",
+      "locatingSentenceIndex": 38,
+      "judgmentSentence": "\"By reintroducing trees in the landscape, we impact positively humidity, rain capture, soil conservation and biodiversity preservation,\" says coffee expert Benoit Bertrand, who leads the project from the French Agricultural Research Centre for International Development.",
+      "judgmentSentenceIndex": 38,
+      "explanation": "Breedcafs / coffee farms；A study is under way across the world ↔ A global project called Breedcafs is studying 同義改寫 to look for crops that can grow among trees ↔ hoping to find crop varieties that manage to grow under the shade of trees 同義替換＋語境細化",
+      "wrongOptionNotes": {
+        "F": "F段：仅讲西班牙植树与机构背景，属答非所问",
+        "J": "agroforestry (a system of land use in which harvestable trees or shrubs are grown among or around crops or on pasture land) 雖涉及 crops 與 trees，但沒有 Breedcafs、coffee farms 或研究品種的內容。",
+        "L": "L段：讲投资低风险国家，与农作物研究无关，属无中生有",
+        "M": "M段：讲哥斯达黎加自然恢复森林，未涉及全球作物研究，属张冠李戴"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-b/",
+        "answer": "K",
+        "raw": "K"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/match",
+        "answer": "K",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 45,
+      "localNumber": 20,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Land Life Company's operations are usually located where reforestation is impossible without human intervention.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "B",
+      "answerText": "Paragraph B",
+      "locatingSentence": "The region's dry climate and depleted soils would be a recipe for disaster in your average program to replant trees, but for the Amsterdam-based Land Life Company it's an ideal place.",
+      "locatingSentenceIndex": 4,
+      "judgmentSentence": "The region's dry climate and depleted soils would be a recipe for disaster in your average program to replant trees, but for the Amsterdam-based Land Life Company it's an ideal place.",
+      "judgmentSentenceIndex": 4,
+      "explanation": "Land Life Company / without human intervention；Land Life Company's operations ↔ We typically operate 同義替換 are usually located where reforestation is impossible without human intervention ↔ where nature does not come back by itself 雙重否定改寫",
+      "wrongOptionNotes": {
+        "A": "A段：只讲森林被毁的历史背景，未提公司选址原则，属答非所问",
+        "C": "'Does nature return by itself?' asks Arnout Asjes...'Probably, but it can take decades or hundreds of years, so we are speeding things up' 雖也談 nature return by itself，但沒有說 Land Life 通常在什麼地方作業。",
+        "D": "D段：讲全球运动与成功条件，张冠李戴",
+        "E": "E段：讨论不同生态系统的差异与合作模式，过度推理",
+        "F": "F段：仅列种植面积数据，无中生有"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-b/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/match",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 46,
+      "localNumber": 21,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What plays an important role in determining how much self-discipline people experience?",
+      "options": {
+        "A": "Their belief about the nature of motivation.",
+        "B": "Their use of internal energy for persisting.",
+        "C": "Their conception of self-discipline.",
+        "D": "Their ability to resist temptation."
+      },
+      "answer": "C",
+      "answerText": "Their conception of self-discipline.",
+      "locatingSentence": "Your answer matters, as it determines how much self-discipline you experience.",
+      "locatingSentenceIndex": 7,
+      "judgmentSentence": "research points to the importance of mindset",
+      "judgmentSentenceIndex": 9,
+      "explanation": "What plays an important role in determining...询问的是某一结果的决定因素，属于'某事由什么造成'的事实定位型提问。；What plays an important role in determining how much self-discipline people experience?是主谓宾结构：what作主语，plays作谓语，an important role作宾语，in determining...作后置定语修饰role。整体语法平铺直叙，无否定或比较陷阱。；Their conception of self-discipline对应'你对self-discipline本性的回答/信念'，与定位句完全贴合。",
+      "wrongOptionNotes": {
+        "A": "偷换概念。选项把原文关于self-discipline本性的信念，偷换成了about the nature of motivation，属于概念替换。",
+        "B": "偷换概念。'internal energy'只是人们可能持有的一种信念内容，不是决定自律体验的因素本身。",
+        "D": "答非所问。抵抗诱惑是self-discipline的一种表现形式，而不是决定人们体验到多少自律的因素。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-c/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/reading-1",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 47,
+      "localNumber": 22,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What did years of research suggest about self-discipline?",
+      "options": {
+        "A": "It is a depletable resource.",
+        "B": "It is bolstered through use.",
+        "C": "Its strength is dependent on willpower.",
+        "D": "Its exercise is an exhausting experience."
+      },
+      "answer": "A",
+      "answerText": "It is a depletable resource.",
+      "locatingSentence": "For years, research in psychology pointed to self-control as a resource that is depleted with use and needs to be restored through breaks, rest, or sleep.",
+      "locatingSentenceIndex": 8,
+      "judgmentSentence": "a resource that is depleted with use",
+      "judgmentSentenceIndex": 8,
+      "explanation": "What did years of research suggest about self-discipline?直接询问过去研究的观点，属于事实细节题。；What did years of research suggest about self-discipline?是特殊疑问句，主语为years of research，谓语为suggest，about self-discipline为介词短语。无复杂从句或否定结构。；It is a depletable resource准确对应a resource that is depleted with use。",
+      "wrongOptionNotes": {
+        "B": "与原文相反。这是较新研究/积极信念的观点，不是'years of research'早期研究的结论。",
+        "C": "无中生有。原文并未说self-control的强度dependent on willpower，二者在这里几乎是同义循环。",
+        "D": "过度推断。原文说需要休息恢复，不等于说使用体验是'exhausting experience'（令人筋疲力尽的经历）。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-c/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/reading-1",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 48,
+      "localNumber": 23,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "Why does the author ask us to reflect on our experience of meeting the goal despite initial difficulty?",
+      "options": {
+        "A": "To show the urgency of abandoning outdated beliefs about self-control.",
+        "B": "To show the feasibility of viewing self-discipline as a force fueling itself.",
+        "C": "To support the argument for persistence in workplace accomplishments.",
+        "D": "To add evidence to consistent findings in previous psychological research."
+      },
+      "answer": "B",
+      "answerText": "To show the feasibility of viewing self-discipline as a force fueling itself.",
+      "locatingSentence": "Reflect on times that you had initial difficulty resisting temptation, getting started on something, or sticking with it, but pushed ahead and accomplished the task or met the goal. That's the kind of experience we're talking about with this particular belief about self-discipline, and you've already had such an experience, so you've shown that it's possible.",
+      "locatingSentenceIndex": 13,
+      "judgmentSentence": "That's the kind of experience we're talking about with this particular belief about self-discipline",
+      "judgmentSentenceIndex": 14,
+      "explanation": "Why does the author ask us to reflect on...虽含why，但仍是就文中具体建议的意图提问，答案可在该建议句附近找到，归为细节题而非推断题。；Why does the author ask us to reflect on our experience of meeting the goal despite initial difficulty?中，why问目的，主句为the author asks us to reflect on...，of meeting the goal despite initial difficulty为experience的后置定语。无否定或比较结构。；viewing self-discipline as a force fueling itself对应this particular belief，the feasibility of对应you've shown that it's possible。",
+      "wrongOptionNotes": {
+        "A": "过度推断。原文并未说要'abandon outdated beliefs'，只是建议补充一种积极信念，没有 urgency 或彻底抛弃旧信念的意思。",
+        "C": "答非所问。虽然文中提到workplace，但本段建议的目的不是支持'职场成就中的坚持'，而是证明自律信念的可行性。",
+        "D": "张冠李戴。定位句所支持的是'自律可自我强化'的新信念，而非previous psychological research中'self-control会耗尽'的一致发现。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-c/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/reading-1",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 49,
+      "localNumber": 24,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What are we advised to do if we cannot afford to take breaks to recharge?",
+      "options": {
+        "A": "Figure out what has gone wrong.",
+        "B": "Focus on the hardest part of our task.",
+        "C": "Exert ourselves to go on with the work.",
+        "D": "Gather new energy from people around."
+      },
+      "answer": "C",
+      "answerText": "Exert ourselves to go on with the work.",
+      "locatingSentence": "If not, remind yourself that not everyone experiences self-discipline as a depletable resource and that your experience might be different if you focus on gathering more energy at this point rather than focusing on how difficult it is to continue or the need for a break.",
+      "locatingSentenceIndex": 18,
+      "judgmentSentence": "focus on gathering more energy at this point rather than focusing on how difficult it is to continue",
+      "judgmentSentenceIndex": 18,
+      "explanation": "What are we advised to do if we cannot afford to take breaks to recharge?询问在特定条件下作者的建议，属于事实细节题。；What are we advised to do if we cannot afford to take breaks to recharge?中，what作do的宾语，if引导条件状语从句，to recharge为目的状语。整体结构清晰。；Exert ourselves to go on with the work对应定位句中'focus on gathering more energy...continue'的核心动作。",
+      "wrongOptionNotes": {
+        "A": "无中生有。原文并未建议去'figure out what has gone wrong'，而是直接给出调整心态的建议。",
+        "B": "与原文相反。原文明确说不要focus on how difficult it is to continue，而该选项说focus on the hardest part，与作者建议相反。",
+        "D": "偷换概念。原文说'focus on gathering more energy'，并未说从'people around'那里获取能量；第六段提到role model，但也不是本题条件建议的内容。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-c/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/reading-1",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 50,
+      "localNumber": 25,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "Why does the author compare our self-discipline to a muscle?",
+      "options": {
+        "A": "The more it is applied, the more resistance it encounters.",
+        "B": "The more it is exerted, the more proud we become.",
+        "C": "The more it is enforced, the stronger our willpower proves.",
+        "D": "The more it is exercised, the more strengthened it gets."
+      },
+      "answer": "D",
+      "answerText": "The more it is exercised, the more strengthened it gets.",
+      "locatingSentence": "Your self-discipline is akin to a muscle, and each time you resist temptation or persist in a task despite a lack of motivation, you strengthen that muscle, leading to less effort and resistance in similar instances in the future.",
+      "locatingSentenceIndex": 22,
+      "judgmentSentence": "each time you resist temptation or persist in a task despite a lack of motivation, you strengthen that muscle",
+      "judgmentSentenceIndex": 22,
+      "explanation": "Why does the author compare our self-discipline to a muscle?询问比喻的论证目的，答案在比喻句及其后续解释中可直接找到。；Why does the author compare our self-discipline to a muscle?中，why问原因/目的，compare...to...是固定搭配，表示把A比作B。无复杂从句。；The more it is exercised, the more strengthened it gets完整对应each time...you strengthen that muscle的解释。",
+      "wrongOptionNotes": {
+        "A": "与原文相反。原文说强化肌肉后'leading to less effort and resistance'，即阻力更少，而不是encounters more resistance。",
+        "B": "张冠李戴。proud是第六段mental reinforce的内容，不是肌肉比喻要说明的要点。",
+        "C": "偷换概念。原文说strengthen that muscle（强化自律本身），而选项说stronger our willpower proves，把主语从self-discipline换成了willpower，且语义上二者在此文中近于同义反复。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-c/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/reading-1",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 51,
+      "localNumber": 26,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What do around half of parents of teens do according to a new study?",
+      "options": {
+        "A": "They set their kids' phones to filter out obscene information.",
+        "B": "They try to alleviate the spread of explicit scenes on the internet.",
+        "C": "They feel concerned about their kids' viewing indecent content online.",
+        "D": "They strive to prevent their kids from spending excessive screen time."
+      },
+      "answer": "C",
+      "answerText": "They feel concerned about their kids' viewing indecent content online.",
+      "locatingSentence": "A new study shows that about half of parents of teens are worried about their teens being exposed to explicit content online.",
+      "locatingSentenceIndex": 3,
+      "judgmentSentence": "being exposed to explicit content online",
+      "judgmentSentenceIndex": 3,
+      "explanation": "题干What do around half of parents of teens do according to a new study?询问研究中的具体事实，属于对单一信息的直接考查。；主干为What do...parents do，according to a new study为介词短语作状语，说明信息来源。整体是简单疑问句，无否定、比较等陷阱。；C项They feel concerned about their kids' viewing indecent content online.准确对应定位句中父母worried about孩子being exposed to explicit content online。",
+      "wrongOptionNotes": {
+        "A": "偷换概念：措施≠已实施行为。A项They set their kids' phones to filter out obscene information.把第二段中changing the settings这类可能的缓解措施，说成是父母已经采取的行动，而原文并未说半数父母已这样做。",
+        "B": "偷换概念：可能性≠实际行为。B项They try to alleviate the spread of explicit scenes on the internet.把原文there are ways to alleviate the spread（存在缓解途径）替换为父母try to alleviate（正在尝试缓解），改变了行为主体与事实状态。",
+        "D": "答非所问：跨段混用话题。D项They strive to prevent their kids from spending excessive screen time.将第三段以后才出现的excessive screen time话题嫁接到第二段关于explicit content的研究结论上，答非所问。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-c-2/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/reading-2",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 52,
+      "localNumber": 27,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What does a large amount of research show about teens' excessive smartphone use?",
+      "options": {
+        "A": "It allows them less time for meaningful activities.",
+        "B": "It renders them more lonely and low-spirited.",
+        "C": "It gives them less time for social interactions.",
+        "D": "It makes them more alert to online bullying."
+      },
+      "answer": "B",
+      "answerText": "It renders them more lonely and low-spirited.",
+      "locatingSentence": "Ample research shows too much smartphone use produces significant anxiety, depression, and feelings of isolation in teens. Teens log on to social media or spend time online trying to make connections, but end up feeling more alone and sad than ever.",
+      "locatingSentenceIndex": 10,
+      "judgmentSentence": "feeling more alone",
+      "judgmentSentenceIndex": 11,
+      "explanation": "题干What does a large amount of research show about teens' excessive smartphone use?要求找出研究所示的具体结果。；主干为What...research show，about teens' excessive smartphone use为介词短语限定范围。无复杂从句或否定。；B项It renders them more lonely and low-spirited.准确概括了定位句中more alone and sad than ever及feelings of isolation的含义。",
+      "wrongOptionNotes": {
+        "A": "偷换概念：上位/下位词替换失当。A项It allows them less time for meaningful activities.把第四段healthy activities associated with childhood, like spending time outside, exercising, talking to friends and family中的healthy activities替换为meaningful activities，缩小并改变了概念范围。",
+        "C": "与原文相反：行为方向矛盾。C项It gives them less time for social interactions.说减少了社交时间，但原文Teens log on to social media or spend time online trying to make connections说明青少年反而花更多时间在网上进行社交尝试。",
+        "D": "偷换概念：结果→主体态度。D项It makes them more alert to online bullying.把原文increases instances of online bullying（增加网络欺凌案例）改为more alert to online bullying（对网络欺凌更警觉），改变了语义关系。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-c-2/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/reading-2",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 53,
+      "localNumber": 28,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What do we learn about the author's feelings regarding smartphones and screen time?",
+      "options": {
+        "A": "They are deep-seated.",
+        "B": "They are instinctive.",
+        "C": "They are unique.",
+        "D": "They are mixed."
+      },
+      "answer": "D",
+      "answerText": "They are mixed.",
+      "locatingSentence": "A lot of the time I wish I could throw my kids' smartphones into the nearest lake.",
+      "locatingSentenceIndex": 14,
+      "judgmentSentence": "A lot of the time I wish I could throw my kids' smartphones into the nearest lake.",
+      "judgmentSentenceIndex": 14,
+      "explanation": "题干What do we learn about the author's feelings regarding smartphones and screen time?直接询问作者对某事物的情感态度。；主干为What do we learn about the author's feelings，regarding smartphones and screen time为介词短语说明对象。无复杂结构。；D项They are mixed.用一词概括了第六段中作者既反感又理解、既看到弊端又承认便利的复杂情感。",
+      "wrongOptionNotes": {
+        "A": "以偏概全：只取单一态度信号。A项They are deep-seated.（根深蒂固的）只呼应了作者对智能手机问题的强烈反感，但忽略了作者承认便利和理解上瘾的部分。",
+        "B": "偷换概念：情感强烈≠本能。B项They are instinctive.（本能的）将作者对智能手机的厌恶理解为本能反应，但原文明确给出了理性原因（屏幕时间、通讯便利等），并非单纯本能。",
+        "C": "无中生有。C项They are unique.（独特的）在原文中没有任何对应信息，作者反而说I understand the addiction，暗示这种感受具有普遍性。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-c-2/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/reading-2",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 54,
+      "localNumber": 29,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What does actress Kate Winslet think about the world of social media?",
+      "options": {
+        "A": "It poses increasing challenges to parents trying to ensure internet safety.",
+        "B": "It scares parents because they don't really know what is on the screen.",
+        "C": "It is a sphere difficult for parents and their teens to navigate.",
+        "D": "It is full of uncertainties frightful to parents and their teens."
+      },
+      "answer": "B",
+      "answerText": "It scares parents because they don't really know what is on the screen.",
+      "locatingSentence": "\"I do definitely feel that the world of social media is frightening to parents because we don't really know what's there,\" she said.",
+      "locatingSentenceIndex": 19,
+      "judgmentSentence": "the world of social media is frightening to parents",
+      "judgmentSentenceIndex": 19,
+      "explanation": "题干What does actress Kate Winslet think about the world of social media?要求提取特定人物对特定事物的观点。；主干为What...Kate Winslet think，about the world of social media为介词短语说明观点对象。结构简单。；B项It scares parents because they don't really know what is on the screen.与定位句frightening to parents because we don't really know what's there完全对应。",
+      "wrongOptionNotes": {
+        "A": "无中生有：添加原文未出现概念。A项It poses increasing challenges to parents trying to ensure internet safety.将原文frightening扩大为increasing challenges，并加入原文未提的ensure internet safety。",
+        "C": "张冠李戴：背景信息≠人物观点。C项It is a sphere difficult for parents and their teens to navigate.源自第七段首句a new film about a mother and daughter navigating social media use，这是电影内容，不是Kate对社交媒体的看法。",
+        "D": "偷换概念：扩大态度对象范围。D项It is full of uncertainties frightful to parents and their teens.把原文frightening to parents扩大为frightful to parents and their teens，增加了青少年作为恐惧主体。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-c-2/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/reading-2",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 55,
+      "localNumber": 30,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What message does the author try to convey in the last paragraph?",
+      "options": {
+        "A": "Parents have to be concerned about dangers to their teens in both real and virtual worlds.",
+        "B": "Governments have responsibilities in regulating social media and teens' smartphone use.",
+        "C": "Parents should provide guidance to their teens in the use of social media.",
+        "D": "Online dangers are as serious as problems with teenagers' mental health."
+      },
+      "answer": "A",
+      "answerText": "Parents have to be concerned about dangers to their teens in both real and virtual worlds.",
+      "locatingSentence": "parents don't just have to worry about real-world dangers, but all the ones sneaking online",
+      "locatingSentenceIndex": 23,
+      "judgmentSentence": "parents don't just have to worry about real-world dangers, but all the ones sneaking online",
+      "judgmentSentenceIndex": 23,
+      "explanation": "题干What message does the author try to convey in the last paragraph?要求概括最后一段作者想要传达的核心信息。；主干为What message does the author try to convey，in the last paragraph为地点状语。无复杂结构。；A项Parents have to be concerned about dangers to their teens in both real and virtual worlds.与末段parents don't just have to worry about real-world dangers, but all the ones sneaking online完全对应。",
+      "wrongOptionNotes": {
+        "B": "与原文相反。B项Governments have responsibilities in regulating social media and teens' smartphone use.认为政府有责任监管，但原文I don't think the U.S. government should regulate social media and teen smartphone use明确反对政府监管。",
+        "C": "偷换概念：态度重视≠具体指导。C项Parents should provide guidance to their teens in the use of social media.把原文parents to understand and take seriously（父母应理解并认真对待）改为provide guidance（提供指导），改变了具体行动。",
+        "D": "偷换概念：影响关系→比较关系。D项Online dangers are as serious as problems with teenagers' mental health.把原文the effects they have on teenagers and their mental health（网络危险对青少年心理健康的影响）改为online dangers与mental health problems之间的严重程度比较，改变了逻辑关系。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-2/part3-section-c-2/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 146,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/146/reading-2",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 146,
+        "similarity": 0.996,
+        "sectionSimilarity": {
+          "A": 1.0,
+          "B": 0.983,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.983,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    }
+  ],
+  "summary": {
+    "questionCount": 30,
+    "verifiedCount": 30,
+    "unverifiedCount": 0,
+    "rawScore": 248.5
+  }
+}

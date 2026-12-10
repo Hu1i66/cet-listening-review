@@ -1,0 +1,2131 @@
+{
+  "id": "2026-06-1",
+  "title": "2026年6月 · 第1套",
+  "verified": true,
+  "source": "https://english-exam.lazynote.cn/cet6/paper/2026-06-1/",
+  "accessedAt": "2026-12-10",
+  "sourceSetMapping": {
+    "paperId": 145,
+    "similarity": 0.995,
+    "sectionSimilarity": {
+      "A": 0.994,
+      "B": 0.986,
+      "C1": 1.0,
+      "C2": 1.0
+    },
+    "minimumSectionSimilarity": 0.986,
+    "contentVerified": true,
+    "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+  },
+  "sections": {
+    "A": {
+      "title": "选词填空",
+      "instructions": "Directions: Read the following passage carefully and choose the best word for each blank from the word bank. You may not use any of the words in the bank more than once.",
+      "paragraphs": [
+        "Two proposals are before the state legislature that look to put some limits on ever-increasing rent prices, which some lawmakers say are contributing to rising homelessness rates.",
+        "The proposals ____26____ caps on rent increases, preventing landlords in the state from raising rent more than the rate of inflation in most cases. There are exceptions for buildings less than 10 years old, public housing, improvements beyond maintenance, and a hardship ____27____.",
+        "In a 2020 study, researchers at the U.S. Government Accountability Office estimated that every $100 in rent increase is ____28____ to a 9% rise in homelessness. Rent increases have an even more detrimental effect on some demographic groups, such as racial minorities.",
+        "Representative Alex Ramel explained why he thought that this kind of legislation was so important, telling the story of a ____29____ struggling to live in the community.",
+        "Ramel pointed out the ____30____ effect of double-digit rent increases, saying that he made the decision to introduce the legislation while talking to a young man in Bellingham. \"He's a recent graduate from Western Washington University and just got a new job,\" Ramel said. \"He was leaving our community because his landlord ____31____ him that his rent was going to go up by $600 a month.\"",
+        "The Rental Housing Association of Washington opposes the legislation. The association ____32____ that the policy won't actually solve the problem of rental prices. Instead, it will punish small landlords and allow wealthy renters easy access to cheap housing.",
+        "\"The rent control policy has failed everywhere it has been ____33____ in this county. It has not fixed one housing problem ____34____. It also does not distinguish between rich and poor when ____35____ who gets the benefits of rent control,\" said Chester Baldwin with the Rental Housing Coalition."
+      ],
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "anywhere"
+        },
+        {
+          "letter": "B",
+          "word": "asserts"
+        },
+        {
+          "letter": "C",
+          "word": "constituent"
+        },
+        {
+          "letter": "D",
+          "word": "correlated"
+        },
+        {
+          "letter": "E",
+          "word": "determining"
+        },
+        {
+          "letter": "F",
+          "word": "devastating"
+        },
+        {
+          "letter": "G",
+          "word": "enacted"
+        },
+        {
+          "letter": "H",
+          "word": "entails"
+        },
+        {
+          "letter": "I",
+          "word": "exemption"
+        },
+        {
+          "letter": "J",
+          "word": "impose"
+        },
+        {
+          "letter": "K",
+          "word": "notified"
+        },
+        {
+          "letter": "L",
+          "word": "notwithstanding"
+        },
+        {
+          "letter": "M",
+          "word": "presume"
+        },
+        {
+          "letter": "N",
+          "word": "rehabilitation"
+        },
+        {
+          "letter": "O",
+          "word": "reproaching"
+        }
+      ]
+    },
+    "B": {
+      "title": "长篇阅读",
+      "instructions": "Directions: Match each statement with the paragraph that contains the information. A paragraph may be selected more than once.",
+      "paragraphs": [
+        {
+          "letter": "A",
+          "text": "For those \"citizens of the world\", the office can be anything from a beach hut in Brisbane to a Starbucks in Seattle, thanks to the growing prevalence of remote-based work. But roaming the globe from café to café is not without its challenges."
+        },
+        {
+          "letter": "B",
+          "text": "When the average traveller lands in a city like Bangkok, Berlin, or Buenos Aires, their first step might be to drop their bags at their hotel and to log on to TripAdvisor to find out the hours of a popular tourist attraction or the best rooftop bar for happy hour."
+        },
+        {
+          "letter": "C",
+          "text": "But people like Pieter Levels are not your average traveller. A Dutch website developer, Levels has been living and working nomadically(像游牧民那样) in places like Singapore, Hong Kong, Tokyo and Manila for two years. With just a carry-on backpack, he chooses his location at will, based on a variety of factors—Wi-Fi speed, average temperature, exotic food and cost of living—that have little bearing on the work he actually does."
+        },
+        {
+          "letter": "D",
+          "text": "Somewhere in his nomadic journey, Levels noticed that there was a growing need to create an online infrastructure for people like himself. That's when he created #nomads, a membership-based chat system which runs on the team communication platform known as Slack. The channel allows users to ask people in their current city the types of practical questions that a tourist would unlikely need to ask."
+        },
+        {
+          "letter": "E",
+          "text": "Members of the geographically dispersed subculture that Levels is a part of call themselves \"digital nomads\". They are borderless, mostly self-employed remote workers who interact with cities in a way that's entirely different from a tourist, but still doesn't quite reach the status of resident. A relatively new phenomenon, there are no hard statistics on the prevalence of digital nomads or location independent workers. But thanks to the growing prevalence of freelance(自由职业的) livelihoods, a global sharing economy and numerous digital tools, the number of people who are able to live this life is growing quickly. And in a rapidly urbanising world, where a major city in Asia increasingly offers the same comforts as one in Europe, many people are reaching the realisation they don't need to stay in one place."
+        },
+        {
+          "letter": "F",
+          "text": "So how does a nomad differ from a tourist or resident? In many ways, Levels says, you can think of a digital nomad like a \"short-term independent expat(移居国外的人)\". Unlike a resident expat, they don't work for a large multinational company in an air conditioned office building and they generally enter a country on a tourist visa, simply renewing or moving on when it expires. But unlike a tourist, they don't arrive in a foreign city without any responsibilities. Travel isn't necessarily required for them to do their jobs, but neither is staying in one place."
+        },
+        {
+          "letter": "G",
+          "text": "Janet Brent is an independent ebook designer. She says many people she knows assume she travels for work, but in reality her international destinations are largely up to her, and driven by cost. \"Contrary to what some people might think, I don't get paid to travel—I simply choose the lifestyle. Rather than rent in one given city, I choose to travel and do short-term, temporary stays around the world, and my travel decisions are literally based on what makes the most sense financially for me,\" Brent said. \"It's completely different from vacationing—you really sink into the city life and get your feet wet in the communities.\""
+        },
+        {
+          "letter": "H",
+          "text": "Bryce Adams is another such nomad. He works as a developer for a South African company WooThemes, which has a workforce that's more than 80% remote-based. Though Adams frequently posts pictures on Instagram of his enviable cooking adventures from Seoul to Bangkok, he says nomad life in foreign cities has its downsides, including finding adequate Wi-Fi for the bandwidth-hungry work his livelihood depends on. Contrary to the perception that he works under a mango tree in a tropical haven, Adams says the reality of this life means that he often ends up staying in more western style places in globalised cities—ones that are sure to have air conditioning and a decent connection—rather than exotic beachfront cafés."
+        },
+        {
+          "letter": "I",
+          "text": "\"A fellow nomad posted quite a funny but honest message on Twitter a few days ago that stuck with me: 'It's funny that digital nomads spend 16 hours to fly to the other side of the world to sit in Starbucks,' and it's completely true,\" Adams said. \"When you're a digital nomad, you don't actually have as much freedom as most people think you do. We have deadlines, we all have people relying on us and a mouth (or two) that needs to be fed. It's nice to be able to work anywhere in the world but it's not without its challenges.\""
+        },
+        {
+          "letter": "J",
+          "text": "But these challenges can often provide an opportunity for nomads to see a side of a city they may not have if they were staying in a luxury hotel for a long weekend. However inconvenient, a trip to a local doctor, immigration office or laundry—or a conflict with a local Airbnb host (the accommodation style of choice for most nomads)—can be far more culturally instructive than a trip to the national museum. And because nomads often have to stay where the strongest internet connection is, they tend to spend more time in developing cities compared to the average tourist, who often flees to more touristy destinations soon after landing at the airport."
+        },
+        {
+          "letter": "K",
+          "text": "The nomad life is, by all accounts, one built out of privilege. You not only need a relatively powerful passport that makes tourist visas easy to attain, but also a knowledge economy job and access to the technology and devices that make remote working possible. But nomads like Adams say that while they are aware of this privilege, they believe living this way elevates what they're able to offer, by giving them a broader perspective on what they're building, writing, or designing and expanding their world view."
+        },
+        {
+          "letter": "L",
+          "text": "\"Being able to travel and get around makes it easy to stay inspired,\" he added. \"I truly believe that it makes me a more sensible human being, as I tend to see and appreciate the creative solutions people come up with in other parts of the world, even though many tend to have far more constraints than we have at home.\""
+        },
+        {
+          "letter": "M",
+          "text": "So when you're constantly on the road and don't own any property or have a fixed address, which city do you call home? It's no surprise that many nomads are dual citizens or \"third culture kids,\" who have grown up with a notion of identity that's not tied to nationalism or staying in one place. Levels says that the nomad life has not only changed his notions of citizenship, but the people he chooses to spend time with as well. \"Saying you're a 'citizen of the world' is a super cliché, right? But it's becoming quite true,\" Levels said. \"This global awareness has been the reason I started Nomad List and it's affected who my friends are. It's normal to have dinner now and sit with a Korean girl, a British-Singaporean guy, a Mexican girl and a Nigerian guy. As much as that sounds like a politically correct TV advertisement, it's great that that's the time we're in now.\""
+        }
+      ]
+    },
+    "C": {
+      "title": "仔细阅读",
+      "instructions": "Directions: Read each passage carefully and choose the best answer to each question from the four choices marked A, B, C and D.",
+      "articles": [
+        {
+          "id": "C1",
+          "title": "Passage One",
+          "paragraphs": [
+            {
+              "text": "Children's use of social media is a problem. That doesn't mean it should be stopped. While younger children should not be on platforms where 13 is the minimum age, it is neither practical nor desirable to imagine a world in which teenagers are prevented from accessing the platforms and messaging systems that the adults around them use to organise their lives."
+            },
+            {
+              "text": "But the pleasure and stimulation that people of all ages find on their screens and smartphones must not blind us to the harm that spending time in this way can cause. The finding that the alarmingly high rate of depression in British teenage girls is closely correlated to time spent on social media is extremely concerning. Research found that two in five girls are on social media for at least three hours a day—with half as many boys engaged to the same extent. More than a third of depressed girls have experienced online harassment. About half of affected girls suffered disrupted sleep, compared with 20% of depressed boys."
+            },
+            {
+              "text": "Although the research does not prove that social media causes depression, the importance of the finding that there is a connection should not be underestimated. Schools have done important work in communicating key messages about the risks of online abuse. But when it comes to broader questions about \"screen time\", many professionals as well as parents are confused and uncertain."
+            },
+            {
+              "text": "The health secretary, Matt Hancock, wants official guidelines on time and age limits. This idea has the virtue of simplicity, though some experts question its effects and call for a greater degree of differentiation, arguing that time online by itself is not a bad thing and it all depends on what you are doing. Also due this year is information commissioner Elizabeth Denham's Age Appropriate Design Code, covering the use of children's personal data. Both initiatives are welcome. But the government is playing catch-up. Statutory regulation of the digital media giants is long overdue. The failure to protect children from data harvesting and targeted advertising thus far is as shocking as the lack of concern shown by the companies themselves with regard to children's psychological health."
+            },
+            {
+              "text": "Of course, social media companies are not the source of all our ills, and can offer a too-easy target for politicians keen to divert attention from inadequately resourced schools and health services. There are other reasons for the rising incidence of depression in young people, with increasing pressure to succeed in education and in life more broadly—to be famous, beautiful, rich—often cited as a source of unhappiness or anxiety which can, if aggravated by other factors and not managed, tip into ill health. Safeguarding means more than the avoidance of physical threat."
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "title": "Passage Two",
+          "paragraphs": [
+            {
+              "text": "About a decade ago, the G-20, a forum of the world's biggest economies, agreed to crack down on multinational corporations' abusive use of tax havens. This resulted in a plan that aimed to curb practices that shielded a large chunk of corporate profits from tax authorities."
+            },
+            {
+              "text": "But, instead of reining in the use of tax havens—countries such as the Bahamas and Cayman Islands with very low or no effective tax rates—the problem has only gotten worse."
+            },
+            {
+              "text": "In a new study, we measured the excessive profits reported in tax havens that cannot be explained by ordinary economic activity such as employees, factories and research in that country. Our findings show a striking pattern of artificial shifting of paper profits to tax havens by corporations, which has been relentless since the 1980s."
+            },
+            {
+              "text": "We found that the world's biggest multinational businesses shifted 37% of the profits—$969 billion—they earned in other countries to tax havens in 2019. The figure was less than 2% in the 1970s. The main reasons for the large increase were the growth of the tax avoidance industry in the 1980s and U.S. policies that made it easier to shift profits from high-tax countries to tax havens."
+            },
+            {
+              "text": "We estimate that the amount of corporate taxes lost as a result reached 10% of total corporate revenue in 2019, up from less than 0.1% in the 1970s. In 2019, the total government tax loss globally was $250 billion. U.S. multinational corporations alone accounted for about half of that, followed by the U.K. and Germany."
+            },
+            {
+              "text": "How do policymakers fix this? So far, the world as a whole has been trying to solve this problem by cutting or scrapping corporate taxes in a very gradual way. In the past 40 years, the global effective corporate tax rate has fallen from 23% to 17%. At the same time, governments have relied more heavily on consumption taxes."
+            },
+            {
+              "text": "But the root cause of profit-shifting is the incentives involved, such as generous or lenient corporate tax rates in other countries. If countries could agree on a global minimum corporate tax rate of, say, 20%, the problem of profit-shifting would largely disappear, as tax havens would simply cease to exist."
+            },
+            {
+              "text": "This type of mechanism is exactly what more than 130 countries signed onto in 2021, with implementation of a 15% minimum tax set to begin soon in the EU, U.K., Japan, Indonesia and many other countries. The U.S. has notably not been able to pass this legislation."
+            },
+            {
+              "text": "Our research suggests implementing this type of tax reform is necessary in reversing the shift of ever-greater amounts of corporate profits to tax havens—instead of being taxed by the governments where they operate and create value."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "number": 26,
+      "localNumber": 1,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "The proposals ____26____ caps on rent increases",
+      "options": {
+        "A": "anywhere",
+        "B": "asserts",
+        "C": "constituent",
+        "D": "correlated",
+        "E": "determining",
+        "F": "devastating",
+        "G": "enacted",
+        "H": "entails",
+        "I": "exemption",
+        "J": "impose",
+        "K": "notified",
+        "L": "notwithstanding",
+        "M": "presume",
+        "N": "rehabilitation",
+        "O": "reproaching"
+      },
+      "answer": "J",
+      "answerText": "impose",
+      "locatingSentence": "The proposals ____26____ caps on rent increases, preventing landlords in the state from raising rent more than the rate of inflation in most cases.",
+      "locatingSentenceIndex": 2,
+      "judgmentSentence": "The proposals ____26____ caps on rent increases, preventing landlords in the state from raising rent more than the rate of inflation in most cases.",
+      "judgmentSentenceIndex": 2,
+      "explanation": "复数主语 proposals 之后缺谓语，需动词原形（一般现在时）；impose caps/limits on 是政策语域的固定搭配，「对……设限」 The proposals __(26)__ caps on rent increases, preventing landlords in the state from raising rent more than the rate of inflation in most cases.——提案「对租金涨幅设上限」，呼应首段 put some limits on ever-increasing rent prices，impose caps on 与 put limits on 是同义改写，这正是六级最爱考的「换说法不换意思」。",
+      "wrongOptionNotes": {
+        "M": "presume 意为「假定」，与 caps 不构成搭配且逻辑相反。presume 是「假定、推测」，presume caps 不是英语搭配；且提案是「实际设限」而非「假定存在上限」，代入后与后半句 preventing landlords…（实际阻止房东涨租）矛盾。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-a/",
+        "answer": "J",
+        "raw": "J) impose"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/blank",
+        "answer": "J",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 27,
+      "localNumber": 2,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "There are exceptions for buildings less than 10 years old, public housing, improvements beyond maintenance, and a hardship ____27____.",
+      "options": {
+        "A": "anywhere",
+        "B": "asserts",
+        "C": "constituent",
+        "D": "correlated",
+        "E": "determining",
+        "F": "devastating",
+        "G": "enacted",
+        "H": "entails",
+        "I": "exemption",
+        "J": "impose",
+        "K": "notified",
+        "L": "notwithstanding",
+        "M": "presume",
+        "N": "rehabilitation",
+        "O": "reproaching"
+      },
+      "answer": "I",
+      "answerText": "exemption",
+      "locatingSentence": "There are exceptions for buildings less than 10 years old, public housing, improvements beyond maintenance, and a hardship ____27____.",
+      "locatingSentenceIndex": 3,
+      "judgmentSentence": "There are exceptions for buildings less than 10 years old, public housing, improvements beyond maintenance, and a hardship ____27____.",
+      "judgmentSentenceIndex": 3,
+      "explanation": "不定冠词 a + 名词作定语的 hardship 之后，需单数可数名词；hardship exemption「困难豁免」是政策文本的固定说法，且与 exceptions 同义呼应 There are exceptions for buildings less than 10 years old, public housing, improvements beyond maintenance, and a hardship __(27)__.——列举的都是「不适用该限制的豁免情形」，a hardship exemption（因困难而获得的豁免）与句首 exceptions 同义复现，政策语域用词精准。",
+      "wrongOptionNotes": {
+        "C": "constituent「选民」不能与 hardship 构成政策豁免概念。a hardship constituent 字面上是「一位困难的选民」，但本句列举的是例外「情形/类别」（建筑、公屋、改良工程），不是人；且选民不属于租金管制条例的豁免条款范畴，语义场不合。",
+        "N": "rehabilitation 意为「康复/修复」，与 hardship 搭配不成立。hardship rehabilitation（困难修复）不是英语里的政策术语；rehabilitation 多指罪犯改造、病人康复或建筑翻修，与「豁免条款」的语境无关。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-a/",
+        "answer": "I",
+        "raw": "I) exemption"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/blank",
+        "answer": "I",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 28,
+      "localNumber": 3,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "every $100 in rent increase is ____28____ to a 9% rise in homelessness",
+      "options": {
+        "A": "anywhere",
+        "B": "asserts",
+        "C": "constituent",
+        "D": "correlated",
+        "E": "determining",
+        "F": "devastating",
+        "G": "enacted",
+        "H": "entails",
+        "I": "exemption",
+        "J": "impose",
+        "K": "notified",
+        "L": "notwithstanding",
+        "M": "presume",
+        "N": "rehabilitation",
+        "O": "reproaching"
+      },
+      "answer": "D",
+      "answerText": "correlated",
+      "locatingSentence": "Government Accountability Office estimated that every $100 in rent increase is ____28____ to a 9% rise in homelessness.",
+      "locatingSentenceIndex": 5,
+      "judgmentSentence": "Government Accountability Office estimated that every $100 in rent increase is ____28____ to a 9% rise in homelessness.",
+      "judgmentSentenceIndex": 5,
+      "explanation": "be 动词 is 之后、介词 to 之前，需过去分词构成 be done 表语结构；be correlated to 是固定搭配，意为「与……相关」，严丝合缝 研究语境 researchers at the U.S. Government Accountability Office estimated that every $100 in rent increase is __(28)__ to a 9% rise in homelessness：租金每涨 100 美元「对应/关联」无家可归率上升 9%——这正是相关性表述，be correlated to/with 是六级阅读与选词填空的高频固定搭配，语义与搭配双契合。",
+      "wrongOptionNotes": {
+        "G": "enact 的搭配对象是法律而非数据关系。enacted 意为「颁布（法律）」，其主语应是立法机构、宾语是法案；「租金上涨被颁布成无家可归率上升 9%」语义不通，且 enact 不与 to 构成表语搭配。",
+        "H": "entails：最像 32 空的答案：同为三单动词，词义「涉及」看着也沾边。32 空 The association __(32)__ that the policy won't actually solve the problem of rental prices. 需要三单动词，entails 形态完全合格，且「政策涉及问题」的字面意思容易误导。识破点：entail 是「A entails B（名词性成分）」的及物动词，不能接 that 宾语从句表「声称」；机构表态反对只可能是 assert/claim 类言论动词。",
+        "K": "notify 的对象必须是人。notify sb of/that… 意为「通知某人」，被通知方是人；这里主语是 every $100 in rent increase（物），「租金上涨被通知给无家可归率」不成立，也不与 to 搭配。",
+        "M": "presume：最像 26 空的答案：同为动词原形，词形与 impose 一样符合语法槽。26 空 The proposals __(26)__ caps on rent increases 需动词原形，presume 形态合格，粗心的考生看到「提案 + 上限」会觉得「假定上限」也通。识破点：presume 的宾语是「某个命题/事实」，不与 caps 搭配；且后文 preventing landlords… 说明上限是被实际推行的，impose caps on（对……设限）才是政策语域的固定说法。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-a/",
+        "answer": "D",
+        "raw": "D) correlated"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/blank",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 29,
+      "localNumber": 4,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "telling the story of a ____29____ struggling to live in the community",
+      "options": {
+        "A": "anywhere",
+        "B": "asserts",
+        "C": "constituent",
+        "D": "correlated",
+        "E": "determining",
+        "F": "devastating",
+        "G": "enacted",
+        "H": "entails",
+        "I": "exemption",
+        "J": "impose",
+        "K": "notified",
+        "L": "notwithstanding",
+        "M": "presume",
+        "N": "rehabilitation",
+        "O": "reproaching"
+      },
+      "answer": "C",
+      "answerText": "constituent",
+      "locatingSentence": "Representative Alex Ramel explained why he thought that this kind of legislation was so important, telling the story of a ____29____ struggling to live in the community.",
+      "locatingSentenceIndex": 7,
+      "judgmentSentence": "Representative Alex Ramel explained why he thought that this kind of legislation was so important, telling the story of a ____29____ struggling to live in the community.",
+      "judgmentSentenceIndex": 7,
+      "explanation": "不定冠词 a 之后、分词短语 struggling… 之前，需单数可数名词指人；议员讲「选民」的艰难故事，身份与语境严丝合缝 Representative Alex Ramel explained why he thought that this kind of legislation was so important, telling the story of a __(29)__ struggling to live in the community.——说话者是 Representative（众议员），议员为自己的立法辩护时讲的是「选区选民」的故事；constituent 正是「（选区的）选民」，且下一段 he made the decision to introduce the legislation while talking to a young man in Bellingham 的 a young man 就是这个 constituent 的具体化。",
+      "wrongOptionNotes": {
+        "H": "entails：最像 32 空的答案：同为三单动词，词义「涉及」看着也沾边。32 空 The association __(32)__ that the policy won't actually solve the problem of rental prices. 需要三单动词，entails 形态完全合格，且「政策涉及问题」的字面意思容易误导。识破点：entail 是「A entails B（名词性成分）」的及物动词，不能接 that 宾语从句表「声称」；机构表态反对只可能是 assert/claim 类言论动词。",
+        "N": "rehabilitation 是抽象事物名词，不能「挣扎着生活」。rehabilitation（康复/修复）是物不是人，无法充当 struggling to live 的逻辑主语；「一个挣扎着住在社区里的康复」语义荒谬，直接排除。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-a/",
+        "answer": "C",
+        "raw": "C) constituent"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/blank",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 30,
+      "localNumber": 5,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "Ramel pointed out the ____30____ effect of double-digit rent increases",
+      "options": {
+        "A": "anywhere",
+        "B": "asserts",
+        "C": "constituent",
+        "D": "correlated",
+        "E": "determining",
+        "F": "devastating",
+        "G": "enacted",
+        "H": "entails",
+        "I": "exemption",
+        "J": "impose",
+        "K": "notified",
+        "L": "notwithstanding",
+        "M": "presume",
+        "N": "rehabilitation",
+        "O": "reproaching"
+      },
+      "answer": "F",
+      "answerText": "devastating",
+      "locatingSentence": "Ramel pointed out the ____30____ effect of double-digit rent increases, saying that he made the decision to introduce the legislation while talking to a young man in Bellingham.",
+      "locatingSentenceIndex": 8,
+      "judgmentSentence": "Ramel pointed out the ____30____ effect of double-digit rent increases, saying that he made the decision to introduce the legislation while talking to a young man in Bellingham.",
+      "judgmentSentenceIndex": 8,
+      "explanation": "定冠词 the 与名词 effect 之间，需形容词作定语；devastating effect 是高频搭配，且与「两位数涨幅」的负面语境吻合 上下文 Ramel pointed out the __(30)__ effect of double-digit rent increases 与 Rent increases have an even more detrimental effect on some demographic groups 呼应：说话者是立法支持者，强调租金暴涨的「毁灭性」影响，devastating effect（毁灭性的影响）搭配与感情色彩双双贴合。",
+      "wrongOptionNotes": {
+        "C": "constituent 作形容词意为「组成的」，与 effect 不搭。constituent 虽有形容词用法（组成的、构成整体的），但 constituent effect 不是英语搭配；其名词义「选民」也与本空语法槽（名词前的定语形容词）语义不合。",
+        "H": "entails：最像 32 空的答案：同为三单动词，词义「涉及」看着也沾边。32 空 The association __(32)__ that the policy won't actually solve the problem of rental prices. 需要三单动词，entails 形态完全合格，且「政策涉及问题」的字面意思容易误导。识破点：entail 是「A entails B（名词性成分）」的及物动词，不能接 that 宾语从句表「声称」；机构表态反对只可能是 assert/claim 类言论动词。",
+        "L": "notwithstanding：最像 34 空的答案：同为副词，且是书面语高频词看着「高级」。34 空 It has not fixed one housing problem __(34)__. 是句尾副词槽，notwithstanding 是词库仅有的另一个副词，且常见于正式文本，容易凭「眼熟」误选。识破点：notwithstanding 表让步（尽管如此），而上下句是递进强调（failed everywhere → not fixed anywhere），逻辑关系不匹配；另外 not…anywhere 是否定句的标配。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-a/",
+        "answer": "F",
+        "raw": "F) devastating"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/blank",
+        "answer": "F",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 31,
+      "localNumber": 6,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "his landlord ____31____ him that his rent was going to go up by $600 a month",
+      "options": {
+        "A": "anywhere",
+        "B": "asserts",
+        "C": "constituent",
+        "D": "correlated",
+        "E": "determining",
+        "F": "devastating",
+        "G": "enacted",
+        "H": "entails",
+        "I": "exemption",
+        "J": "impose",
+        "K": "notified",
+        "L": "notwithstanding",
+        "M": "presume",
+        "N": "rehabilitation",
+        "O": "reproaching"
+      },
+      "answer": "K",
+      "answerText": "notified",
+      "locatingSentence": "\"He was leaving our community because his landlord ____31____ him that his rent was going to go up by $600 a month.\"",
+      "locatingSentenceIndex": 10,
+      "judgmentSentence": "\"He was leaving our community because his landlord ____31____ him that his rent was going to go up by $600 a month.\"",
+      "judgmentSentenceIndex": 10,
+      "explanation": "his landlord 后缺谓语，且后接双宾 him + that 从句，需及物动词过去式；notify sb that… 「通知某人……」，房东通知涨租正是此场景 He was leaving our community because his landlord __(31)__ him that his rent was going to go up by $600 a month.——他要搬离，因为房东「通知」他月租要涨 600 美元。notify sb that 从句句型严丝合缝，因果链（被通知涨租 → 被迫搬走）完全通顺。",
+      "wrongOptionNotes": {
+        "H": "entails：最像 32 空的答案：同为三单动词，词义「涉及」看着也沾边。32 空 The association __(32)__ that the policy won't actually solve the problem of rental prices. 需要三单动词，entails 形态完全合格，且「政策涉及问题」的字面意思容易误导。识破点：entail 是「A entails B（名词性成分）」的及物动词，不能接 that 宾语从句表「声称」；机构表态反对只可能是 assert/claim 类言论动词。",
+        "M": "presume：最像 26 空的答案：同为动词原形，词形与 impose 一样符合语法槽。26 空 The proposals __(26)__ caps on rent increases 需动词原形，presume 形态合格，粗心的考生看到「提案 + 上限」会觉得「假定上限」也通。识破点：presume 的宾语是「某个命题/事实」，不与 caps 搭配；且后文 preventing landlords… 说明上限是被实际推行的，impose caps on（对……设限）才是政策语域的固定说法。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-a/",
+        "answer": "K",
+        "raw": "K) notified"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/blank",
+        "answer": "K",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 32,
+      "localNumber": 7,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "The association ____32____ that the policy won't actually solve the problem of rental prices.",
+      "options": {
+        "A": "anywhere",
+        "B": "asserts",
+        "C": "constituent",
+        "D": "correlated",
+        "E": "determining",
+        "F": "devastating",
+        "G": "enacted",
+        "H": "entails",
+        "I": "exemption",
+        "J": "impose",
+        "K": "notified",
+        "L": "notwithstanding",
+        "M": "presume",
+        "N": "rehabilitation",
+        "O": "reproaching"
+      },
+      "answer": "B",
+      "answerText": "asserts",
+      "locatingSentence": "The association ____32____ that the policy won't actually solve the problem of rental prices.",
+      "locatingSentenceIndex": 12,
+      "judgmentSentence": "The association ____32____ that the policy won't actually solve the problem of rental prices.",
+      "judgmentSentenceIndex": 12,
+      "explanation": "单数主语 The association 后缺谓语，需三单动词接 that 从句；assert that… 「坚称」，正是机构表态反对的措辞 The Rental Housing Association of Washington opposes the legislation. The association __(32)__ that the policy won't actually solve the problem of rental prices.——协会反对立法，「坚称」该政策解决不了租金问题。assert 接 that 从句表强硬主张，与前句 opposes 的反对立场无缝衔接。",
+      "wrongOptionNotes": {
+        "H": "entail 是及物动词接名词性成分，不接 that 从句。entails 意为「使必要、涉及」，用法是 A entails B（B 为名词/动名词），如 The job entails travel；它没有 entail that 从句表「声称」的用法，代入后句法不成立。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-a/",
+        "answer": "B",
+        "raw": "B) asserts"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/blank",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 33,
+      "localNumber": 8,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "The rent control policy has failed everywhere it has been ____33____ in this county.",
+      "options": {
+        "A": "anywhere",
+        "B": "asserts",
+        "C": "constituent",
+        "D": "correlated",
+        "E": "determining",
+        "F": "devastating",
+        "G": "enacted",
+        "H": "entails",
+        "I": "exemption",
+        "J": "impose",
+        "K": "notified",
+        "L": "notwithstanding",
+        "M": "presume",
+        "N": "rehabilitation",
+        "O": "reproaching"
+      },
+      "answer": "G",
+      "answerText": "enacted",
+      "locatingSentence": "\"The rent control policy has failed everywhere it has been ____33____ in this county.",
+      "locatingSentenceIndex": 14,
+      "judgmentSentence": "\"The rent control policy has failed everywhere it has been ____33____ in this county.",
+      "judgmentSentenceIndex": 14,
+      "explanation": "has been 之后需过去分词，构成现在完成被动语态；法律政策「被颁布实施」用 enact，法案语域的专属动词 The rent control policy has failed everywhere it has been __(33)__ in this county.——租金管控政策「凡是在本县被实施过的地方都失败了」。enact 专用于「颁布法律、实施政策」，与 policy 构成最自然的被动搭配，也是说话者（反对派）论证政策无效的语义所需。",
+      "wrongOptionNotes": {
+        "H": "entails：最像 32 空的答案：同为三单动词，词义「涉及」看着也沾边。32 空 The association __(32)__ that the policy won't actually solve the problem of rental prices. 需要三单动词，entails 形态完全合格，且「政策涉及问题」的字面意思容易误导。识破点：entail 是「A entails B（名词性成分）」的及物动词，不能接 that 宾语从句表「声称」；机构表态反对只可能是 assert/claim 类言论动词。",
+        "K": "notify 的对象是人，政策不能被「通知」。notified 意为「被通知」，其逻辑主语必须是人（sb be notified of/that…）；it 指 policy（物），「政策被通知」语义不通。",
+        "M": "presume：最像 26 空的答案：同为动词原形，词形与 impose 一样符合语法槽。26 空 The proposals __(26)__ caps on rent increases 需动词原形，presume 形态合格，粗心的考生看到「提案 + 上限」会觉得「假定上限」也通。识破点：presume 的宾语是「某个命题/事实」，不与 caps 搭配；且后文 preventing landlords… 说明上限是被实际推行的，impose caps on（对……设限）才是政策语域的固定说法。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-a/",
+        "answer": "G",
+        "raw": "G) enacted"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/blank",
+        "answer": "G",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 34,
+      "localNumber": 9,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "It has not fixed one housing problem ____34____.",
+      "options": {
+        "A": "anywhere",
+        "B": "asserts",
+        "C": "constituent",
+        "D": "correlated",
+        "E": "determining",
+        "F": "devastating",
+        "G": "enacted",
+        "H": "entails",
+        "I": "exemption",
+        "J": "impose",
+        "K": "notified",
+        "L": "notwithstanding",
+        "M": "presume",
+        "N": "rehabilitation",
+        "O": "reproaching"
+      },
+      "answer": "A",
+      "answerText": "anywhere",
+      "locatingSentence": "It has not fixed one housing problem ____34____.",
+      "locatingSentenceIndex": 15,
+      "judgmentSentence": "It has not fixed one housing problem ____34____.",
+      "judgmentSentenceIndex": 15,
+      "explanation": "句子主干完整（It has not fixed one housing problem），空在句尾作状语，需副词；否定句 + anywhere = 「在任何地方都不」，承接上句 everywhere The rent control policy has failed everywhere it has been __(33)__ in this county. It has not fixed one housing problem __(34)__.——上句说政策「处处失败」，本句递进「它在任何地方都没能解决哪怕一个住房问题」。not…anywhere 是英语否定的标准搭配，与 everywhere 形成语义对仗，语气一气呵成。",
+      "wrongOptionNotes": {
+        "L": "notwithstanding 表让步「尽管如此」，与本句递进逻辑冲突。notwithstanding 作副词意为「尽管如此」（表让步转折），而本句与上句是递进强调（处处失败 → 一个问题都没解决），不是让步；且 notwithstanding 通常不单独置于句尾修饰否定陈述句，代入后逻辑和句法双不通。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-a/",
+        "answer": "A",
+        "raw": "A) anywhere"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/blank",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 35,
+      "localNumber": 10,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "It also does not distinguish between rich and poor when ____35____ who gets the benefits of rent control",
+      "options": {
+        "A": "anywhere",
+        "B": "asserts",
+        "C": "constituent",
+        "D": "correlated",
+        "E": "determining",
+        "F": "devastating",
+        "G": "enacted",
+        "H": "entails",
+        "I": "exemption",
+        "J": "impose",
+        "K": "notified",
+        "L": "notwithstanding",
+        "M": "presume",
+        "N": "rehabilitation",
+        "O": "reproaching"
+      },
+      "answer": "E",
+      "answerText": "determining",
+      "locatingSentence": "It also does not distinguish between rich and poor when ____35____ who gets the benefits of rent control,\" said Chester Baldwin with the Rental Housing Coalition.",
+      "locatingSentenceIndex": 16,
+      "judgmentSentence": "It also does not distinguish between rich and poor when ____35____ who gets the benefits of rent control,\" said Chester Baldwin with the Rental Housing Coalition.",
+      "judgmentSentenceIndex": 16,
+      "explanation": "when 引导的省略状语从句 when (it is) doing，需现在分词；determine who gets the benefits「决定谁受益」，与 distinguish 的批评逻辑一致 It also does not distinguish between rich and poor when __(35)__ who gets the benefits of rent control——批评者说该政策「在决定谁享受租金管控的好处时不区分贫富」。determine + 宾语从句（决定……）搭配自然，且与前文 it will punish small landlords and allow wealthy renters easy access to cheap housing 的批评（富人也能占便宜）完全同向。",
+      "wrongOptionNotes": {
+        "O": "reproach 意为「责备」，其对象是人且与 who gets… 从句不搭。reproach 的用法是 reproach sb (for sth)，宾语是被责备的人；「在责备谁获得好处时不区分贫富」语义拧巴——政策不会去「责备」受益人，批评的对象错位，逻辑不通。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-a/",
+        "answer": "E",
+        "raw": "E) determining"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/blank",
+        "answer": "E",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 36,
+      "localNumber": 11,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Pieter Levels created a chat system to satisfy the need of digital nomads for information tourists normally don't seek.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "D",
+      "answerText": "Paragraph D",
+      "locatingSentence": "Somewhere in his nomadic journey, Levels noticed that there was a growing need to create an online infrastructure for people like himself. That's when he created #nomads, a membership-based chat system which runs on the team communication platform known as Slack. The channel allows users to ask people in their current city the types of practical questions that a tourist would unlikely need to ask.",
+      "locatingSentenceIndex": 7,
+      "judgmentSentence": "Somewhere in his nomadic journey, Levels noticed that there was a growing need to create an online infrastructure for people like himself. That's when he created #nomads, a membership-based chat system which runs on the team communication platform known as Slack. The channel allows users to ask people in their current city the types of practical questions that a tourist would unlikely need to ask.",
+      "judgmentSentenceIndex": 7,
+      "explanation": "Pieter Levels / chat system / tourists 不问的信息；Pieter Levels created a chat system ↔ Levels... created #nomads, a membership-based chat system which runs on the team communication platform known as Slack 同义替换 + 具体化 to satisfy the need of digital nomads for information tourists normally don't seek ↔ there was a growing need to create an online infrastructure for people like himself... ask people... the types of practical questions that a tourist would unlikely need to ask 需求 + 信息需求具体化",
+      "wrongOptionNotes": {
+        "A": "A段：仅说远程办公的便利与挑战，未提聊天系统，属无中生有",
+        "B": "B段：描述普通游客行为，与Levels建系统无关，属答非所问",
+        "C": "该段也提到Pieter Levels，看似与题干人物相关，但全段只讲他如何选择工作地点，完全没有出现聊天系统或信息需求。",
+        "E": "该段解释了digital nomads是什么，也提到群体数量增长，但没有提到 Pieter Levels 创建聊天系统以满足信息需求。",
+        "F": "F段：对比游民与游客、居民的区别，未提创建聊天系统，属答非所问",
+        "G": "G段：讲Janet Brent的工作方式，与题干主体不符，属张冠李戴"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-b/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/match",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 37,
+      "localNumber": 12,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "It is said that digital nomads do not enjoy as much freedom as most people suppose.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "I",
+      "answerText": "Paragraph I",
+      "locatingSentence": "When you're a digital nomad, you don't actually have as much freedom as most people think you do. We have deadlines, we all have people relying on us and a mouth (or two) that needs to be fed.",
+      "locatingSentenceIndex": 30,
+      "judgmentSentence": "When you're a digital nomad, you don't actually have as much freedom as most people think you do. We have deadlines, we all have people relying on us and a mouth (or two) that needs to be fed.",
+      "judgmentSentenceIndex": 30,
+      "explanation": "freedom / most people suppose；digital nomads do not enjoy as much freedom as most people suppose ↔ you don't actually have as much freedom as most people think you do 同义替换 + 句式微调 It is said that ↔ A fellow nomad posted quite a funny but honest message on Twitter 观点归属",
+      "wrongOptionNotes": {
+        "A": "该段提到roaming the globe from café to café is not without its challenges，看似讲困难，但并未说'自由不如人们想象'，挑战与自由度是两个概念。",
+        "C": "C段：讲 Levels 按 Wi-Fi、物价等自由选地点，与\"自由受限\"相反，属答非所问",
+        "D": "D段：讲他创建 #nomads 聊天系统，话题不符，属答非所问",
+        "E": "E段：说能过这种生活的人数在增长，属偷换概念",
+        "F": "F段：比较游民与游客、居民的区别，未涉及自由多少，属张冠李戴",
+        "G": "G段：（残）讲 Brent 自选目的地，与题干无关，属无中生有",
+        "H": "该段讲nomad life... has its downsides，包括 Wi-Fi 和住宿选择，但核心不是'人们误以为很自由'，与题干语义不同。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-b/",
+        "answer": "I",
+        "raw": "I"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/match",
+        "answer": "I",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 38,
+      "localNumber": 13,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Different from tourists, digital nomads travel to foreign places with work to do.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "F",
+      "answerText": "Paragraph F",
+      "locatingSentence": "But unlike a tourist, they don't arrive in a foreign city without any responsibilities. Travel isn't necessarily required for them to do their jobs, but neither is staying in one place.",
+      "locatingSentenceIndex": 18,
+      "judgmentSentence": "But unlike a tourist, they don't arrive in a foreign city without any responsibilities. Travel isn't necessarily required for them to do their jobs, but neither is staying in one place.",
+      "judgmentSentenceIndex": 18,
+      "explanation": "Different from tourists / work to do；Different from tourists, digital nomads travel to foreign places with work to do ↔ unlike a tourist, they don't arrive in a foreign city without any responsibilities... do their jobs 双重否定转肯定 + 概括 digital nomads travel to foreign places ↔ they generally enter a country on a tourist visa... arrive in a foreign city 同义改写",
+      "wrongOptionNotes": {
+        "A": "A段：仅说远程办公地点多样，未与游客对比，属答非所问",
+        "B": "B段：只描述普通游客落地后的行为，张冠李戴",
+        "C": "C段：讲 Levels 选址因素，未提游客有无工作责任，无中生有",
+        "D": "D段：介绍其创建聊天系统，偷换概念",
+        "E": "该段说数字游民与城市的互动方式entirely different from a tourist，但讲的是 borderless/self-employed，未具体说明到达目的地时带有工作责任。",
+        "G": "该段提到It's completely different from vacationing，似乎与'不同于游客'有关，但强调的是沉浸城市生活、由成本驱动，未涉及'工作责任'。",
+        "M": "M段：原文未提供相关信息，均属无中生有"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-b/",
+        "answer": "F",
+        "raw": "F"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/match",
+        "answer": "F",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 39,
+      "localNumber": 14,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Digital nomads believe their lifestyle enables them to broaden their vision and do a better job.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "K",
+      "answerText": "Paragraph K",
+      "locatingSentence": "But nomads like Adams say that while they are aware of this privilege, they believe living this way elevates what they're able to offer, by giving them a broader perspective on what they're building, writing, or designing and expanding their world view.",
+      "locatingSentenceIndex": 38,
+      "judgmentSentence": "But nomads like Adams say that while they are aware of this privilege, they believe living this way elevates what they're able to offer, by giving them a broader perspective on what they're building, writing, or designing and expanding their world view.",
+      "judgmentSentenceIndex": 38,
+      "explanation": "broaden their vision / do a better job；their lifestyle enables them to broaden their vision ↔ living this way... giving them a broader perspective... and expanding their world view 同义短语替换 do a better job ↔ elevates what they're able to offer 概括上位",
+      "wrongOptionNotes": {
+        "A": "A段：仅引出远程办公话题，未提视野提升，属答非所问",
+        "C": "C段：只讲选址因素，未谈工作成果，无中生有",
+        "D": "D段：讲创建聊天系统，张冠李戴",
+        "E": "E段：描述群体特征与人数增长，与题干信念无关，答非所问",
+        "F": "F段：比较游牧者与游客、居民身份，偷换概念",
+        "G": "G段：讲个人旅行选择，未提能力提升，过度推理",
+        "L": "该段说旅行让人stay inspired、成为更 sensible 的人，但核心是'保持灵感、欣赏他人创意'，未说因此把工作做得更好。",
+        "M": "该段讲global awareness改变了 Levels 的公民观念和交友圈，但并未把这种意识与'把工作做得更好'联系起来。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-b/",
+        "answer": "K",
+        "raw": "K"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/match",
+        "answer": "K",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 40,
+      "localNumber": 15,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "The first thing a typical traveller possibly does after arriving at a city is search for information online about its popular tourist attractions.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "B",
+      "answerText": "Paragraph B",
+      "locatingSentence": "When the average traveller lands in a city like Bangkok, Berlin, or Buenos Aires, their first step might be to drop their bags at their hotel and to log on to TripAdvisor to find out the hours of a popular tourist attraction or the best rooftop bar for happy hour.",
+      "locatingSentenceIndex": 3,
+      "judgmentSentence": "When the average traveller lands in a city like Bangkok, Berlin, or Buenos Aires, their first step might be to drop their bags at their hotel and to log on to TripAdvisor to find out the hours of a popular tourist attraction or the best rooftop bar for happy hour.",
+      "judgmentSentenceIndex": 3,
+      "explanation": "typical traveller / first thing / popular tourist attractions；The first thing a typical traveller possibly does after arriving at a city ↔ When the average traveller lands in a city... their first step might be to drop their bags at their hotel and to log on to TripAdvisor 同义替换 + 具体化 search for information online about its popular tourist attractions ↔ log on to TripAdvisor to find out the hours of a popular tourist attraction 具体平台替换概括说法",
+      "wrongOptionNotes": {
+        "A": "A段：仅说远程办公者可在各地工作，未提普通旅行者抵达后的第一步，属答非所问",
+        "C": "该段开头But people like Pieter Levels are not your average traveller包含'average traveller'这一锚点词，但讲的是数字游民不是普通旅行者，与题干所述普通旅行者行为无关。",
+        "D": "D段：说创建聊天系统供人询问实用问题，并非旅行者查景点信息，属偷换概念",
+        "E": "E段：介绍数字游民群体特征及人数增长，未涉及抵达后首先做什么，属无中生有",
+        "F": "F段：对比游民与游客、居民的区别，未提上网查信息这一行为，属答非所问",
+        "G": "G段：讲Brent的旅行由自己决定，与题干无关，属张冠李戴"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-b/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/match",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 41,
+      "localNumber": 16,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "One digital nomad thinks their life in foreign cities has its disadvantages.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "H",
+      "answerText": "Paragraph H",
+      "locatingSentence": "Though Adams frequently posts pictures on Instagram of his enviable cooking adventures from Seoul to Bangkok, he says nomad life in foreign cities has its downsides, including finding adequate Wi-Fi for the bandwidth-hungry work his livelihood depends on.",
+      "locatingSentenceIndex": 27,
+      "judgmentSentence": "Though Adams frequently posts pictures on Instagram of his enviable cooking adventures from Seoul to Bangkok, he says nomad life in foreign cities has its downsides, including finding adequate Wi-Fi for the bandwidth-hungry work his livelihood depends on.",
+      "judgmentSentenceIndex": 27,
+      "explanation": "disadvantages / foreign cities；One digital nomad thinks their life in foreign cities has its disadvantages ↔ he says nomad life in foreign cities has its downsides 同义词替换 their life in foreign cities ↔ nomad life in foreign cities 原样复现",
+      "wrongOptionNotes": {
+        "A": "该段提到roaming the globe from café to café is not without its challenges，但这是对数字游民整体的泛述，没有具体讲'外国城市生活'的 downside。",
+        "B": "B段：讲普通游客落地后的做法，与题干无关，属答非所问",
+        "C": "C段：介绍Levels按Wi-Fi速度等选地点，未提缺点，属无中生有",
+        "D": "D段：说Levels创建聊天系统，与缺点无关，属答非所问",
+        "E": "E段：描述该群体规模扩大，未提个人对缺点的看法，属无中生有",
+        "F": "F段：比较游民与游客、居民的区别，属答非所问",
+        "G": "G段：讲Brent自选目的地，未提缺点，属无中生有",
+        "I": "该段说数字游民生活not without its challenges，也提到 deadline、责任，但重点不是'外国城市生活'的弊端，而是自由与责任的反差。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-b/",
+        "answer": "H",
+        "raw": "H"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/match",
+        "answer": "H",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 42,
+      "localNumber": 17,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Travelling around helps to keep digital nomads inspired.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "L",
+      "answerText": "Paragraph L",
+      "locatingSentence": "\"Being able to travel and get around makes it easy to stay inspired,\" he added. \"I truly believe that it makes me a more sensible human being, as I tend to see and appreciate the creative solutions people come up with in other parts of the world, even though many tend to have far more constraints than we have at home.\"",
+      "locatingSentenceIndex": 39,
+      "judgmentSentence": "\"Being able to travel and get around makes it easy to stay inspired,\" he added. \"I truly believe that it makes me a more sensible human being, as I tend to see and appreciate the creative solutions people come up with in other parts of the world, even though many tend to have far more constraints than we have at home.\"",
+      "judgmentSentenceIndex": 39,
+      "explanation": "Travelling around / inspired；Travelling around helps to keep digital nomads inspired ↔ Being able to travel and get around makes it easy to stay inspired 同义改写 + 具体化",
+      "wrongOptionNotes": {
+        "A": "A段：仅提及远程办公地点与挑战，未涉及灵感话题，属无中生有",
+        "B": "B段：描述普通游客落地后的行为，与数字游民灵感无关，属答非所问",
+        "C": "C段：介绍Levels选择居住地的因素，未提及旅行与灵感的关系，属无中生有",
+        "D": "D段：讲述创建#nomads聊天系统的缘由，未涉及灵感保持，属答非所问",
+        "E": "E段：定义数字游民群体特征及其增长原因，未提及旅行对灵感的作用，属过度推理",
+        "F": "F段：对比数字游民与游客、居民的区别，未涉及灵感话题，属答非所问",
+        "G": "G段：讲述Janet Brent的工作性质，原文残缺且未涉及旅行与灵感，属无中生有",
+        "K": "该段讲旅行带来broader perspective和expanding their world view，是工作产出层面，与题干'保持灵感'不同。",
+        "M": "该段讲旅行带来global awareness并改变交友圈，但未提到'保持灵感'。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-b/",
+        "answer": "L",
+        "raw": "L"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/match",
+        "answer": "L",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 43,
+      "localNumber": 18,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "The number of self-employed remote workers living a digital nomad's life is fast increasing.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "E",
+      "answerText": "Paragraph E",
+      "locatingSentence": "A relatively new phenomenon, there are no hard statistics on the prevalence of digital nomads or location independent workers. But thanks to the growing prevalence of freelance(自由职业的) livelihoods, a global sharing economy and numerous digital tools, the number of people who are able to live this life is growing quickly.",
+      "locatingSentenceIndex": 12,
+      "judgmentSentence": "A relatively new phenomenon, there are no hard statistics on the prevalence of digital nomads or location independent workers. But thanks to the growing prevalence of freelance(自由职业的) livelihoods, a global sharing economy and numerous digital tools, the number of people who are able to live this life is growing quickly.",
+      "judgmentSentenceIndex": 12,
+      "explanation": "self-employed remote workers / fast increasing；The number of self-employed remote workers living a digital nomad's life is fast increasing ↔ the number of people who are able to live this life is growing quickly 同义替换 + 概括 self-employed remote workers ↔ mostly self-employed remote workers 原样复现",
+      "wrongOptionNotes": {
+        "A": "该段提到the growing prevalence of remote-based work，看似与题干相关，但这是背景，未说数字游民人数快速增长。",
+        "C": "C段：介绍Levels个人旅居经历，属张冠李戴",
+        "D": "D段：讲他创建#nomads交流平台，与人数变化无关，属无中生有",
+        "F": "该段继续描述数字游民与游客/居民的区别，提到they don't work for a large multinational company，但未涉及人数增长。",
+        "G": "G段：讲Brent的工作方式，未涉数量趋势，属过度推理"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-b/",
+        "answer": "E",
+        "raw": "E"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/match",
+        "answer": "E",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 44,
+      "localNumber": 19,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Pieter Levels says his life as a nomad has transformed not only his idea of citizenship, but his choice of companions.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "M",
+      "answerText": "Paragraph M",
+      "locatingSentence": "Levels says that the nomad life has not only changed his notions of citizenship, but the people he chooses to spend time with as well. \"Saying you're a 'citizen of the world' is a super cliché, right? But it's becoming quite true,\" Levels said.",
+      "locatingSentenceIndex": 43,
+      "judgmentSentence": "Levels says that the nomad life has not only changed his notions of citizenship, but the people he chooses to spend time with as well. \"Saying you're a 'citizen of the world' is a super cliché, right? But it's becoming quite true,\" Levels said.",
+      "judgmentSentenceIndex": 43,
+      "explanation": "Pieter Levels / citizenship / choice of companions；his life as a nomad has transformed not only his idea of citizenship ↔ the nomad life has not only changed his notions of citizenship 同义替换 but his choice of companions ↔ but the people he chooses to spend time with as well 概括上位",
+      "wrongOptionNotes": {
+        "A": "该段提到\"citizens of the world\"这一说法，但未说 Levels 的公民观念因此改变。",
+        "C": "C段：讲Levels按Wi-Fi、物价等选择城市，偷换概念为生活方式而非观念转变",
+        "D": "D段：说他创建#nomads平台，答非所问",
+        "E": "该段说数字游民borderless，看似与'世界公民'相关，但未涉及 Levels 个人对交友选择的变化。",
+        "F": "F段：比较游民与游客、居民差异，过度推理",
+        "G": "G段：讲Janet Brent的工作选择，张冠李戴"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-b/",
+        "answer": "M",
+        "raw": "M"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/match",
+        "answer": "M",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 45,
+      "localNumber": 20,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Interactions with local people and institutions provide nomads with far more cultural information than a visit to the national museum.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M"
+      },
+      "answer": "J",
+      "answerText": "Paragraph J",
+      "locatingSentence": "But these challenges can often provide an opportunity for nomads to see a side of a city they may not have if they were staying in a luxury hotel for a long weekend. However inconvenient, a trip to a local doctor, immigration office or laundry—or a conflict with a local Airbnb host (the accommodation style of choice for most nomads)—can be far more culturally instructive than a trip to the national museum.",
+      "locatingSentenceIndex": 33,
+      "judgmentSentence": "But these challenges can often provide an opportunity for nomads to see a side of a city they may not have if they were staying in a luxury hotel for a long weekend. However inconvenient, a trip to a local doctor, immigration office or laundry—or a conflict with a local Airbnb host (the accommodation style of choice for most nomads)—can be far more culturally instructive than a trip to the national museum.",
+      "judgmentSentenceIndex": 33,
+      "explanation": "local people and institutions / national museum / cultural information；Interactions with local people and institutions provide nomads with far more cultural information than a visit to the national museum ↔ a trip to a local doctor, immigration office or laundry—or a conflict with a local Airbnb host... can be far more culturally instructive than a trip to the national museum 概括上位 + 比较结构 Interactions with local people and institutions ↔ a trip to a local doctor, immigration office or laundry—or a conflict with a local Airbnb host 具体化 ↔ 概括",
+      "wrongOptionNotes": {
+        "A": "A段：仅说远程办公普及及挑战，未提文化收获，属无中生有",
+        "B": "B段：对比普通游客与Levels的选址标准，未涉及与当地人机构互动，属答非所问",
+        "C": "C段：对比普通游客与Levels的选址标准，未涉及与当地人机构互动，属答非所问",
+        "D": "D段：讲创立聊天系统，E段定义数字游民并谈人数增长，F段辨析游民、游客与居民身份，均偏离文化信息比较，属张冠李戴",
+        "G": "该段说sink into the city life and get your feet wet in the communities，看似与本地互动有关，但未与'国家博物馆'作比较，也未说这些互动'更有文化教益'。",
+        "I": "该段提到数字游民生活not without its challenges，但讲的是 deadlines 和责任，不是挑战带来的文化学习机会。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-b/",
+        "answer": "J",
+        "raw": "J"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/match",
+        "answer": "J",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 46,
+      "localNumber": 21,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What does the author believe regarding social media?",
+      "options": {
+        "A": "To stop children using it is unrealistic and inadvisable.",
+        "B": "It helps both adults and children to organise their lives.",
+        "C": "It poses problems to both parents and children.",
+        "D": "A world without it is really hard to imagine."
+      },
+      "answer": "A",
+      "answerText": "To stop children using it is unrealistic and inadvisable.",
+      "locatingSentence": "While younger children should not be on platforms where 13 is the minimum age, it is neither practical nor desirable to imagine a world in which teenagers are prevented from accessing the platforms and messaging systems that the adults around them use to organise their lives.",
+      "locatingSentenceIndex": 3,
+      "judgmentSentence": "teenagers are prevented from accessing the platforms",
+      "judgmentSentenceIndex": 3,
+      "explanation": "题干 What does the author believe regarding social media? 问的是作者对一个明确话题的具体判断，有确定对象可回文查找，属于观点类细节题。；Q46 是 What 引导的简单疑问句，regarding social media 是介词短语限定话题范围，无否定、无比较、无长修饰，结构平铺直叙，无陷阱。；预判'禁止孩子使用不现实也不明智'与 To stop children using it is unrealistic and inadvisable. 的行为、评价两层完全对应，锁定 A。",
+      "wrongOptionNotes": {
+        "B": "偷换概念。原文只说平台是 the adults around them use to organise their lives——用来安排生活的是成年人，并未说社交媒体帮助儿童安排生活；It helps both adults and children to organise their lives. 把用途主体扩大成'成年人和儿童双方'。",
+        "C": "偷换概念。原文是 Children's use of social media is a problem.——'儿童使用社交媒体是个问题'，问题的承载者是儿童的使用行为；It poses problems to both parents and children. 改写成'给父母和孩子双方都带来问题'，parents 一方原文从未提及。",
+        "D": "偷换概念。原文 it is neither practical nor desirable to imagine a world 是评价'这种世界不现实也不可取'，不是说这个世界难以想象；A world without it is really hard to imagine. 把价值判断偷换成认知难度判断，且暗含'没有它的世界无法想象'，与作者'年幼儿童本就不该用'的前提相悖。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-c/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/reading-1",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 47,
+      "localNumber": 22,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What do we learn from the passage about British teenage girls?",
+      "options": {
+        "A": "The more frequently they interact on social media, the more they experience harassment.",
+        "B": "The more time they spend on social media, the more likely they suffer from depression.",
+        "C": "Most of them are engaged on social media for at least three hours a day.",
+        "D": "They spend half as many hours on social media as British teenage boys."
+      },
+      "answer": "B",
+      "answerText": "The more time they spend on social media, the more likely they suffer from depression.",
+      "locatingSentence": "The finding that the alarmingly high rate of depression in British teenage girls is closely correlated to time spent on social media is extremely concerning.",
+      "locatingSentenceIndex": 5,
+      "judgmentSentence": "the alarmingly high rate of depression in British teenage girls",
+      "judgmentSentenceIndex": 5,
+      "explanation": "What do we learn from the passage about British teenage girls? 是典型的文中事实提问，要求找出关于该群体的哪个说法与原文相符。；Q47 主干 What do we learn，from the passage 与 about British teenage girls 两个介词短语分别限定来源与对象，无语法陷阱；注意四个备选都是 the more...the more 或数量比较的说法，真正的难点在选项侧的比较关系。；预判'时间越多越可能抑郁'与 The more time they spend on social media, the more likely they suffer from depression. 完全同向同义；其余三项都在数据的主语或比例上动了手脚，锁定 B。",
+      "wrongOptionNotes": {
+        "A": "过度推断。原文只说 More than a third of depressed girls have experienced online harassment.——抑郁女孩中超过三分之一遭遇过网络骚扰，这是一个静态比例；The more frequently they interact on social media, the more they experience harassment. 把它升级成'互动越频繁骚扰越多'的递增关系，原文没有任何依据。",
+        "C": "偷换概念。原文是 two in five girls are on social media for at least three hours a day——五分之二（40%）是少数；Most of them are engaged on social media for at least three hours a day. 用 Most（大多数，>50%）替换，数量范围被明显夸大。",
+        "D": "与原文相反。原文 with half as many boys engaged to the same extent 说的是：达到同等使用强度的男生人数是女生的一半；They spend half as many hours on social media as British teenage boys. 反说成'女生花的时间是男生的一半'，比较的主体与方向全部颠倒。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-c/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/reading-1",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 48,
+      "localNumber": 23,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What is the author's view on the research finding about British teenage girls?",
+      "options": {
+        "A": "Its implications about online abuse are obvious.",
+        "B": "Its key message calls for immediate attention.",
+        "C": "Its importance should not be undervalued.",
+        "D": "Its uncertainty should not go unnoticed."
+      },
+      "answer": "C",
+      "answerText": "Its importance should not be undervalued.",
+      "locatingSentence": "Although the research does not prove that social media causes depression, the importance of the finding that there is a connection should not be underestimated.",
+      "locatingSentenceIndex": 9,
+      "judgmentSentence": "the importance of the finding that there is a connection should not be underestimated",
+      "judgmentSentenceIndex": 9,
+      "explanation": "What is the author's view on the research finding about British teenage girls? 问的是对一个明确对象（研究发现）的看法，该对象在文中有确定位置，属于观点类细节题而非全文态度题。；Q48 主干 What is the author's view，on the research finding 限定评价对象，about British teenage girls 进一步限定是哪一项发现。两层介词短语嵌套，读题时注意评价对象是 finding 而不是 girls 本身。；预判'重要性不应被低估'与 Its importance should not be undervalued. 仅一词之差（underestimated→undervalued），是本卷最直白的一组同义替换，锁定 C。",
+      "wrongOptionNotes": {
+        "A": "无中生有。原文说 Schools have done important work in communicating key messages about the risks of online abuse.——传达网络虐待风险是学校的已有工作；Its implications about online abuse are obvious. 声称该发现对网络虐待的'启示显而易见'，obvious 在原文无任何对应，且与后文 many professionals as well as parents are confused and uncertain 的'困惑不确定'相抵触。",
+        "B": "过度推断。作者的评价止步于'重要性不应被低估'；Its key message calls for immediate attention. 进一步主张'需要立即关注/行动'，immediate 这层紧迫性是选项自行加码——第二段的 is extremely concerning 虽令人担忧，但也不等于'要求立即处置'。",
+        "D": "与原文相反。Its uncertainty should not go unnoticed. 揪住'不确定性'不放，但这正是 Although 从句 the research does not prove that social media causes depression 里作者主动让步、并用主句压过去的内容；作者强调的是重要性，不是提醒人们注意不确定性，选项与作者着力的方向相反。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-c/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/reading-1",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 49,
+      "localNumber": 24,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What do experts think of health secretary Matt Hancock's idea?",
+      "options": {
+        "A": "Its implementation requires prompt action.",
+        "B": "It is a welcome initiative but is long overdue.",
+        "C": "Its success depends on how it is implemented.",
+        "D": "It is too simplistic to produce the desired effect."
+      },
+      "answer": "D",
+      "answerText": "It is too simplistic to produce the desired effect.",
+      "locatingSentence": "This idea has the virtue of simplicity, though some experts question its effects and call for a greater degree of differentiation, arguing that time online by itself is not a bad thing and it all depends on what you are doing.",
+      "locatingSentenceIndex": 13,
+      "judgmentSentence": "some experts question its effects",
+      "judgmentSentenceIndex": 13,
+      "explanation": "What do experts think of health secretary Matt Hancock's idea? 主体（experts）与对象（Hancock's idea）都明确可定位，是观点类细节题；只是正确项需要把原文两处评价整合后认出，比对要求更高。；Q49 主干 What do experts think，of health secretary Matt Hancock's idea 限定对象；health secretary 是 Matt Hancock 的同位语官衔，'s idea 表明考的是专家对其提议的评价，不是对 Hancock 本人的评价。；预判'太简单、难奏效'正是 It is too simplistic to produce the desired effect. 的字面意思，且每一半都能在定位句找到出处（simplicity / question its effects），锁定 D。",
+      "wrongOptionNotes": {
+        "A": "无中生有。Its implementation requires prompt action. 称实施需要迅速行动，但专家对效果的质疑与'快慢'无关，prompt action 在原文没有任何对应表述，属于凭空添加的主张。",
+        "B": "张冠李戴。It is a welcome initiative but is long overdue. 里，welcome 出自作者对两项举措的总评 Both initiatives are welcome.，long overdue 出自作者对监管巨头滞后的批评 Statutory regulation of the digital media giants is long overdue.——两句都是作者的声音，且 overdue 说的还不是这个想法本身；题干问的是专家。",
+        "C": "偷换概念。原文专家说 it all depends on what you are doing——效果取决于你在网上做什么（内容），Its success depends on how it is implemented. 偷换成'取决于如何实施'；depends on 句型原样照搬，宾语却被整个换掉。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-c/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/reading-1",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 50,
+      "localNumber": 25,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "Besides social media companies, what factors contribute to young people's psychological health problems?",
+      "options": {
+        "A": "Poorly financed schools and health services.",
+        "B": "Politicians' eagerness to divert public attention.",
+        "C": "Bad statutory regulation of digital media giants.",
+        "D": "Their parents' educational background and life."
+      },
+      "answer": "A",
+      "answerText": "Poorly financed schools and health services.",
+      "locatingSentence": "Of course, social media companies are not the source of all our ills, and can offer a too-easy target for politicians keen to divert attention from inadequately resourced schools and health services.",
+      "locatingSentenceIndex": 19,
+      "judgmentSentence": "inadequately resourced schools and health services",
+      "judgmentSentenceIndex": 19,
+      "explanation": "Besides social media companies, what factors contribute to young people's psychological health problems? 问文中列举了哪些其他成因，有明确的列举句可查，属细节题。；Q50 主干 what factors contribute to young people's psychological health problems，句首 Besides social media companies 是介词短语作排除限定。contribute to 表示'促成'，问的是成因；Besides 是全题题眼，决定答案不能落在社交媒体公司头上。；预判候选'投入不足的学校与医疗服务'与 Poorly financed schools and health services. 仅修饰语有别，主体名词逐字相同，且它确属'社交媒体公司以外'的因素，锁定 A。",
+      "wrongOptionNotes": {
+        "B": "答非所问。Politicians' eagerness to divert public attention. 取自 politicians keen to divert attention，但政客转移视线是对问题的掩盖手段，不是导致年轻人心理问题的成因；题干问的是 contribute to 心理问题的因素，此项答非所问。",
+        "C": "答非所问。Bad statutory regulation of digital media giants. 借自 P4 Statutory regulation of the digital media giants is long overdue.——监管缺位针对的正是数字媒体巨头本身，属于'社交媒体公司'这一条线，而题干用 Besides social media companies 明确把这条线排除在外；且 P5 列举的其他原因里也根本没有它。",
+        "D": "偷换概念。原文的另一成因是 increasing pressure to succeed in education and in life more broadly——年轻人自己在教育和人生上的成功压力；Their parents' educational background and life. 把 education and life 的原词留下，却硬是安上 parents' 这个原文没有的主体，把'自身压力'偷换成'父母背景'。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-c/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/reading-1",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 51,
+      "localNumber": 26,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What do we learn about the G-20's agreement on curbing the use of tax havens?",
+      "options": {
+        "A": "It has aggravated the problem in non-G-20 countries.",
+        "B": "It has taken a toll on countries such as Cayman Islands.",
+        "C": "It has failed to achieve the expected outcome.",
+        "D": "It has failed to result in any long-term plan."
+      },
+      "answer": "C",
+      "answerText": "It has failed to achieve the expected outcome.",
+      "locatingSentence": "But, instead of reining in the use of tax havens—countries such as the Bahamas and Cayman Islands with very low or no effective tax rates—the problem has only gotten worse.",
+      "locatingSentenceIndex": 3,
+      "judgmentSentence": "agreed to crack down on multinational corporations' abusive use of tax havens. This resulted in a plan that aimed to curb practices",
+      "judgmentSentenceIndex": 1,
+      "explanation": "What do we learn about the G-20's agreement...? 询问关于该协议的事实信息，没有 infer/suggest/imply 等推断标志。；What do we learn about the G-20's agreement on curbing the use of tax havens? 为主谓宾结构，介词 on 后接动名词短语作后置修饰，整体无否定、比较等陷阱，平铺直叙。；It has failed to achieve the expected outcome. 准确概括了 计划旨在遏制 与 问题反而恶化 之间的转折关系。",
+      "wrongOptionNotes": {
+        "A": "无中生有。原文只说 the problem has only gotten worse，未限定问题恶化的地理范围；选项凭空添加 non-G-20 countries。",
+        "B": "偷换概念。原文 countries such as the Bahamas and Cayman Islands 是 tax havens 的举例，选项却把它们说成协议的受害者。",
+        "D": "与原文相反。原文 This resulted in a plan 明确说明协议产生了计划，选项却说 failed to result in any long-term plan。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-c-2/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/reading-2",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 52,
+      "localNumber": 27,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What mainly accounted for the large increase in the world's biggest multinational corporations' shift of profits to tax havens?",
+      "options": {
+        "A": "Fluctuating tax rates globally.",
+        "B": "Lenient policies of the U.S.",
+        "C": "Heavy taxes imposed on them.",
+        "D": "Rapid growth of their business."
+      },
+      "answer": "B",
+      "answerText": "Lenient policies of the U.S.",
+      "locatingSentence": "The main reasons for the large increase were the growth of the tax avoidance industry in the 1980s and U.S. policies that made it easier to shift profits from high-tax countries to tax havens.",
+      "locatingSentenceIndex": 8,
+      "judgmentSentence": "U.S. policies that made it easier to shift profits from high-tax countries to tax havens",
+      "judgmentSentenceIndex": 8,
+      "explanation": "What mainly accounted for...? 直接询问导致某现象的主要原因，属于因果型细节题。；What mainly accounted for the large increase in the world's biggest multinational corporations' shift of profits to tax havens? 中，mainly accounted for 是因果谓语，in... 是 the large increase 的后置定语，整体问的是利润转移大幅增长的主因。；Lenient policies of the U.S. 是 U.S. policies that made it easier to shift profits... 的同义概括。",
+      "wrongOptionNotes": {
+        "A": "无中生有。原文只提到全球有效企业税率从 23% 降至 17%，这是单向下降而非 fluctuating（波动），更非利润转移激增的主因。",
+        "C": "偷换概念。原文 high-tax countries 指税率较高的国家，选项却偷换为 Heavy taxes imposed on them（对企业征收重税），将国家属性错误地套到企业上。",
+        "D": "偷换概念。原文 growth 的主语是 the tax avoidance industry，选项却改成 their business（跨国企业业务），主体被替换。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-c-2/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/reading-2",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 53,
+      "localNumber": 28,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What have policymakers been doing to prevent government tax loss?",
+      "options": {
+        "A": "Reducing corporate taxes step by step.",
+        "B": "Scrapping consumption taxes gradually.",
+        "C": "Making joint efforts to levy corporate taxes.",
+        "D": "Adjusting global effective corporate tax rates."
+      },
+      "answer": "A",
+      "answerText": "Reducing corporate taxes step by step.",
+      "locatingSentence": "So far, the world as a whole has been trying to solve this problem by cutting or scrapping corporate taxes in a very gradual way.",
+      "locatingSentenceIndex": 13,
+      "judgmentSentence": "cutting or scrapping corporate taxes in a very gradual way",
+      "judgmentSentenceIndex": 13,
+      "explanation": "What have policymakers been doing...? 询问主体已采取的行动，属于事实型细节题。；What have policymakers been doing to prevent government tax loss? 为现在完成进行时，强调动作从过去持续到现在，to prevent... 表目的，句法较平实。；Reducing corporate taxes step by step. 是 cutting or scrapping corporate taxes in a very gradual way 的简洁同义改写。",
+      "wrongOptionNotes": {
+        "B": "与原文相反。原文 governments have relied more heavily on consumption taxes 说明政府更依赖消费税，而非取消消费税。",
+        "C": "偷换概念。原文说 cutting or scrapping corporate taxes（削减或取消企业所得税），选项却说 making joint efforts to levy corporate taxes（联合征收企业所得税），方向相反且添加 joint efforts 这一未提及信息。",
+        "D": "以偏概全。原文 the global effective corporate tax rate has fallen from 23% to 17% 是削减企业所得税后的结果，选项却把它说成政策制定者'正在做的事'本身。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-c-2/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/reading-2",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 54,
+      "localNumber": 29,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What does the author say would bring tax havens to an end?",
+      "options": {
+        "A": "The alignment of corporate taxes with consumption taxes.",
+        "B": "The implementation of generous tax rates in all countries.",
+        "C": "The agreement on the root cause of global profit-shifting.",
+        "D": "The imposition of a global minimum corporate tax rate."
+      },
+      "answer": "D",
+      "answerText": "The imposition of a global minimum corporate tax rate.",
+      "locatingSentence": "If countries could agree on a global minimum corporate tax rate of, say, 20%, the problem of profit-shifting would largely disappear, as tax havens would simply cease to exist.",
+      "locatingSentenceIndex": 17,
+      "judgmentSentence": "the problem of profit-shifting would largely disappear, as tax havens would simply cease to exist",
+      "judgmentSentenceIndex": 17,
+      "explanation": "What does the author say would bring tax havens to an end? 直接询问作者提出的条件与结果，没有 infer/suggest 等推断标志。；What does the author say would bring tax havens to an end? 中，What 引导宾语从句，would bring... to an end 是固定短语表'使...终结'，整体询问作者提出的充分条件。；The imposition of a global minimum corporate tax rate. 对应 agree on a global minimum corporate tax rate，是使避税天堂消失的条件。",
+      "wrongOptionNotes": {
+        "A": "无中生有。原文 P6 提到企业所得税与消费税并存，但从未说二者需要 alignment（协调一致）来终结避税天堂。",
+        "B": "与原文相反。原文 the root cause of profit-shifting is the incentives involved, such as generous or lenient corporate tax rates in other countries 指出慷慨/宽松税率是问题根源，而非解决方案。",
+        "C": "偷换概念。原文说要 agree on a global minimum corporate tax rate，选项偷换为 agree on the root cause of global profit-shifting，对象完全不同。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-c-2/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/reading-2",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 55,
+      "localNumber": 30,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What could be expected of the global problem of profit-shifting in the near future?",
+      "options": {
+        "A": "It would be solved with more countries cutting tax rates.",
+        "B": "It would end with governments' awareness of its severity.",
+        "C": "It would cease to exist with worldwide corporate support.",
+        "D": "It would continue because of noncooperation from the U.S."
+      },
+      "answer": "D",
+      "answerText": "It would continue because of noncooperation from the U.S.",
+      "locatingSentence": "This type of mechanism is exactly what more than 130 countries signed onto in 2021, with implementation of a 15% minimum tax set to begin soon in the EU, U.K., Japan, Indonesia and many other countries. The U.S. has notably not been able to pass this legislation.",
+      "locatingSentenceIndex": 18,
+      "judgmentSentence": "implementing this type of tax reform is necessary in reversing the shift of ever-greater amounts of corporate profits to tax havens",
+      "judgmentSentenceIndex": 20,
+      "explanation": "What could be expected of... in the near future? 要求根据文中当前事实推断未来趋势，含有 could / expected / near future 等推断与未来指向词。；What could be expected of the global problem of profit-shifting in the near future? 中，could be expected of 表示'对...可以预期什么'，in the near future 限定时间范围，整体为推断语气。；It would continue because of noncooperation from the U.S. 从 美国未通过立法 与 改革对扭转趋势必要 推得，未跨步。",
+      "wrongOptionNotes": {
+        "A": "与原文相反。原文 P6-P7 指出削减企业所得税是过去做法且未解决问题，作者主张的是全球最低税率而非继续减税。",
+        "B": "无中生有。原文未提及 governments' awareness of its severity（各国政府对其严重性的认识）会终结该问题。",
+        "C": "无中生有。原文讨论的是各国政府的政策行动，未提及 worldwide corporate support（全球企业支持）会终结利润转移。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2026-06-1/part3-section-c-2/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 145,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/145/reading-2",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 145,
+        "similarity": 0.995,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.986,
+          "C1": 1.0,
+          "C2": 1.0
+        },
+        "minimumSectionSimilarity": 0.986,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    }
+  ],
+  "summary": {
+    "questionCount": 30,
+    "verifiedCount": 30,
+    "unverifiedCount": 0,
+    "rawScore": 248.5
+  }
+}

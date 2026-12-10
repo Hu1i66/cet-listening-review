@@ -5,6 +5,7 @@ const audio = $('audio');
 let papers = [], paper, current, clip = null, loadVersion = 0, transcriptOpen = false, transcriptState = null, activeTranscriptLine = -1, activeTranscriptWord = -1;
 let transcriptFrame = null, numberFocusSync = 0;
 let hls = null;
+const prefetchedPapers = new Set();
 const saved = (() => { try { return JSON.parse(localStorage.getItem('cet-listening-progress')) || {}; } catch { return {}; } })();
 const sections = {
   4: [['短篇新闻', 1, 7], ['长对话', 8, 15], ['听力篇章', 16, 25]],
@@ -14,12 +15,15 @@ const levelNames = {4: '四级', 6: '六级'};
 const paperLevel = item => item.level ?? (item.id === 'demo' ? 0 : 6);
 const paperSections = () => sections[paperLevel(paper)] ?? sections[6];
 const progressByLevel = {...saved.byLevel};
-const dataVersion = '20261210-6';
-const sourceVersion = '20261210-5';
-const onlineTextReady = import(`./online-text.js?v=${dataVersion}`).then(
-  module => ({module}),
-  error => ({error}),
-);
+const dataVersion = '20261210-8';
+let onlineTextReady = null;
+function getOnlineText() {
+  onlineTextReady ??= import(`./online-text.js?v=${dataVersion}`).then(
+    module => ({module}),
+    error => ({error}),
+  );
+  return onlineTextReady;
+}
 const format = (seconds) => `${Math.floor(Math.max(0, seconds) / 60)}:${String(Math.floor(Math.max(0, seconds) % 60)).padStart(2, '0')}`;
 const node = (tag, text, className) => { const el = document.createElement(tag); el.textContent = text; if (className) el.className = className; return el; };
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -179,7 +183,7 @@ function renderTranscript() {
     for (const match of sentence.text.matchAll(wordPattern)) {
       if (match.index > cursor) line.append(document.createTextNode(sentence.text.slice(cursor, match.index)));
       const className = marks.evidenceLines.has(sentenceIndex)
-        ? highlightedWordClass(englishWordKey(match[0]), 'source')
+        ? highlightedWordClass(englishWordKey(match[0]), 'source', null, sentenceIndex)
         : '';
       const word = node('span', match[0], `transcript-word${className ? ` ${className}` : ''}`);
       word.dataset.word = wordIndex++;
@@ -283,20 +287,33 @@ function review() { if (!current?.review) return; message(''); setClip(...curren
 function normaliseEnglish(text) {
   return text.toLocaleLowerCase().replaceAll('’', "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 }
-const WORD_PATTERN = /[A-Za-z]+(?:['’][A-Za-z]+)?|\d+(?:st|nd|rd|th)?/g;
+const WORD_PATTERN = /[A-Za-z]+(?:['’][A-Za-z]+)?|\d+(?:,\d{3})*(?:st|nd|rd|th)?/g;
 const WORD_STOPWORDS = new Set([
   'a', 'about', 'after', 'all', 'also', 'an', 'and', 'any', 'are', 'as', 'at', 'be', 'been', 'before',
   'being', 'both', 'but', 'by', 'can', 'could', 'did', 'do', 'does', 'during', 'each', 'every', 'for',
-  'from', 'had', 'has', 'have', 'he', 'her', 'here', 'his', 'how', 'i', 'if', 'in', 'into', 'is', 'it',
+  'from', 'had', 'has', 'have', 'he', 'her', 'here', 'herself', 'himself', 'his', 'how', 'i', 'if',
+  'in', 'into', 'is', 'it', 'itself',
   'its', 'just', 'may', 'more', 'most', 'not', 'of', 'on', 'only', 'or', 'other', 'our', 'she', 'should',
-  'so', 'some', 'such', 'than', 'that', 'the', 'their', 'them', 'then', 'there', 'they', 'this', 'those',
+  'so', 'some', 'such', 'than', 'that', 'the', 'their', 'them', 'themselves', 'then', 'there', 'they',
+  'this', 'those',
   'to', 'very', 'was', 'we', 'were', 'what', 'when', 'where', 'which', 'who', 'why', 'will', 'with',
   'would', 'you', 'your',
+]);
+const HIGHLIGHT_META_WORDS = new Set([
+  'answer', 'conversation', 'dialogue', 'example', 'man', 'passage', 'people', 'person', 'question',
+  'speaker', 'speakers', 'woman', 'women', 'men', 'someone', 'somebody', 'anyone', 'everyone',
+  'something', 'anything', 'everything', 'thing', 'things', 'here', 'there',
+]);
+const HIGHLIGHT_TIME_WORDS = new Set([
+  'today', 'tomorrow', 'yesterday', 'last', 'next',
+  'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday',
+  'january', 'february', 'march', 'april', 'may', 'june', 'july', 'august',
+  'september', 'october', 'november', 'december',
 ]);
 let wordHighlightCache = null;
 
 function englishWordKey(value) {
-  return value.toLocaleLowerCase().replaceAll('’', "'");
+  return value.toLocaleLowerCase().replaceAll('’', "'").replace(/'s$/, '');
 }
 
 function contentWordKeys(text) {
@@ -323,70 +340,192 @@ function optionForParaphrase(target) {
     const score = shared / targetKeys.size;
     if (!best || score > best.score) best = {letter, score};
   }
-  return best?.score >= .45 ? best.letter : current.answer;
+  return best?.score >= .5 ? best.letter : null;
+}
+
+function usefulHighlightKey(key, optionFrequency = null) {
+  if (!key || WORD_STOPWORDS.has(key) || HIGHLIGHT_META_WORDS.has(key)) return false;
+  if (/^\d+/.test(key)) return true;
+  if (key.length < 3) return false;
+  return !optionFrequency || optionFrequency.get(key)?.size <= 1;
+}
+
+function replacementKeys(sourceKeys, targetKeys) {
+  const source = [...sourceKeys];
+  const target = [...targetKeys];
+  const table = Array.from({length: source.length + 1}, () => Array(target.length + 1).fill(0));
+  for (let i = source.length - 1; i >= 0; i--) {
+    for (let j = target.length - 1; j >= 0; j--) {
+      table[i][j] = source[i] === target[j]
+        ? table[i + 1][j + 1] + 1
+        : Math.max(table[i + 1][j], table[i][j + 1]);
+    }
+  }
+  const matches = [];
+  let i = 0;
+  let j = 0;
+  while (i < source.length && j < target.length) {
+    if (source[i] === target[j]) {
+      matches.push([i++, j++]);
+    } else if (table[i + 1][j] >= table[i][j + 1]) {
+      i++;
+    } else {
+      j++;
+    }
+  }
+  const changedSource = new Set();
+  const changedTarget = new Set();
+  let sourceLeft = 0;
+  let targetLeft = 0;
+  for (const [sourceMatch, targetMatch] of [...matches, [source.length, target.length]]) {
+    const sourceBlock = source.slice(sourceLeft, sourceMatch);
+    const targetBlock = target.slice(targetLeft, targetMatch);
+    if (sourceBlock.length && targetBlock.length) {
+      const pairedSource = sourceBlock.length > targetBlock.length
+        ? sourceBlock.slice(-targetBlock.length)
+        : sourceBlock;
+      pairedSource.forEach(key => changedSource.add(key));
+      targetBlock.forEach(key => changedTarget.add(key));
+    }
+    sourceLeft = sourceMatch + 1;
+    targetLeft = targetMatch + 1;
+  }
+  return {source: changedSource, target: changedTarget};
+}
+
+function evidenceLineForOption(letter) {
+  const sentences = currentTranscriptGroup()?.sentences || [];
+  if (!sentences.length) return -1;
+  const notes = current?.reviewNotes;
+  if (letter === current?.answer) {
+    const step = [...(notes?.steps || [])].reverse().find(item => ['decide', 'hold'].includes(item.stage));
+    return Number.isInteger(step?.line) && sentences[step.line] ? step.line : -1;
+  }
+  const wrong = current?.optionAnalysis?.incorrect?.[letter];
+  const reason = wrong?.sourceQuote || wrong?.reason || notes?.reasons?.[letter] || '';
+  const fragment = englishFragments(reason);
+  if (!fragment) return -1;
+  return sentences.findIndex(sentence => normaliseEnglish(sentence.text).includes(fragment));
+}
+
+function evidenceLinesForOption(letter, keys, optionFrequency) {
+  const sentences = currentTranscriptGroup()?.sentences || [];
+  const lines = new Set();
+  const preferred = evidenceLineForOption(letter);
+  if (preferred >= 0 && sentences[preferred]) lines.add(preferred);
+  if (letter !== current?.answer) return lines;
+  const stepLines = [...new Set((current?.reviewNotes?.steps || []).map(step => step.line))]
+    .filter(line => Number.isInteger(line) && sentences[line]);
+  for (const line of stepLines) {
+    const sourceKeys = contentWordKeys(sentences[line].text);
+    if ([...keys].some(key => sourceKeys.has(key) && usefulHighlightKey(key, optionFrequency))) {
+      lines.add(line);
+    }
+  }
+  return lines;
 }
 
 function questionWordHighlights() {
   const cacheKey = `${paper?.id}:${current?.number}`;
   if (wordHighlightCache?.key === cacheKey) return wordHighlightCache.value;
-  const notes = current?.reviewNotes;
   const group = currentTranscriptGroup();
   const sentences = group?.sentences || [];
-  const evidenceLines = new Set((notes?.steps || []).map(step => step.line));
-  const allGroupKeys = new Set(sentences.flatMap(sentence => [...contentWordKeys(sentence.text)]));
-  const contextKeys = new Set([
-    ...contentWordKeys(current?.stem || ''),
-    ...Object.values(current?.options || {}).flatMap(text => [...contentWordKeys(text)]),
-  ]);
-  const exactKeys = new Set([...contextKeys].filter(key => allGroupKeys.has(key)));
-  const equivalentSourceKeys = new Set();
+  const letters = Object.keys(current?.options || {});
+  const evidenceLines = new Set();
+  const optionKeys = {};
+  const optionFrequency = new Map();
+  for (const letter of letters) {
+    optionKeys[letter] = contentWordKeys(current.options[letter] || '');
+    for (const key of optionKeys[letter]) {
+      if (!optionFrequency.has(key)) optionFrequency.set(key, new Set());
+      optionFrequency.get(key).add(letter);
+    }
+  }
+  const exactOptionKeys = {A: new Set(), B: new Set(), C: new Set(), D: new Set()};
+  const exactSourceKeysByLine = new Map();
+  for (const letter of letters) {
+    for (const line of evidenceLinesForOption(letter, optionKeys[letter], optionFrequency)) {
+      evidenceLines.add(line);
+      const sourceKeys = contentWordKeys(sentences[line].text);
+      for (const key of optionKeys[letter]) {
+        if (!sourceKeys.has(key) || !usefulHighlightKey(key, optionFrequency)) continue;
+        exactOptionKeys[letter].add(key);
+        if (!exactSourceKeysByLine.has(line)) exactSourceKeysByLine.set(line, new Set());
+        exactSourceKeysByLine.get(line).add(key);
+      }
+    }
+  }
   const equivalentOptionKeys = {A: new Set(), B: new Set(), C: new Set(), D: new Set()};
+  const equivalentSourceKeysByLine = new Map();
   for (const pair of paraphrasePairs(current?.paraphrase || '')) {
     const sourceKeys = contentWordKeys(pair.source);
     const targetKeys = contentWordKeys(pair.target);
-    for (const key of sourceKeys) {
-      if (!targetKeys.has(key)) equivalentSourceKeys.add(key);
-    }
     const letter = optionForParaphrase(pair.target);
-    if (letter) {
-      for (const key of targetKeys) {
-        equivalentOptionKeys[letter].add(key);
-      }
+    if (!letter) continue;
+    const optionTargetKeys = new Set(
+      [...targetKeys].filter(key => optionKeys[letter].has(key)),
+    );
+    if (!optionTargetKeys.size) continue;
+    const stepLines = [...new Set((current?.reviewNotes?.steps || []).map(step => step.line))];
+    const line = stepLines
+      .filter(index => Number.isInteger(index) && sentences[index])
+      .map(index => ({
+        index,
+        overlap: [...sourceKeys].filter(key => contentWordKeys(sentences[index].text).has(key)).length,
+      }))
+      .sort((left, right) => right.overlap - left.overlap)[0]?.index;
+    if (!Number.isInteger(line) || !sentences[line]) continue;
+    const sourceLineKeys = contentWordKeys(sentences[line].text);
+    const targetHasTime = [...optionTargetKeys].some(key => HIGHLIGHT_TIME_WORDS.has(key));
+    const replacementSourceKeys = new Set(
+      [...sourceKeys].filter(key => targetHasTime || !HIGHLIGHT_TIME_WORDS.has(key)),
+    );
+    const replacements = replacementKeys(replacementSourceKeys, optionTargetKeys);
+    for (const key of replacements.target) {
+      if (usefulHighlightKey(key, optionFrequency)) equivalentOptionKeys[letter].add(key);
+    }
+    for (const key of replacements.source) {
+      if (!sourceLineKeys.has(key) || !usefulHighlightKey(key)) continue;
+      evidenceLines.add(line);
+      if (!equivalentSourceKeysByLine.has(line)) equivalentSourceKeysByLine.set(line, new Set());
+      equivalentSourceKeysByLine.get(line).add(key);
     }
   }
   const value = {
     evidenceLines,
-    exactKeys,
-    equivalentSourceKeys,
+    exactOptionKeys,
+    exactSourceKeysByLine,
     equivalentOptionKeys,
-    hasLocator: evidenceLines.size > 0 && exactKeys.size > 0,
-    hasEquivalent: equivalentSourceKeys.size > 0,
+    equivalentSourceKeysByLine,
+    hasLocator: Object.values(exactOptionKeys).some(keys => keys.size),
+    hasEquivalent: Object.values(equivalentOptionKeys).some(keys => keys.size),
   };
   wordHighlightCache = {key: cacheKey, value};
   return value;
 }
 
-function highlightedWordClass(key, scope, letter = null) {
+function highlightedWordClass(key, scope, letter = null, lineIndex = null) {
   const marks = questionWordHighlights();
-  if (scope === 'option' && marks.evidenceLines.size && marks.equivalentOptionKeys[letter]?.has(key)) {
-    return 'word-equivalent';
+  if (scope === 'option' && letter) {
+    if (marks.exactOptionKeys[letter]?.has(key)) return 'word-locator';
+    if (marks.equivalentOptionKeys[letter]?.has(key)) return 'word-equivalent';
   }
-  if (marks.evidenceLines.size && marks.exactKeys.has(key)) return 'word-locator';
-  if (scope === 'source' && marks.evidenceLines.size && marks.equivalentSourceKeys.has(key)) {
-    return 'word-equivalent';
+  if (scope === 'source' && Number.isInteger(lineIndex) && marks.evidenceLines.has(lineIndex)) {
+    if (marks.exactSourceKeysByLine.get(lineIndex)?.has(key)) return 'word-locator';
+    if (marks.equivalentSourceKeysByLine.get(lineIndex)?.has(key)) return 'word-equivalent';
   }
   return '';
 }
 
-function renderHighlightedEnglish(root, text, scope, letter = null) {
+function renderHighlightedEnglish(root, text, scope, letter = null, lineIndex = null) {
   root.replaceChildren();
   let cursor = 0;
   for (const match of (text || '').matchAll(WORD_PATTERN)) {
     if (match.index > cursor) root.append(document.createTextNode(text.slice(cursor, match.index)));
-    const className = highlightedWordClass(englishWordKey(match[0]), scope, letter);
+    const className = highlightedWordClass(englishWordKey(match[0]), scope, letter, lineIndex);
     if (className) {
       const mark = node('span', match[0], className);
-      mark.title = className === 'word-equivalent' ? '同义替换' : '原声定位词';
+      mark.title = className === 'word-equivalent' ? '选项同义替换' : '选项判断原词';
       root.append(mark);
     } else {
       root.append(document.createTextNode(match[0]));
@@ -509,7 +648,7 @@ function renderExplanation() {
     });
     header.append(node('strong', stageLabels[step.stage], 'step-label'), button);
     const quote = node('blockquote');
-    renderHighlightedEnglish(quote, sentence.text, 'source');
+    renderHighlightedEnglish(quote, sentence.text, 'source', null, step.line);
     box.append(header, quote);
     if (step.text) box.append(node('p', step.text, 'step-note'));
     evidence.append(box);
@@ -558,7 +697,7 @@ function renderExplanation() {
       });
       evidenceHead.append(node('strong', '对应原声'), listen);
       const quote = node('blockquote');
-      renderHighlightedEnglish(quote, review.evidence.text, 'source');
+      renderHighlightedEnglish(quote, review.evidence.text, 'source', letter);
       evidence.append(evidenceHead, quote);
       if (review.evidence.explanation) evidence.append(node('p', review.evidence.explanation, 'option-evidence-note'));
       detail.append(evidence);
@@ -673,27 +812,33 @@ function rememberLevelInLink() {
   if (url.searchParams.get('paper') !== paper.id) url.searchParams.delete('paper');
   history.replaceState(null, '', url);
 }
-function expectedTextSource(item) {
-  if (!item) return null;
-  if (paperLevel(item) === 4 && item.id.startsWith('cet4-')) {
-    return `source/${item.id.slice('cet4-'.length)}?v=${sourceVersion}`;
-  }
-  if (paperLevel(item) === 6 && /^\d{4}-\d{2}-[12]$/.test(item.id)) {
-    return `source/cet6/${item.id}?v=${sourceVersion}`;
-  }
-  return null;
-}
 function startSourceRequest(url) {
   return fetch(url, {signal: AbortSignal.timeout(26000)}).then(
     response => ({response}),
     error => ({error}),
   );
 }
+function prefetchPaper(id) {
+  if (!id || prefetchedPapers.has(id) || navigator.connection?.saveData) return;
+  prefetchedPapers.add(id);
+  fetch(`data/${encodeURIComponent(id)}.json?v=${dataVersion}`)
+    .then(response => {
+      if (!response.ok) throw new Error('prefetch');
+      return response.arrayBuffer();
+    })
+    .catch(() => prefetchedPapers.delete(id));
+}
+function prefetchNeighbourPapers() {
+  const choices = papers.filter(item => paperLevel(item) === paperLevel(paper));
+  const index = choices.findIndex(item => item.id === paper.id);
+  if (index < 0) return;
+  const neighbours = [choices[index + 1]?.id, choices[index - 1]?.id].filter(Boolean);
+  const schedule = window.requestIdleCallback ?? (callback => setTimeout(callback, 800));
+  schedule(() => neighbours.forEach(prefetchPaper), {timeout: 2500});
+}
 async function loadPaper(id, restore = false) {
   const version = ++loadVersion;
   lastLoad = {id, restore};
-  const sourceURL = expectedTextSource(papers.find(item => item.id === id));
-  const sourcePrefetch = sourceURL ? startSourceRequest(sourceURL) : null;
   audio.pause();
   message('');
   setLoading('正在打开套卷', '正在读取题库信息…', 18);
@@ -712,11 +857,11 @@ async function loadPaper(id, restore = false) {
     const response = await fetch(`data/${encodeURIComponent(id)}.json?v=${dataVersion}`); if (!response.ok) throw new Error('data');
     let data = await response.json();
     if (version !== loadVersion) return;
-    if (data.textSource) {
-      setLoading('正在读取题目', '题库已载入，正在获取题面、原文和录音定位…', 52);
+    if (data.textSource && !data.textEmbedded) {
+      setLoading('正在读取旧版题目', '当前题库未内置原文，正在获取兼容数据…', 52);
       const [onlineText, sourceResult] = await Promise.all([
-        onlineTextReady,
-        sourcePrefetch ? sourcePrefetch : startSourceRequest(data.textSource),
+        getOnlineText(),
+        startSourceRequest(data.textSource),
       ]);
       if (onlineText.error) throw onlineText.error;
       if (sourceResult.error) throw sourceResult.error;
@@ -757,6 +902,7 @@ async function loadPaper(id, restore = false) {
     grading.load(paper);
     rememberLevelInLink();
     finishLoading();
+    prefetchNeighbourPapers();
   } catch (error) {
     if (version !== loadVersion) return;
     console.warn('套卷加载失败', id, error);
@@ -867,16 +1013,27 @@ async function loadCatalog(path) {
   if (!response.ok) throw new Error('index');
   return response.json();
 }
+function embeddedCatalog() {
+  try {
+    const value = JSON.parse($('catalog-bootstrap')?.textContent || 'null');
+    return Array.isArray(value?.cet4) && Array.isArray(value?.cet6) ? value : null;
+  } catch {
+    return null;
+  }
+}
 function paperForLevel(level) {
   const choices = papers.filter(item => paperLevel(item) === level);
   const previous = progressByLevel[level] ?? saved;
   return choices.find(item => item.id === previous.paper) ?? choices[0];
 }
 try {
-  papers = (await Promise.all([
-    loadCatalog(`data/index.json?v=${dataVersion}`),
-    loadCatalog(`data/index-cet4.json?v=${dataVersion}`),
-  ])).flat();
+  const embedded = embeddedCatalog();
+  papers = embedded
+    ? [...embedded.cet4, ...embedded.cet6]
+    : (await Promise.all([
+      loadCatalog(`data/index.json?v=${dataVersion}`),
+      loadCatalog(`data/index-cet4.json?v=${dataVersion}`),
+    ])).flat();
   if (!papers.length) {
     papers = [{id: 'demo', title: '原创演示卷'}];
     $('hint').textContent = '先听原创演示录音，或选题体验回听。';

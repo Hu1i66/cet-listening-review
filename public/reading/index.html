@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <title>六级阅读 · 定位复盘</title>
+  <link rel="stylesheet" href="../style.css?v=20261210-7">
+  <link rel="stylesheet" href="../selection-translate.css?v=20261210-1">
+  <link rel="stylesheet" href="reading.css?v=20261210-7">
+  <script type="module" src="app.js?v=20261210-6"></script>
+  <script type="module" src="../selection-translate.js?v=20261210-4"></script>
+</head>
+<body>
+  <script id="reading-catalog-bootstrap" type="application/json"></script>
+  <header class="top">
+    <div class="top-inner reading-top-inner">
+      <a class="brand reading-brand" href="../" aria-label="返回听力复盘">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Zm16 0A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5v-16Z"/></svg>
+        </span>
+        <span>六级阅读 · 定位复盘</span>
+      </a>
+      <div class="reading-top-actions">
+        <a class="button quiet-button" href="../">听力复盘</a>
+        <a id="paper-link" class="button" target="_blank" rel="noopener" hidden>打开原卷 ↗</a>
+      </div>
+      <label class="set-label"><span>套卷</span><select id="set" aria-label="选择套卷" disabled><option>载入套卷中…</option></select></label>
+    </div>
+  </header>
+
+  <main class="reading-main">
+    <section id="loading" class="reading-loading" role="status" aria-live="polite">
+      <span class="loading-spinner" aria-hidden="true"></span>
+      <div><strong>正在整理阅读真题</strong><span>载入文章、题目和定位依据…</span></div>
+    </section>
+    <p id="load-error" class="status error-status" hidden></p>
+
+    <section id="workspace" class="reading-workspace" hidden>
+      <div class="reading-sidebar">
+        <div class="reading-workspace-toolbar">
+          <button id="grade-toggle" class="button primary" type="button">整套判分</button>
+          <button id="analysis-toggle" class="button" type="button" aria-controls="analysis" aria-expanded="false">看定位与解析</button>
+        </div>
+        <aside class="card reading-navigator" aria-label="阅读题号">
+          <div class="reading-set-heading">
+            <div>
+              <p class="eyebrow">READING</p>
+              <h2 id="paper-title">六级阅读</h2>
+            </div>
+            <span id="verified-badge" class="verified-badge">解析已核验</span>
+          </div>
+          <div id="question-grid" class="reading-question-grid"></div>
+          <div class="reading-legend">
+            <span><i class="sentence-locator"></i>定位句</span>
+            <span><i class="sentence-judgment"></i>判断句</span>
+          </div>
+        </aside>
+      </div>
+
+      <section class="reading-panes">
+        <article class="card passage-card" aria-labelledby="section-title">
+          <header class="pane-header">
+            <div>
+              <p id="section-kicker" class="eyebrow"></p>
+              <h2 id="section-title">阅读文章</h2>
+            </div>
+            <div class="passage-actions">
+              <div class="font-controls" role="group" aria-label="调整阅读字号">
+                <button id="font-decrease" type="button" aria-label="缩小字号" title="缩小字号">A−</button>
+                <span id="font-scale" aria-live="polite">100%</span>
+                <button id="font-increase" type="button" aria-label="放大字号" title="放大字号">A+</button>
+              </div>
+              <button id="clear-marks" class="button compact-button" type="button" hidden>清除标记</button>
+            </div>
+          </header>
+          <p id="section-instructions" class="pane-instructions"></p>
+          <div id="passage-content" class="passage-content" lang="en"></div>
+        </article>
+
+        <aside class="card question-card" aria-labelledby="question-title">
+          <header class="pane-header question-pane-header">
+            <div>
+              <p id="question-kicker" class="eyebrow"></p>
+              <h2 id="question-title" tabindex="-1">选择一道题</h2>
+            </div>
+            <div class="stepper">
+              <button id="previous" type="button" aria-label="上一题" title="上一题">←</button>
+              <button id="next" type="button" aria-label="下一题" title="下一题">→</button>
+            </div>
+          </header>
+          <p id="question-instruction" class="pane-instructions"></p>
+          <p id="question-stem" class="reading-question-stem" lang="en"></p>
+          <div id="question-options" class="reading-options" lang="en"></div>
+          <div id="answer-cue" class="answer-cue">
+            <strong>先自己定位</strong>
+            <span>在原文中找题目关键词，再判断哪一句改变了选项之间的可能性。</span>
+          </div>
+          <section id="analysis" class="reading-analysis" hidden>
+            <div class="analysis-block locating-block">
+              <p class="analysis-label"><i class="sentence-locator"></i>定位句</p>
+              <blockquote id="locating-sentence" lang="en"></blockquote>
+            </div>
+            <div class="analysis-block judgment-block">
+              <p class="analysis-label"><i class="sentence-judgment"></i>判断句</p>
+              <blockquote id="judgment-sentence" lang="en"></blockquote>
+            </div>
+            <p id="answer-line" class="answer-line"></p>
+            <p id="explanation" class="answer-explanation"></p>
+            <div id="option-review" class="reading-option-review"></div>
+          </section>
+        </aside>
+      </section>
+    </section>
+
+    <section id="grading" class="grading-card card" hidden aria-labelledby="grading-title">
+      <header class="grading-header">
+        <div>
+          <p class="eyebrow">READING SCORE</p>
+          <h1 id="grading-title" tabindex="-1">六级阅读估分</h1>
+          <p>按 Section A 5%、Section B 10%、Section C 20% 折算到 248.5 分制。</p>
+        </div>
+        <button id="grade-close" class="button" type="button">返回阅读</button>
+      </header>
+      <div class="grading-layout">
+        <form id="grading-form" class="score-entry" novalidate>
+          <label for="answer-input">按 26–55 题顺序输入 30 个答案</label>
+          <input id="answer-input" type="text" placeholder="ABCDE FGHIJ KLMNO ABCDE ABCDE" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false">
+          <p id="answer-feedback" class="field-feedback" aria-live="polite"></p>
+          <div class="section-rules">
+            <span><strong>A</strong> 26–35 · A–O · 每题 3.55</span>
+            <span><strong>B</strong> 36–45 · 按本套段落范围 · 每题 7.1</span>
+            <span><strong>C</strong> 46–55 · A–D · 每题 14.2</span>
+          </div>
+          <div id="score-grid" class="score-grid" aria-label="答案题号"></div>
+          <button id="score-submit" class="button primary" type="submit" disabled>计算阅读分</button>
+        </form>
+        <section class="score-result" aria-labelledby="score-result-title">
+          <h2 id="score-result-title" tabindex="-1">练习结果</h2>
+          <p id="score-empty" class="score-empty">输入完整答案后计算。</p>
+          <div id="score-body" hidden>
+            <p class="score-number"><strong id="score-total"></strong><span> / 248.5</span></p>
+            <p id="score-summary"></p>
+            <div id="section-breakdown" class="section-breakdown"></div>
+            <div id="missed-questions" class="missed-questions"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <footer class="reading-footer">
+      <span id="source-label">真题来源载入中</span>
+      <a id="source-link" target="_blank" rel="noopener" hidden>查看原题来源 ↗</a>
+    </footer>
+  </main>
+</body>
+</html>

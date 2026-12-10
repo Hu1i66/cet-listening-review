@@ -1,0 +1,2162 @@
+{
+  "id": "2025-06-1",
+  "title": "2025年6月 · 第1套",
+  "verified": true,
+  "source": "https://english-exam.lazynote.cn/cet6/paper/2025-06-1/",
+  "accessedAt": "2026-12-10",
+  "sourceSetMapping": {
+    "paperId": 139,
+    "similarity": 0.992,
+    "sectionSimilarity": {
+      "A": 0.994,
+      "B": 0.982,
+      "C1": 1.0,
+      "C2": 0.989
+    },
+    "minimumSectionSimilarity": 0.982,
+    "contentVerified": true,
+    "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+  },
+  "sections": {
+    "A": {
+      "title": "选词填空",
+      "instructions": "Directions: Read the following passage carefully and choose the best word for each blank from the word bank. You may not use any of the words in the bank more than once.",
+      "paragraphs": [
+        "In her second year, Charlene Duong learned of the use of poisonous, synthetic pesticides on her college campus. Shocked but not surprised, she knew she had to do something. Along with a couple of classmates, Charlene did a quick web search and discovered a small but growing movement led by the organization, Herbicide-Free Campus (HFC), to rid college campuses of artificial herbicides(灭草剂). They were ____26____.",
+        "Like many, Charlene experiences climate anxiety—a ____27____ fear of a climate catastrophe—and was, at the time, looking for an ____28____. When she discovered the HFC movement, she said she felt she \"had found a specific area to focus on that still fit into the larger picture of fighting for a healthier, safer, cleaner ____29____ for all.\"",
+        "Toxic herbicide use in university land care is not unique. Most institutions of higher education rely on synthetic pesticides and fertilizers to achieve ____30____ goals. Having a \"beautiful\" campus means green and perfectly maintained lawns along with flower beds and paved sidewalks. But these ____31____ managed campuses can come at a cost: increased cancer risk, ____32____ waterways, poisoned wildlife and lifeless soil.",
+        "Pesticide use on college campuses also contributes to our global climate crisis. The use of chemicals to get rid of insects or unwanted plant life can increase indirect ____33____ as they can include petroleum-based ingredients. Pesticide use also decreases the life in soil, ____34____ the ability of soils to absorb carbon or retain water and thus reducing campuses' ability to recover quickly from climate-related extreme weather events like droughts and floods.",
+        "Instead of using toxic chemicals, students working with HFC help out with ____35____ the campus grounds.",
+        "\"This work reminds me to be in the present moment as I play my role in reducing herbicide use and keeping my campus safe and healthy,\" says Charlene."
+      ],
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "aesthetic"
+        },
+        {
+          "letter": "B",
+          "word": "chronic"
+        },
+        {
+          "letter": "C",
+          "word": "contaminated"
+        },
+        {
+          "letter": "D",
+          "word": "conventionally"
+        },
+        {
+          "letter": "E",
+          "word": "emissions"
+        },
+        {
+          "letter": "F",
+          "word": "environment"
+        },
+        {
+          "letter": "G",
+          "word": "hampering"
+        },
+        {
+          "letter": "H",
+          "word": "incidentally"
+        },
+        {
+          "letter": "I",
+          "word": "infringement"
+        },
+        {
+          "letter": "J",
+          "word": "intrigued"
+        },
+        {
+          "letter": "K",
+          "word": "juvenile"
+        },
+        {
+          "letter": "L",
+          "word": "outlet"
+        },
+        {
+          "letter": "M",
+          "word": "rotating"
+        },
+        {
+          "letter": "N",
+          "word": "vibrations"
+        },
+        {
+          "letter": "O",
+          "word": "weeding"
+        }
+      ]
+    },
+    "B": {
+      "title": "长篇阅读",
+      "instructions": "Directions: Match each statement with the paragraph that contains the information. A paragraph may be selected more than once.",
+      "paragraphs": [
+        {
+          "letter": "A",
+          "text": "Librarians know the value of their community services, and their patrons appreciate their importance as well. But in an increasingly digital world, we see the role of libraries as community and cultural centers at times undervalued. When shrinking municipal budgets combine with the nonstop technological revolution, public library services that focus on building communities face-to-face, inspiring and educating patrons about art, literature, and music, and helping patrons engage in civil discourse can seem old-fashioned. But it is precisely those shrinking budgets and the assault of technologically mediated life that make public libraries' cultural and community offerings more important than ever."
+        },
+        {
+          "letter": "B",
+          "text": "Many people point out the value public libraries bring to their communities. More than just books and banks of computers, libraries are still places where individuals gather to explore, interact, and imagine. Some of the specific ways in which libraries add value to our communities and serve as cultural centers for our patrons are community builders, centers for the arts, and champions of youth. Libraries serve in these capacities and are more than just about information."
+        },
+        {
+          "letter": "C",
+          "text": "As community builders libraries are engaged in incredible work. From tiny public libraries to huge city institutions with multiple branches, libraries across the United States are building community and supporting local culture in exciting ways. These are inspiring and hopefully will encourage librarians interested in community services and cultural outreach to make connections with each other, share ideas, and build partnerships. Supporters of libraries as community builders claim that unless you are out there changing neighborhoods, you are not completing the work you are to do. Strengthening neighborhoods and championing the cultural lives of communities are big responsibilities."
+        },
+        {
+          "letter": "D",
+          "text": "Place-based economic development stresses the importance of offering attractive, functional, and community-based places, such as libraries, in town squares and depressed neighborhoods. Like a major department store in a mall, libraries attract large numbers of people, creating economic opportunities for numerous businesses and organizations in the surrounding area. Large cities, medium-sized ones, and even small towns have successfully transformed their libraries into the hubs(枢纽) of vibrant neighborhoods."
+        },
+        {
+          "letter": "E",
+          "text": "As key municipal agencies, and focal points for community education, libraries are major players in creating livable, environmentally friendly cities and towns. The Urban Libraries Council released a report detailing the unique ways in which libraries can further sustainability at the local level. Beyond ensuring that library construction projects consider environmental impact, libraries can take a lead in supporting local foods and craftsmen, like the Peabody Institute Library's partnering with local businesses to pioneer a farmers' market in their courtyard, or the Richmond Public Library's seed lending library which \"nurtures locally-adapted plant varieties, and fosters community resilience(韧性), self-reliance and a culture of sharing.\""
+        },
+        {
+          "letter": "F",
+          "text": "Archives preserve historic artifacts, oral histories, digital history projects, and scholarly writings relevant to the community, including minority groups. Communities lucky enough to have archivists have a great advantage when it comes to organizing historical records and artifacts. An organized archive is a place where people can research their ancestry and immigration history, do environmental research, and more. An archivist is an advocate for preservation who, among other things, coordinates the restoration of maps and paintings, the digitization of vital records, and the creation of oral history projects. With projects like the Massachussets Memories Road Show and the Veterans History Project, evidence of the importance of archives is everywhere."
+        },
+        {
+          "letter": "G",
+          "text": "In the words of Robert Putnam, \"People may go to the library looking mainly for information, but they find each other there.\" New moms connect at baby story-times; elderly people, often facing difficult life transitions, attend events and find that they make new friends; teenagers meet up in libraries' teen spaces after school; and readers discuss current events in the periodicals room. In libraries, community-building connections are happening all the time."
+        },
+        {
+          "letter": "H",
+          "text": "As Keith Richards said, \"The public library is the great equalizer.\" Despite the rising costs of concert and theater tickets, public library events (including concerts, author visits, and gallery displays) are often offered free of charge, enabling people of any income level to attend. In addition, library book groups allow people to explore and discuss the literary arts, and the Great Stories Club introduces at-risk youth to literature. The best part: it's all free and open to the public."
+        },
+        {
+          "letter": "I",
+          "text": "In a time when education is increasingly expensive, public libraries provide information and educational opportunities free for all people, regardless of their socio-economic status. Offered by libraries across the country, American Library Association's Let's Talk about It programs are wonderful examples of scholar-facilitated learning opportunities in libraries. In addition, many libraries present classes and discussion programs, and some even provide online continuing education courses such as the Universal Class database."
+        },
+        {
+          "letter": "J",
+          "text": "Librarians know that patrons aren't just information consumers, they're information producers. Patrons use the library to gain knowledge in order to create their own new and independent works. Increasing numbers of libraries provide spaces and services that meet the needs of people who want to learn how to edit Wikipedia, set up blogs or podcasts, create their own magazines, and so much more. Many libraries offer art or writing workshops and groups, and some provide music practice rooms for patrons. Programs like ImaginOn in Charlotte, North Carolina, provide exciting models that take community partnership, creativity, and creation to a new level."
+        },
+        {
+          "letter": "K",
+          "text": "The decline of civil discourse stems in part from the fact that it is so easy for people to watch news about, buy products from, and engage—in both the virtual and real worlds—only with those of similar backgrounds and ideologies. Public libraries, through such programs as The Human Library and Socrates Café, can help build small communities of difference that encourage people to interact with and learn from each other through dialogue. By both actively promoting civil discourse through these programs, and modeling and upholding the principles of free inquiry and expression for all, libraries help individuals rediscover the importance of and increased need for civil discourse in American life."
+        },
+        {
+          "letter": "L",
+          "text": "Free tutoring, homework help programs, and summer reading programs for kids and teens help bridge the economic divide that impacts students' academic performance. The cost of hiring a private tutor is well beyond what many library patrons can afford, so libraries offer homework help and tutoring online, by phone, in person, and even through social media and homework apps. Annual summer reading programs also have a positive impact on student performance and, according to a 2010 study conducted by Dominican University's Graduate School of Library and Information Science, students' reading skills get a boost from these popular nationwide events."
+        },
+        {
+          "letter": "M",
+          "text": "Through library collections, programs, and physical spaces, children learn to share, to be engaged in their communities, to participate in the arts, and to explore their immediate world and the world at large. There are surely endless examples of innovative library services for children, including the Middle Country Public Library's Nature Explorium, which engages children in learning about the natural world."
+        },
+        {
+          "letter": "N",
+          "text": "These examples are just a few of the many amazing things that public libraries around the United States (and the world) are doing to build and maintain strong community connections. We encourage you to try some of these ideas in your own libraries, and we hope that these ideas will help you be better able to convince your community leaders of the important role that public libraries play in communities large and small."
+        }
+      ]
+    },
+    "C": {
+      "title": "仔细阅读",
+      "instructions": "Directions: Read each passage carefully and choose the best answer to each question from the four choices marked A, B, C and D.",
+      "articles": [
+        {
+          "id": "C1",
+          "title": "Passage One",
+          "paragraphs": [
+            {
+              "text": "Nationally, one in six children miss 15 or more days of school in a year. Education officials have deplored all this missed instruction."
+            },
+            {
+              "text": "These chronically absent students suffer academically because of all the classroom instruction they miss out on. In 2015, the U.S. secretary of education responded to this crisis, urging communities to support every student to attend every day and be successful in school. His open letter stated that missing 10% of school days in a year for any reason—excused or unexcused—is a primary cause of low academic achievement."
+            },
+            {
+              "text": "Worrying about whether children attend school makes sense. After all, if students don't show up, teachers can't teach them."
+            },
+            {
+              "text": "But what if America's attendance crisis is about much more than students missing class? What if, instead, it is a reflection of family and community crises these students face—such as being ejected from the family apartment, fearing for their safety in their neighborhood or suffering an illness?"
+            },
+            {
+              "text": "As social scientists we investigated how excused and unexcused absences relate to children's academic achievement."
+            },
+            {
+              "text": "We find that absences excused by a parent do little to harm children's learning. In fact, children with no unexcused absences—but 15 to 18 excused absences—have test scores equal to their peers who have no absences."
+            },
+            {
+              "text": "Meanwhile, the average child with even just one unexcused absence does much worse academically than peers with none."
+            },
+            {
+              "text": "We believe unexcused absence is a strong signal of the many challenges children and families face, including economic and medical hardships. Unexcused absences can be a powerful signal of how those out-of-school challenges affect children's academic progress."
+            },
+            {
+              "text": "Our evidence suggests unexcused absences are problematic, but for a different reason than people often think. Absence from school, and especially unexcused absence, matters mainly as a signal of many crises children and their families may be facing. It matters less as a cause of lower student achievement due to missed instruction."
+            },
+            {
+              "text": "How we choose to think of school absences matters for educational policy. School attendance policies typically hold schools and families accountable for the days children miss, regardless of whether they were excused or unexcused absences."
+            },
+            {
+              "text": "These policies assume that missing school for any reason harms children academically because they are missing classroom instruction. They also assume that schools will be able to effectively intervene by reducing student absences. We find neither to be the case."
+            },
+            {
+              "text": "As a result, these attendance policies end up disproportionately punishing families dealing with out-of-school crises in their lives and pressuring schools who serve them to get students to school more often."
+            },
+            {
+              "text": "We instead suggest using unexcused absence from school as a signal to channel resources to the children and families who need them most."
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "title": "Passage Two",
+          "paragraphs": [
+            {
+              "text": "After earning a bachelor's degree, I was determined to do what I love. I headed straight to graduate school to investigate the social problems that fascinated me."
+            },
+            {
+              "text": "For almost a decade, I told everyone I encountered that they should do the same. \"Follow your passion,\" I counseled. \"You can figure out the employment stuff later.\""
+            },
+            {
+              "text": "It wasn't until I began to research this widely accepted career advice that I understood how problematic it really was."
+            },
+            {
+              "text": "As a sociologist, I interviewed college students and professional workers to learn what it really meant to pursue their dreams, which I will refer to here as the passion principle. I was stunned by what I found out about this principle in the research for my new book."
+            },
+            {
+              "text": "Surveys show the American public has long held the passion principle in high regard as a career decision-making priority. And its popularity is even stronger among those facing job instability."
+            },
+            {
+              "text": "Advocates of the passion principle found it compelling because they believed that following one's passion can provide workers with both the motivation necessary to work hard and a place to find fulfillment."
+            },
+            {
+              "text": "Yet, what I found is that following one's passion does not necessarily lead to fulfillment, but is one of the most powerful cultural forces perpetuating overwork. I also found that promoting the pursuit of one's passion helps perpetuate social inequalities due to the fact that not everyone has the same economic resources to allow them to pursue their passion with ease."
+            },
+            {
+              "text": "While the passion principle is broadly popular, not everyone has the necessary resources to turn their passion into a stable, good-paying job. Passion-seekers from wealthy families are better able to wait until a job they are passionate about comes along without worrying about student loans in the meantime. They are also better situated to take unpaid internships to get their foot in the door while their parents pay their rent. And they often have access to parents' social networks to help them find jobs. Surveys revealed that working-class and first-generation college graduates, regardless of their career field, are more likely than their wealthier peers to end up in low-paying unskilled jobs when they pursue their passion."
+            },
+            {
+              "text": "Colleges, workplaces and career counselors who promote the \"follow your passion\" path for everyone, without leveling the playing field, help perpetuate socioeconomic inequalities among career aspirants."
+            },
+            {
+              "text": "It's not just well-off passion-seekers who benefit from the passion principle. Employers of passionate workers do, too. Potential employers showed greater interest in passionate applicants in part because they believed the applicants would work hard at their jobs without expecting an increase in pay. They even sacrifice a good salary, job stability and leisure time to work in a job they love."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "number": 26,
+      "localNumber": 1,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "They were ____26____",
+      "options": {
+        "A": "aesthetic",
+        "B": "chronic",
+        "C": "contaminated",
+        "D": "conventionally",
+        "E": "emissions",
+        "F": "environment",
+        "G": "hampering",
+        "H": "incidentally",
+        "I": "infringement",
+        "J": "intrigued",
+        "K": "juvenile",
+        "L": "outlet",
+        "M": "rotating",
+        "N": "vibrations",
+        "O": "weeding"
+      },
+      "answer": "J",
+      "answerText": "intrigued",
+      "locatingSentence": "They were ____26____.",
+      "locatingSentenceIndex": 4,
+      "judgmentSentence": "They were ____26____.",
+      "judgmentSentenceIndex": 4,
+      "explanation": "be 动词后作表语；发现新天地→产生兴趣 上文 discovered a small but growing movement 表明她们发现了一个新兴运动；They were __(26)__ 紧承其后，自然描述她们对这场运动**产生浓厚兴趣**的状态。be intrigued 是描述人被某事吸引的经典搭配。",
+      "wrongOptionNotes": {
+        "A": "'她们是美学的'语义不通。aesthetic 修饰物的审美属性，不用于描述人的情绪反应，'They were aesthetic'语义荒谬。",
+        "C": "'她们被污染了'语义不合。contaminated 修饰水/土等物质或抽象意义的'被污染的（思想）'，描述这群积极投身环保的学生，方向完全相反。",
+        "K": "幼稚的与积极行动矛盾。juvenile 含贬义，会把这群有担当的大学生贬为'幼稚'，与全段她们果决行动的基调冲突。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-a/",
+        "answer": "J",
+        "raw": "J) intrigued"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/blank",
+        "answer": "J",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 27,
+      "localNumber": 2,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "climate anxiety—a ____27____ fear of a climate catastrophe",
+      "options": {
+        "A": "aesthetic",
+        "B": "chronic",
+        "C": "contaminated",
+        "D": "conventionally",
+        "E": "emissions",
+        "F": "environment",
+        "G": "hampering",
+        "H": "incidentally",
+        "I": "infringement",
+        "J": "intrigued",
+        "K": "juvenile",
+        "L": "outlet",
+        "M": "rotating",
+        "N": "vibrations",
+        "O": "weeding"
+      },
+      "answer": "B",
+      "answerText": "chronic",
+      "locatingSentence": "Like many, Charlene experiences climate anxiety—a ____27____ fear of a climate catastrophe—and was, at the time, looking for an ____28____.",
+      "locatingSentenceIndex": 5,
+      "judgmentSentence": "Like many, Charlene experiences climate anxiety—a ____27____ fear of a climate catastrophe—and was, at the time, looking for an ____28____.",
+      "judgmentSentenceIndex": 5,
+      "explanation": "不定冠词与名词之间作定语；气候焦虑是长期慢性的 破折号后是对 climate anxiety 的同位解释。气候焦虑本质上是一种**长期、持续**的恐惧，chronic fear（慢性恐惧）是心理学常用搭配，正好刻画这种持续不消退的状态，与 'climate anxiety' 的本义对应。",
+      "wrongOptionNotes": {
+        "A": "审美的不能修饰 fear。aesthetic 指审美/美学的，与恐惧情绪无逻辑关系，搭配不成立。",
+        "C": "被污染的不修饰情绪。contaminated 用于水、土壤等被污染的物质，不能修饰 fear 这种抽象情绪。",
+        "J": "感兴趣的修饰人不修饰 fear。intrigued 表'被深深吸引的'，主语通常是人，且与恐惧情绪在情感色彩上相反。",
+        "K": "幼稚的与气候焦虑色彩冲突。juvenile 表'少年的/幼稚的'，带贬义，会把气候焦虑矮化为'孩子气的恐惧'，与下文积极行动的语调相悖。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-a/",
+        "answer": "B",
+        "raw": "B) chronic"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/blank",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 28,
+      "localNumber": 3,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "was, at the time, looking for an ____28____",
+      "options": {
+        "A": "aesthetic",
+        "B": "chronic",
+        "C": "contaminated",
+        "D": "conventionally",
+        "E": "emissions",
+        "F": "environment",
+        "G": "hampering",
+        "H": "incidentally",
+        "I": "infringement",
+        "J": "intrigued",
+        "K": "juvenile",
+        "L": "outlet",
+        "M": "rotating",
+        "N": "vibrations",
+        "O": "weeding"
+      },
+      "answer": "L",
+      "answerText": "outlet",
+      "locatingSentence": "Like many, Charlene experiences climate anxiety—a ____27____ fear of a climate catastrophe—and was, at the time, looking for an ____28____.",
+      "locatingSentenceIndex": 5,
+      "judgmentSentence": "Like many, Charlene experiences climate anxiety—a ____27____ fear of a climate catastrophe—and was, at the time, looking for an ____28____.",
+      "judgmentSentenceIndex": 5,
+      "explanation": "不定冠词 an 后缺单数名词；气候焦虑需要情绪出口 上文 Charlene experiences climate anxiety—a __(27)__ fear of a climate catastrophe 说她有气候焦虑，下文 she felt she \"had found a specific area to focus on\" 表明她找到了可投入精力的具体领域——这正是焦虑情绪的**释放出口**（outlet）。look for an outlet 是描述情绪宣泄的固定搭配。",
+      "wrongOptionNotes": {
+        "I": "侵权不是被'寻找'的对象。look for an infringement（寻找一项侵权行为）在语义上荒谬，且与 climate anxiety 的语境完全脱节。",
+        "N": "辅音开头不能跟 an。vibrations 以辅音 /v/ 开头，先被 an 拒之门外；且词义与气候焦虑无关。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-a/",
+        "answer": "L",
+        "raw": "L) outlet"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/blank",
+        "answer": "L",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 29,
+      "localNumber": 4,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "a healthier, safer, cleaner ____29____ for all",
+      "options": {
+        "A": "aesthetic",
+        "B": "chronic",
+        "C": "contaminated",
+        "D": "conventionally",
+        "E": "emissions",
+        "F": "environment",
+        "G": "hampering",
+        "H": "incidentally",
+        "I": "infringement",
+        "J": "intrigued",
+        "K": "juvenile",
+        "L": "outlet",
+        "M": "rotating",
+        "N": "vibrations",
+        "O": "weeding"
+      },
+      "answer": "F",
+      "answerText": "environment",
+      "locatingSentence": "When she discovered the HFC movement, she said she felt she \"had found a specific area to focus on that still fit into the larger picture of fighting for a healthier, safer, cleaner ____29____ for all.\"",
+      "locatingSentenceIndex": 6,
+      "judgmentSentence": "When she discovered the HFC movement, she said she felt she \"had found a specific area to focus on that still fit into the larger picture of fighting for a healthier, safer, cleaner ____29____ for all.\"",
+      "judgmentSentenceIndex": 6,
+      "explanation": "形容词串后缺名词中心词；三形容词指向'环境' healthier、safer、cleaner 是描述**生存环境**的高频搭配三件套，a healthier, safer, cleaner __(29)__ for all 整句承接上文 fighting for，正是为所有人争取一个更健康、安全、洁净的**环境**，与全文反对除草剂、保护校园生态的主旨完全吻合。",
+      "wrongOptionNotes": {
+        "E": "排放物不能被'更健康'修饰。emissions 指废气排放物，搭配 healthier/safer/cleaner 在语义上矛盾——人们要的是减少排放，而不是'更健康的排放'。",
+        "I": "侵权与三形容词南辕北辙。infringement 指对权利的侵犯，是负面行为，无法用 healthier/safer/cleaner 来修饰，且与本文话题无关。",
+        "L": "释放渠道与'更健康'不搭。outlet 指情绪/精力的发泄出口，是个体层面的概念，不能用 healthier/safer/cleaner for all 这种宏观三连修饰。",
+        "N": "振动与文章话题无关。vibrations 指物理振动，与气候、校园生态无关，纯粹凑数的干扰项。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-a/",
+        "answer": "F",
+        "raw": "F) environment"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/blank",
+        "answer": "F",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 30,
+      "localNumber": 5,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "rely on synthetic pesticides and fertilizers to achieve ____30____ goals",
+      "options": {
+        "A": "aesthetic",
+        "B": "chronic",
+        "C": "contaminated",
+        "D": "conventionally",
+        "E": "emissions",
+        "F": "environment",
+        "G": "hampering",
+        "H": "incidentally",
+        "I": "infringement",
+        "J": "intrigued",
+        "K": "juvenile",
+        "L": "outlet",
+        "M": "rotating",
+        "N": "vibrations",
+        "O": "weeding"
+      },
+      "answer": "A",
+      "answerText": "aesthetic",
+      "locatingSentence": "Most institutions of higher education rely on synthetic pesticides and fertilizers to achieve ____30____ goals.",
+      "locatingSentenceIndex": 8,
+      "judgmentSentence": "Most institutions of higher education rely on synthetic pesticides and fertilizers to achieve ____30____ goals.",
+      "judgmentSentenceIndex": 8,
+      "explanation": "名词 goals 前作定语；美观目标对应下文绿色草坪 下文 Having a \"beautiful\" campus means green and perfectly maintained lawns along with flower beds and paved sidewalks 立刻解释了所谓 'goals' 就是把校园弄得**美观漂亮**——这正是 aesthetic（审美/美观）目标。命题人用引号 \"beautiful\" 直接回扣 aesthetic。",
+      "wrongOptionNotes": {
+        "C": "被污染的目标语义颠倒。contaminated goals（被污染的目标）语义不通；高校追求的不可能是'被污染'目标，方向反了。",
+        "K": "幼稚目标与高校追求不符。juvenile goals 含贬义，高校公开追求'幼稚目标'语义荒诞，与下文美观校园语境无关。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-a/",
+        "answer": "A",
+        "raw": "A) aesthetic"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/blank",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 31,
+      "localNumber": 6,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "But these ____31____ managed campuses can come at a cost",
+      "options": {
+        "A": "aesthetic",
+        "B": "chronic",
+        "C": "contaminated",
+        "D": "conventionally",
+        "E": "emissions",
+        "F": "environment",
+        "G": "hampering",
+        "H": "incidentally",
+        "I": "infringement",
+        "J": "intrigued",
+        "K": "juvenile",
+        "L": "outlet",
+        "M": "rotating",
+        "N": "vibrations",
+        "O": "weeding"
+      },
+      "answer": "D",
+      "answerText": "conventionally",
+      "locatingSentence": "But these ____31____ managed campuses can come at a cost: increased cancer risk, ____32____ waterways, poisoned wildlife and lifeless soil.",
+      "locatingSentenceIndex": 10,
+      "judgmentSentence": "But these ____31____ managed campuses can come at a cost: increased cancer risk, ____32____ waterways, poisoned wildlife and lifeless soil.",
+      "judgmentSentenceIndex": 10,
+      "explanation": "形容词 managed 前作状语；传统方式=合成农药管理 上文 Most institutions of higher education rely on synthetic pesticides and fertilizers 说大多数高校沿用合成农药——这正是**传统/常规**管理方式；these __(31)__ managed campuses 中的 these 回指前句，因此填 conventionally（按传统方式）正好呼应。",
+      "wrongOptionNotes": {
+        "H": "顺便地与代价主句无关。incidentally 意为'顺便提一句、偶然地'，常作插入语，无法刻画'校园被怎样管理'的方式；与下文 'come at a cost' 的因果论证脱节。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-a/",
+        "answer": "D",
+        "raw": "D) conventionally"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/blank",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 32,
+      "localNumber": 7,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "increased cancer risk, ____32____ waterways, poisoned wildlife and lifeless soil",
+      "options": {
+        "A": "aesthetic",
+        "B": "chronic",
+        "C": "contaminated",
+        "D": "conventionally",
+        "E": "emissions",
+        "F": "environment",
+        "G": "hampering",
+        "H": "incidentally",
+        "I": "infringement",
+        "J": "intrigued",
+        "K": "juvenile",
+        "L": "outlet",
+        "M": "rotating",
+        "N": "vibrations",
+        "O": "weeding"
+      },
+      "answer": "C",
+      "answerText": "contaminated",
+      "locatingSentence": "But these ____31____ managed campuses can come at a cost: increased cancer risk, ____32____ waterways, poisoned wildlife and lifeless soil.",
+      "locatingSentenceIndex": 10,
+      "judgmentSentence": "But these ____31____ managed campuses can come at a cost: increased cancer risk, ____32____ waterways, poisoned wildlife and lifeless soil.",
+      "judgmentSentenceIndex": 10,
+      "explanation": "名词 waterways 前作定语；并列同义堆叠负面后果 increased cancer risk, __(32)__ waterways, poisoned wildlife and lifeless soil 是命题人列出的四宗罪：增加癌症风险、__水道、毒害野生动物、贫瘠土壤。waterways 与化学品代价最自然的搭配就是 contaminated（被污染的），与 poisoned/lifeless 一同构成负面后果链。",
+      "wrongOptionNotes": {
+        "K": "幼稚的水道语义不通。juvenile waterways（幼稚的水道）搭配不成立，且不属于负面后果范畴。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-a/",
+        "answer": "C",
+        "raw": "C) contaminated"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/blank",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 33,
+      "localNumber": 8,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "can increase indirect ____33____ as they can include petroleum-based ingredients",
+      "options": {
+        "A": "aesthetic",
+        "B": "chronic",
+        "C": "contaminated",
+        "D": "conventionally",
+        "E": "emissions",
+        "F": "environment",
+        "G": "hampering",
+        "H": "incidentally",
+        "I": "infringement",
+        "J": "intrigued",
+        "K": "juvenile",
+        "L": "outlet",
+        "M": "rotating",
+        "N": "vibrations",
+        "O": "weeding"
+      },
+      "answer": "E",
+      "answerText": "emissions",
+      "locatingSentence": "The use of chemicals to get rid of insects or unwanted plant life can increase indirect ____33____ as they can include petroleum-based ingredients.",
+      "locatingSentenceIndex": 12,
+      "judgmentSentence": "The use of chemicals to get rid of insects or unwanted plant life can increase indirect ____33____ as they can include petroleum-based ingredients.",
+      "judgmentSentenceIndex": 12,
+      "explanation": "形容词后作宾语缺名词复数；石油成分对应温室气体排放 as they can include petroleum-based ingredients 明示这些化学品含石油基成分，正是温室气体排放（emissions）的来源；上文 Pesticide use on college campuses also contributes to our global climate crisis 也铺垫了气候话题，indirect emissions 即'间接排放'是气候议题的标准术语。",
+      "wrongOptionNotes": {
+        "I": "侵权与石油成分无逻辑链。infringement 指权利侵犯，无法解释为何'含石油成分'会导致它增加，与气候危机话题完全无关。",
+        "L": "发泄渠道与排放概念错位。outlet 虽有'出口'义，但常指情感/能量的发泄渠道或电源插座，不用于描述温室气体的间接产生，与 petroleum-based ingredients 接不上。",
+        "N": "振动与石油成分无关。vibrations 指物理振动，与气候危机、石油成分无任何因果链。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-a/",
+        "answer": "E",
+        "raw": "E) emissions"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/blank",
+        "answer": "E",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 34,
+      "localNumber": 9,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "Pesticide use also decreases the life in soil, ____34____ the ability of soils to absorb carbon or retain water and thus reducing campuses' ability",
+      "options": {
+        "A": "aesthetic",
+        "B": "chronic",
+        "C": "contaminated",
+        "D": "conventionally",
+        "E": "emissions",
+        "F": "environment",
+        "G": "hampering",
+        "H": "incidentally",
+        "I": "infringement",
+        "J": "intrigued",
+        "K": "juvenile",
+        "L": "outlet",
+        "M": "rotating",
+        "N": "vibrations",
+        "O": "weeding"
+      },
+      "answer": "G",
+      "answerText": "hampering",
+      "locatingSentence": "Pesticide use also decreases the life in soil, ____34____ the ability of soils to absorb carbon or retain water and thus reducing campuses' ability to recover quickly from climate-related extreme weather events like droughts and floods.",
+      "locatingSentenceIndex": 13,
+      "judgmentSentence": "Pesticide use also decreases the life in soil, ____34____ the ability of soils to absorb carbon or retain water and thus reducing campuses' ability to recover quickly from climate-related extreme weather events like droughts and floods.",
+      "judgmentSentenceIndex": 13,
+      "explanation": "并列分词作伴随状语；削弱土壤功能=妨碍其能力 decreases the life in soil, __(34)__ the ability of soils to absorb carbon or retain water，主句说减少土壤生命，分词层进一步说**妨碍**土壤吸收碳/保水的能力；hampering（妨碍）与 reducing（减少）在 and 前后形成同义递进，语义、形态都对齐。",
+      "wrongOptionNotes": {
+        "M": "旋转土壤能力语义不通。rotating the ability of soils（旋转土壤能力）搭配不成立；rotating 通常用于轮作（rotating crops）等，与本句负面后果链脱节。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-a/",
+        "answer": "G",
+        "raw": "G) hampering"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/blank",
+        "answer": "G",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 35,
+      "localNumber": 10,
+      "section": "A",
+      "articleIndex": 1,
+      "stem": "students working with HFC help out with ____35____ the campus grounds",
+      "options": {
+        "A": "aesthetic",
+        "B": "chronic",
+        "C": "contaminated",
+        "D": "conventionally",
+        "E": "emissions",
+        "F": "environment",
+        "G": "hampering",
+        "H": "incidentally",
+        "I": "infringement",
+        "J": "intrigued",
+        "K": "juvenile",
+        "L": "outlet",
+        "M": "rotating",
+        "N": "vibrations",
+        "O": "weeding"
+      },
+      "answer": "O",
+      "answerText": "weeding",
+      "locatingSentence": "Instead of using toxic chemicals, students working with HFC help out with ____35____ the campus grounds.",
+      "locatingSentenceIndex": 14,
+      "judgmentSentence": "Instead of using toxic chemicals, students working with HFC help out with ____35____ the campus grounds.",
+      "judgmentSentenceIndex": 14,
+      "explanation": "with 后接动名词作宾语；替代农药=人工除草 上文 Instead of using toxic chemicals 明示是有毒化学品的**替代方案**——既然不喷除草剂，那学生帮忙做的就是**人工除草**（weeding）。weed the campus grounds（给校园场地除草）也是该词的典型搭配。",
+      "wrongOptionNotes": {
+        "G": "妨碍校园场地语义颠倒。hampering the campus grounds（妨碍校园场地）语义荒谬，且学生'帮忙'不可能是'妨碍'，与 help out 的色彩反向。",
+        "M": "轮作场地与替代农药无关。rotating the campus grounds（旋转/轮换校园场地）语义牵强，与上文'不用化学药品'的对照逻辑接不上。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-a/",
+        "answer": "O",
+        "raw": "O) weeding"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/blank",
+        "answer": "O",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 36,
+      "localNumber": 11,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "People going to the library in search of information can build connections with each other there.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N"
+      },
+      "answer": "G",
+      "answerText": "Paragraph G",
+      "locatingSentence": "In the words of Robert Putnam, \"People may go to the library looking mainly for information, but they find each other there.\"",
+      "locatingSentenceIndex": 25,
+      "judgmentSentence": "In the words of Robert Putnam, \"People may go to the library looking mainly for information, but they find each other there.\"",
+      "judgmentSentenceIndex": 25,
+      "explanation": "找信息却建立彼此联系；People going to the library in search of information ↔ People may go to the library looking mainly for information \"寻找信息\"原样同义 can build connections with each other there ↔ they find each other there \"找到彼此\"=\"建立连接\"",
+      "wrongOptionNotes": {
+        "A": "A段：仅泛谈图书馆价值被低估及充当文化中心的角色，未提及查信息者彼此建立联系，属答非所问",
+        "B": "B段：仅泛谈图书馆价值被低估及充当文化中心的角色，未提及查信息者彼此建立联系，属答非所问",
+        "C": "C段：讲图书馆作为社区建设者鼓励馆员合作，张冠李戴，将馆员间联系误作读者间联系",
+        "D": "D段：谈图书馆带动周边经济，无中生有",
+        "E": "E段：论图书馆推动可持续发展与环保，偷换概念，把人际联系换成生态议题"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-b/",
+        "answer": "G",
+        "raw": "G"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/match",
+        "answer": "G",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 37,
+      "localNumber": 12,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "According to advocates of libraries as community builders, librarians are not doing their job well if they do not change their communities.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N"
+      },
+      "answer": "C",
+      "answerText": "Paragraph C",
+      "locatingSentence": "Supporters of libraries as community builders claim that unless you are out there changing neighborhoods, you are not completing the work you are to do.",
+      "locatingSentenceIndex": 12,
+      "judgmentSentence": "Supporters of libraries as community builders claim that unless you are out there changing neighborhoods, you are not completing the work you are to do.",
+      "judgmentSentenceIndex": 12,
+      "explanation": "倡导者 + 不改变社区即未尽职；advocates of libraries as community builders ↔ Supporters of libraries as community builders advocates ↔ Supporters 同义 librarians are not doing their job well if they do not change their communities ↔ unless you are out there changing neighborhoods, you are not completing the work you are to do unless 双否定 ↔ if not 肯定条件",
+      "wrongOptionNotes": {
+        "A": "A段：仅泛论图书馆价值被低估，未提及改变社区与履职的关系，属无中生有",
+        "B": "B 段虽然出现 community builders 这个标签，但没有任何\"不改变社区就没做好工作\"的主张，缺第二层指纹。",
+        "D": "D段：讨论图书馆吸引人流促进经济发展，与改变社区完成工作无关，属张冠李戴",
+        "E": "E段：聚焦环保与可持续发展，偷换\"community building\"概念"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-b/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/match",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 38,
+      "localNumber": 13,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "With the costs of education continually rising, public libraries remain places where all people can have access to education.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N"
+      },
+      "answer": "I",
+      "answerText": "Paragraph I",
+      "locatingSentence": "In a time when education is increasingly expensive, public libraries provide information and educational opportunities free for all people, regardless of their socio-economic status.",
+      "locatingSentenceIndex": 30,
+      "judgmentSentence": "In a time when education is increasingly expensive, public libraries provide information and educational opportunities free for all people, regardless of their socio-economic status.",
+      "judgmentSentenceIndex": 30,
+      "explanation": "教育成本上升 + 人人可获取教育；With the costs of education continually rising ↔ In a time when education is increasingly expensive \"成本上升\"=\"越来越贵\"名词化重构 public libraries remain places where all people can have access to education ↔ public libraries provide information and educational opportunities free for all people, regardless of their socio-economic status \"人人有教育机会\"原样同义",
+      "wrongOptionNotes": {
+        "A": "A段：仅泛谈图书馆价值被低估，未提教育费用，属无中生有",
+        "B": "B段：谈社区建设、艺术中心等功能，未对应教育成本，属答非所问",
+        "C": "C段：聚焦社区营造与馆员合作，偷换“教育机会”为“社区服务”",
+        "D": "D段：讲拉动周边经济，张冠李戴",
+        "E": "E段：谈可持续发展与环保城市，过度推理且偏离题干",
+        "H": "H 段谈的是 concerts, author visits, and gallery displays 这种文化活动免费，不是 education；少了\"教育越来越贵\"的前提，整句对不上。",
+        "L": "L 段聚焦 students 与 tutoring, homework help programs, and summer reading programs，未提及\"教育成本不断上升\"作为整体前提，且适用人群是学生不是所有人。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-b/",
+        "answer": "I",
+        "raw": "I"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/match",
+        "answer": "I",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 39,
+      "localNumber": 14,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Libraries draw large crowds, thus creating lots of business opportunities in neighboring areas.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N"
+      },
+      "answer": "D",
+      "answerText": "Paragraph D",
+      "locatingSentence": "Like a major department store in a mall, libraries attract large numbers of people, creating economic opportunities for numerous businesses and organizations in the surrounding area.",
+      "locatingSentenceIndex": 15,
+      "judgmentSentence": "Like a major department store in a mall, libraries attract large numbers of people, creating economic opportunities for numerous businesses and organizations in the surrounding area.",
+      "judgmentSentenceIndex": 15,
+      "explanation": "吸引人流 + 周边商机；Libraries draw large crowds ↔ libraries attract large numbers of people draw=attract，crowds=large numbers of people creating lots of business opportunities in neighboring areas ↔ creating economic opportunities for numerous businesses and organizations in the surrounding area business=economic for businesses，neighboring=surrounding",
+      "wrongOptionNotes": {
+        "A": "A段：仅说图书馆价值被低估，未提吸引人群，属无中生有",
+        "B": "B段：谈图书馆是社区建设者与艺术中心，未涉经济机会，属答非所问",
+        "C": "C段：强调图书馆建设社区与支持地方文化，未提带动周边商业，属偷换概念",
+        "E": "E段：聚焦图书馆推动可持续发展与环保城市，与题干商业机会无关，属张冠李戴"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-b/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/match",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 40,
+      "localNumber": 15,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "With the world more and more digitalized, people sometimes underestimate the role of libraries as community and cultural centers.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N"
+      },
+      "answer": "A",
+      "answerText": "Paragraph A",
+      "locatingSentence": "But in an increasingly digital world, we see the role of libraries as community and cultural centers at times undervalued.",
+      "locatingSentenceIndex": 2,
+      "judgmentSentence": "But in an increasingly digital world, we see the role of libraries as community and cultural centers at times undervalued.",
+      "judgmentSentenceIndex": 2,
+      "explanation": "世界数字化 + 角色被低估；With the world more and more digitalized ↔ in an increasingly digital world \"日益数字化\"原样同义 people sometimes underestimate the role of libraries as community and cultural centers ↔ we see the role of libraries as community and cultural centers at times undervalued underestimate=undervalued，sometimes=at times",
+      "wrongOptionNotes": {
+        "B": "B段：仅总述图书馆价值，未提数字化背景下被低估，属答非所问",
+        "C": "C段：讲图书馆作为社区建设者的具体工作，无中生有",
+        "D": "D段：强调图书馆带动经济发展，偷换概念",
+        "E": "E段：聚焦图书馆推动环保与可持续发展，张冠李戴"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-b/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/match",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 41,
+      "localNumber": 16,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Various programs organized by public libraries for children and adolescents help narrow the gap between students from varying economic backgrounds.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N"
+      },
+      "answer": "L",
+      "answerText": "Paragraph L",
+      "locatingSentence": "Free tutoring, homework help programs, and summer reading programs for kids and teens help bridge the economic divide that impacts students' academic performance.",
+      "locatingSentenceIndex": 41,
+      "judgmentSentence": "Free tutoring, homework help programs, and summer reading programs for kids and teens help bridge the economic divide that impacts students' academic performance.",
+      "judgmentSentenceIndex": 41,
+      "explanation": "面向儿童青少年的项目 + 缩小经济差距；Various programs organized by public libraries for children and adolescents ↔ Free tutoring, homework help programs, and summer reading programs for kids and teens 上位词 programs 总括多个具体项目 narrow the gap between students from varying economic backgrounds ↔ bridge the economic divide that impacts students' academic performance narrow=bridge，gap=divide",
+      "wrongOptionNotes": {
+        "A": "A段：仅总述图书馆价值被低估，未提及学生经济差距，属无中生有",
+        "B": "B段：强调图书馆是社区建设者和艺术中心，未涉及儿童教育项目，属答非所问",
+        "C": "C段：讨论图书馆作为社区建设者的合作与邻里强化，未提及缩小学生差距，属偷换概念",
+        "D": "D段：侧重图书馆带动周边经济发展，与青少年教育无关，属张冠李戴",
+        "E": "E段：聚焦图书馆推动城市可持续发展，未涉及学生群体，属过度推理",
+        "M": "M 段聚焦 children learn to share, to be engaged in their communities, to participate in the arts，与题干\"缩小经济差距\"无对应。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-b/",
+        "answer": "L",
+        "raw": "L"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/match",
+        "answer": "L",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 42,
+      "localNumber": 17,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "In an organized archive, people can do research on their family history and find out how their ancestors came to settle in the new land.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N"
+      },
+      "answer": "F",
+      "answerText": "Paragraph F",
+      "locatingSentence": "An organized archive is a place where people can research their ancestry and immigration history, do environmental research, and more.",
+      "locatingSentenceIndex": 22,
+      "judgmentSentence": "An organized archive is a place where people can research their ancestry and immigration history, do environmental research, and more.",
+      "judgmentSentenceIndex": 22,
+      "explanation": "档案 + 家族史 + 祖辈如何来到新土地；In an organized archive ↔ An organized archive is a place 原样复现 people can do research on their family history ↔ people can research their ancestry family history=ancestry find out how their ancestors came to settle in the new land ↔ immigration history \"移民史\"= 祖辈如何来到新土地",
+      "wrongOptionNotes": {
+        "A": "A段：仅谈图书馆价值被低估，B段泛论社区建设者与艺术中心，C段讲社区营造与伙伴关系，D段论图书馆带动区域经济，E段谈可持续发展与环保城市，均未提及档案、族谱或移民史，属无中生有、答非所问"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-b/",
+        "answer": "F",
+        "raw": "F"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/match",
+        "answer": "F",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 43,
+      "localNumber": 18,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Public libraries organize cultural events, often allowing people of different income levels to attend free of charge.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N"
+      },
+      "answer": "H",
+      "answerText": "Paragraph H",
+      "locatingSentence": "Despite the rising costs of concert and theater tickets, public library events (including concerts, author visits, and gallery displays) are often offered free of charge, enabling people of any income level to attend.",
+      "locatingSentenceIndex": 27,
+      "judgmentSentence": "Despite the rising costs of concert and theater tickets, public library events (including concerts, author visits, and gallery displays) are often offered free of charge, enabling people of any income level to attend.",
+      "judgmentSentenceIndex": 27,
+      "explanation": "文化活动 + 不同收入层次免费参与；Public libraries organize cultural events ↔ public library events (including concerts, author visits, and gallery displays) cultural events 上位概括 allowing people of different income levels to attend free of charge ↔ offered free of charge, enabling people of any income level to attend allowing=enabling，different=any income level",
+      "wrongOptionNotes": {
+        "A": "A段：均未提及文化活动免费开放，属无中生有",
+        "B": "B段：均未提及文化活动免费开放，属无中生有",
+        "C": "C段：均未提及文化活动免费开放，属无中生有",
+        "D": "D段：均未提及文化活动免费开放，属无中生有",
+        "E": "E段：均未提及文化活动免费开放，属无中生有",
+        "F": "F段：内容不在所给原文范围，无法对应题干信息，属答非所问",
+        "G": "G段：内容不在所给原文范围，无法对应题干信息，属答非所问",
+        "I": "I 段谈的是 provide information and educational opportunities free for all people，与题干 cultural events 对象不一致。",
+        "J": "J段：内容不在所给原文范围，无法对应题干信息，属答非所问",
+        "K": "K段：内容不在所给原文范围，无法对应题干信息，属答非所问",
+        "L": "L段：内容不在所给原文范围，无法对应题干信息，属答非所问",
+        "M": "M段：内容不在所给原文范围，无法对应题干信息，属答非所问",
+        "N": "N段：内容不在所给原文范围，无法对应题干信息，属答非所问"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-b/",
+        "answer": "H",
+        "raw": "H"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/match",
+        "answer": "H",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 44,
+      "localNumber": 19,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Besides being an information provider, the library performs many other important services for the community.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N"
+      },
+      "answer": "B",
+      "answerText": "Paragraph B",
+      "locatingSentence": "More than just books and banks of computers, libraries are still places where individuals gather to explore, interact, and imagine.",
+      "locatingSentenceIndex": 6,
+      "judgmentSentence": "More than just books and banks of computers, libraries are still places where individuals gather to explore, interact, and imagine.",
+      "judgmentSentenceIndex": 6,
+      "explanation": "信息提供者之外的多重服务；Besides being an information provider ↔ More than just books and banks of computers besides=more than just，两种总览结构互替 the library performs many other important services for the community ↔ Libraries serve in these capacities and are more than just about information performs many other services=serve in these capacities + more than information",
+      "wrongOptionNotes": {
+        "A": "A 段 we see the role of libraries as community and cultural centers at times undervalued 谈的是评价（低估），而非\"列举信息以外的多种服务\"。",
+        "C": "C段：聚焦“community builders”单一维度，无法概括“many other services”，属以偏概全",
+        "D": "D段：讲图书馆带动周边经济，属偷换概念",
+        "E": "E段：谈环保与可持续发展，题干未涉及，属无中生有",
+        "N": "N 段 These examples are just a few of the many amazing things that public libraries around the United States (and the world) are doing to build and maintain strong community connections 落点是\"鼓励复制 + 说服领导\"，与题干的总览主张不一致。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-b/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/match",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 45,
+      "localNumber": 20,
+      "section": "B",
+      "articleIndex": 1,
+      "stem": "Public libraries can help build small communities of people with different backgrounds and ideologies.",
+      "options": {
+        "A": "Paragraph A",
+        "B": "Paragraph B",
+        "C": "Paragraph C",
+        "D": "Paragraph D",
+        "E": "Paragraph E",
+        "F": "Paragraph F",
+        "G": "Paragraph G",
+        "H": "Paragraph H",
+        "I": "Paragraph I",
+        "J": "Paragraph J",
+        "K": "Paragraph K",
+        "L": "Paragraph L",
+        "M": "Paragraph M",
+        "N": "Paragraph N"
+      },
+      "answer": "K",
+      "answerText": "Paragraph K",
+      "locatingSentence": "Public libraries, through such programs as The Human Library and Socrates Café, can help build small communities of difference that encourage people to interact with and learn from each other through dialogue.",
+      "locatingSentenceIndex": 39,
+      "judgmentSentence": "Public libraries, through such programs as The Human Library and Socrates Café, can help build small communities of difference that encourage people to interact with and learn from each other through dialogue.",
+      "judgmentSentenceIndex": 39,
+      "explanation": "不同背景与意识形态的小型社区；build small communities of people with different backgrounds and ideologies ↔ build small communities of difference of difference 展开为 of people with different... Public libraries can help ↔ Public libraries, through such programs as The Human Library and Socrates Café, can help 原样复现",
+      "wrongOptionNotes": {
+        "G": "G 段 community-building connections are happening all the time 强调的是\"找信息 → 找到彼此\"的反差，与题干\"不同背景与意识形态\"的限定不一致。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-b/",
+        "answer": "K",
+        "raw": "K"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/match",
+        "answer": "K",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 46,
+      "localNumber": 21,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What does the U.S. secretary of education say in his open letter?",
+      "options": {
+        "A": "It is of vital importance to respond promptly to the school absence crisis.",
+        "B": "The academic performance of chronically absent students is deplorable.",
+        "C": "Low academic achievement is mainly attributed to school absences.",
+        "D": "The effect of school absences on American education is worrisome."
+      },
+      "answer": "C",
+      "answerText": "Low academic achievement is mainly attributed to school absences.",
+      "locatingSentence": "His open letter stated that missing 10% of school days in a year for any reason—excused or unexcused—is a primary cause of low academic achievement.",
+      "locatingSentenceIndex": 5,
+      "judgmentSentence": "missing 10% of school days in a year for any reason",
+      "judgmentSentenceIndex": 5,
+      "explanation": "What does the U.S. secretary of education say in his open letter? 问的是某人具体说的内容，答案就在原文某句话里，不需推断。；结构是 What does the U.S. secretary of education say in his open letter?——典型 what 引导的特殊疑问句，主语 the U.S. secretary of education，谓语 say，介词短语 in his open letter 限定 say 的发生场景；无从句、无否定、无陷阱。；C 项把 missing 10% of school days … is a primary cause of low academic achievement 的主动因果倒装为 \"低学业主要归因于缺课\" 的被动因果，与预判 \"缺课是学业差的主因\" 完全吻合。",
+      "wrongOptionNotes": {
+        "A": "过度推断。公开信里没有任何关于 \"必须迅速回应\" 的话——urging communities to support every student 是劝学校社区支持学生出勤，不是对 respond promptly 的呼吁；A 项把作者（urging）的动作改写成信件内容，且加了原文没有的 \"vital importance / promptly\" 程度词。",
+        "B": "偷换概念。deplored 在原文里描述的是 Education officials 对 \"all this missed instruction\" 的态度，B 项把它偷换成了 \"chronically absent students 的 academic performance is deplorable\"——主语从 \"缺课现象\" 偷换成 \"学生的学业表现\"，evaluatee 错位。",
+        "D": "张冠李戴。公开信原文用 primary cause 的客观因果定性，并未对 \"school absences 对美国教育的影响\" 作 worrisome 这种情感色彩评价——D 项把 Worrying 段的句首词搬到这里，但那是作者对 \"担心缺勤\" 的转述，并非教育部长公开信的内容。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-c/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/reading-1",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 47,
+      "localNumber": 22,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What do the authors find about school absences?",
+      "options": {
+        "A": "Excused school absences have little impact on children's learning.",
+        "B": "There is little difference between unexcused and excused absences.",
+        "C": "Excused absences lead to comparatively better school performance.",
+        "D": "Unexcused absences are a big challenge to both schools and families."
+      },
+      "answer": "A",
+      "answerText": "Excused school absences have little impact on children's learning.",
+      "locatingSentence": "We find that absences excused by a parent do little to harm children's learning.",
+      "locatingSentenceIndex": 11,
+      "judgmentSentence": "do little to harm children's learning",
+      "judgmentSentenceIndex": 11,
+      "explanation": "What do the authors find about school absences? 问的是作者的客观发现，原文必有对应陈述句，不属于推断。；结构是 What do the authors find about school absences?——What 作 find 的宾语，主语 the authors，介词短语 about school absences 限定 find 的话题范围；句法简单，没有陷阱。；A 项是 P6 第一句的字面同义改写——主语 excused absences、谓语 do little to harm 全部一一对应，无任何添加或扭曲，与预判完全吻合。",
+      "wrongOptionNotes": {
+        "B": "与原文相反。原文 the average child with even just one unexcused absence does much worse academically than peers with none 明确指出 unexcused 与 excused 差异很大——B 项 little difference 与原文 much worse 直接相反。",
+        "C": "过度推断。原文只说 excused absences do little to harm、有 excused 缺勤的孩子 have test scores equal to their peers who have no absences——是 \"equal to\"（相当），不是 comparatively better（相对更好）。\"持平\" 被悄悄抬升为 \"更好\"。",
+        "D": "答非所问。Unexcused absences are a big challenge to both schools and families 谈的是 unexcused 对学校和家庭构成挑战——题干 Q47 问的是 \"authors 关于 school absences 的发现\"，作者的核心发现是 excused 不损学（P6），而非 unexcused 对学校家庭有多挑战。话题偏离。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-c/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/reading-1",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 48,
+      "localNumber": 23,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What do the authors believe concerning unexcused school absences?",
+      "options": {
+        "A": "They are likely to cause a decrease in students' academic achievements due to missed instruction.",
+        "B": "They point directly to many of the out-of-school challenges confronting children and their families.",
+        "C": "They are matters the American government typically ignores when formulating educational policies.",
+        "D": "They give a clear signal to children and their families of the crises they are likely to face in the future."
+      },
+      "answer": "B",
+      "answerText": "They point directly to many of the out-of-school challenges confronting children and their families.",
+      "locatingSentence": "We believe unexcused absence is a strong signal of the many challenges children and families face, including economic and medical hardships.",
+      "locatingSentenceIndex": 14,
+      "judgmentSentence": "the many challenges children and families face",
+      "judgmentSentenceIndex": 14,
+      "explanation": "What do the authors believe concerning unexcused school absences? 问的是作者已经明说的观点，原文有原句，属于细节题。；结构是 What do the authors believe concerning unexcused school absences?——concerning 等于 about，是介词，引出讨论对象；与 Q47 唯一的差异在限定词 unexcused，读题时务必圈出。；B 项把 is a strong signal of 改写为 point directly to——\"信号\" 与 \"指向\" 是六级常见的隐喻互换，与预判 \"无故缺勤指向校外挑战\" 完全吻合。",
+      "wrongOptionNotes": {
+        "A": "与原文相反。They are likely to cause a decrease in students' academic achievements due to missed instruction 是作者明确反对的观点——It matters less as a cause of lower student achievement due to missed instruction 中 \"matters less as a cause\" 直接否定了 \"缺课通过 missed instruction 导致学业下降\" 这一因果。A 项把作者反对的观点扣给作者本人。",
+        "C": "无中生有。原文未说政府 typically ignores unexcused absences——恰恰相反，P10 说政策 hold schools and families accountable for the days children miss，是 \"管太严\" 而非 \"忽视\"。C 项凭空捏造 \"政府忽视\" 这一事实。",
+        "D": "偷换概念。原文 is a strong signal of the many challenges children and families face 用一般现在时 face，指 \"当下面对\" 的挑战；D 项改成 the crises they are likely to face in the future 把时间挪到未来——把 \"反映当下危机\" 偷换成 \"预测未来危机\"。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-c/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/reading-1",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 49,
+      "localNumber": 24,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What is the assumption underlying education policies in the U.S.?",
+      "options": {
+        "A": "Children's academic performance depends on reducing the number of absences.",
+        "B": "Schools can boost children's academic performance by effective intervention.",
+        "C": "Schools as well as families should be held responsible for out-of-school crises.",
+        "D": "Children's academic performance is closely related to the quality of instruction."
+      },
+      "answer": "B",
+      "answerText": "Schools can boost children's academic performance by effective intervention.",
+      "locatingSentence": "They also assume that schools will be able to effectively intervene by reducing student absences.",
+      "locatingSentenceIndex": 22,
+      "judgmentSentence": "schools will be able to effectively intervene",
+      "judgmentSentenceIndex": 22,
+      "explanation": "What is the assumption underlying education policies in the U.S.? 问的是原文已经写明的预设，不是要读者推断政策背后的隐含逻辑。；结构是 What is the assumption underlying education policies in the U.S.?——主语是 the assumption，underlying 是现在分词作后置定语（= that underlies），限定 assumption 是 \"作为政策基础的\" 那种预设；不要把 underlying 误读为时间状语。；B 项把第二个 assume（学校能有效干预）与前一句的因果（缺课损学业）合起来——干预 → 减少缺勤 → 提升学业，是政策预设的完整逻辑，与预判吻合。",
+      "wrongOptionNotes": {
+        "A": "偷换概念。原文 missing school for any reason harms children academically 是 \"缺课损学业\"——A 项 Children's academic performance depends on reducing the number of absences 把它倒过来说 \"学业取决于减少缺勤\"，表面相近但因果主语错位：原文主语是 \"缺课\"，A 项主语变成 \"学业\"，且 depends on 把单向因果偷换为 \"取决于\" 这一更强的依存关系。",
+        "C": "张冠李戴。原文 hold schools and families accountable for the days children miss 说政策让学校和家庭对 \"缺课天数\" 负责，而不是对 out-of-school crises 负责——\"out-of-school crises\" 是 out-of-school challenges 里的概念，C 项把它扣到了 \"政策让学校家庭负责的对象\" 头上，移花接木。",
+        "D": "无中生有。原文从头到尾在讨论 attendance / absences / missed instruction（错过的教学），从未讨论 the quality of instruction（教学质量）——D 项凭空引入 \"教学质量\" 概念，与原文核心论域无关。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-c/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/reading-1",
+        "answer": "A",
+        "answerMatches": false
+      },
+      "verificationMethod": "verified-by-adjudication",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "第11段明确写 schools will be able to effectively intervene by reducing student absences，并把它与前一句的缺课损害学业相连，B项完整复述该预设。",
+      "originalPaperEvidence": {
+        "path": "text/2025-06-1_03_仔细阅读第1篇.txt",
+        "quotes": [
+          "These policies assume that missing school for any reason harms children academically because they are missing classroom instruction.",
+          "They also assume that schools will be able to effectively intervene by reducing"
+        ]
+      },
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 50,
+      "localNumber": 25,
+      "section": "C",
+      "articleIndex": 1,
+      "stem": "What do the authors suggest doing regarding school absences?",
+      "options": {
+        "A": "Identifying their underlying causes.",
+        "B": "Reframing school attendance policies.",
+        "C": "Directing resources to helping needy children.",
+        "D": "Pressuring schools to reduce unexcused ones."
+      },
+      "answer": "C",
+      "answerText": "Directing resources to helping needy children.",
+      "locatingSentence": "We instead suggest using unexcused absence from school as a signal to channel resources to the children and families who need them most.",
+      "locatingSentenceIndex": 25,
+      "judgmentSentence": "the children and families who need them most",
+      "judgmentSentenceIndex": 25,
+      "explanation": "What do the authors suggest doing regarding school absences? 问的是作者明说的建议，原文有原句，不需推断。；结构是 What do the authors suggest doing regarding school absences?——suggest doing 是 suggest 接动名词的固定搭配，What 在动名词 doing 后充当宾语；regarding = about，限定话题。结构平铺直叙，无陷阱。；C 项把 channel resources to 直接对应 Directing resources to，把 who need them most 压缩为 needy——两步同义改写都是六级高频考法，与预判完全吻合。",
+      "wrongOptionNotes": {
+        "A": "答非所问。原文 P13 的建议是 \"把 unexcused absence 当信号 → 把资源调配给需要者\"，不是 Identifying their underlying causes（找缺勤的根本原因）——作者已经在前文给出原因（家庭/社区危机），末段不再建议 \"找原因\"，而是 \"用信号导资源\"。",
+        "B": "过度推断。原文 P10–P12 批评了现行政策，但 We instead suggest 的建议内容是 \"用 unexcused absence 当信号导资源\"，而不是 Reframing school attendance policies（重构考勤政策）——作者直接给出替代做法，没把 \"重构政策\" 作为建议本身提出。",
+        "D": "与原文相反。原文 P12 明确指出现行政策 pressuring schools who serve them to get students to school more often 是负面后果，作者是 \"批评施压\"——D 项 Pressuring schools to reduce unexcused ones 反而把 \"施压学校\" 作为作者的建议，与原文立场完全相反。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-c/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/reading-1",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 51,
+      "localNumber": 26,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What did the author advise people do for almost a decade?",
+      "options": {
+        "A": "Figure out what is the most fascinating job.",
+        "B": "Follow widely accepted career counsel.",
+        "C": "Pursue their careers with passion.",
+        "D": "Do whatever they are zealous for."
+      },
+      "answer": "D",
+      "answerText": "Do whatever they are zealous for.",
+      "locatingSentence": "For almost a decade, I told everyone I encountered that they should do the same. \"Follow your passion,\" I counseled. \"You can figure out the employment stuff later.\"",
+      "locatingSentenceIndex": 3,
+      "judgmentSentence": "Follow your passion",
+      "judgmentSentenceIndex": 4,
+      "explanation": "What did the author advise people do for almost a decade 用 What did 直接问事实，没有 infer/suggest/imply/mainly about 等推断或主旨信号。；What did the author advise people do for almost a decade 是 What 引导的特殊疑问句，主干 the author advise people do，其中 advise people do 是 advise 后接省略 to 的不定式（口语化结构，do 前无 to），for almost a decade 是时间状语修饰整个动作，无陷阱。；预判答案是『追随激情/做自己热爱的事』，Do whatever they are zealous for 用 zealous for 同义替换 passion，正中预判。",
+      "wrongOptionNotes": {
+        "A": "偷换概念。Figure out what is the most fascinating job 把 fascinated 这个形容作者自己研究方向的词嫁接到 job 上，原文 P2 是作者劝别人 follow passion，不是劝别人去找最有趣的工作。",
+        "B": "张冠李戴。Follow widely accepted career counsel 把作者自己当年发出的建议描述为去跟随别人的建议，但原文 I counseled 表明作者本人就是 counsel 的发出者。",
+        "C": "偷换概念。Pursue their careers with passion 是『用激情去追求事业』，原文是『追随你的激情』，二者并不等价：前者是把激情当工作态度，后者是把激情当工作方向。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-c-2/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/reading-2",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 52,
+      "localNumber": 27,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "How did the author feel about the passion principle through his research?",
+      "options": {
+        "A": "He was astonished by its consequences.",
+        "B": "He was further convinced of its soundness.",
+        "C": "He was actually right to follow it through.",
+        "D": "He was struck by its broad popularity."
+      },
+      "answer": "A",
+      "answerText": "He was astonished by its consequences.",
+      "locatingSentence": "I was stunned by what I found out about this principle in the research for my new book.",
+      "locatingSentenceIndex": 8,
+      "judgmentSentence": "I was stunned by what I found out",
+      "judgmentSentenceIndex": 8,
+      "explanation": "How did the author feel about the passion principle through his research 直接问研究后的具体感受，是有明确指向的事实题。；How did the author feel about the passion principle through his research 是 How 引导的特殊疑问句，主干 the author feel about the passion principle，through his research 作方式状语，限定感受产生的途径，无陷阱。；预判是『被研究发现震惊』，astonished by its consequences 把震惊源具体落到 consequences 上，与原文 P7 起列举的负面后果一致。",
+      "wrongOptionNotes": {
+        "B": "与原文相反。He was further convinced of its soundness 说作者更加确信激情原则的正确性，但原文 how problematic it really was 与 stunned 均显示作者发现了它的问题，立场是反向的。",
+        "C": "与原文相反。He was actually right to follow it through 说作者证实自己当初跟随激情是对的，但原文 does not necessarily lead to fulfillment 表明作者得出的是『追随激情未必带来满足』的反思结论，并非自我肯定。",
+        "D": "答非所问。He was struck by its broad popularity 把震惊对象错挂到『大众接受度』上，但题干问的是 through his research，原文 P5 谈大众接受度但用的是中性动词 hold... in high regard，作者并未对此 struck。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-c-2/",
+        "answer": "A",
+        "raw": "A"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/reading-2",
+        "answer": "A",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 53,
+      "localNumber": 28,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What is important to turning one's passion into a stable, good-paying job?",
+      "options": {
+        "A": "Willingness to take unpaid internships and low-paying jobs.",
+        "B": "Full academic preparedness and sound career counseling.",
+        "C": "Hard work and sacrifice of leisure time.",
+        "D": "Financial backing and social connections."
+      },
+      "answer": "D",
+      "answerText": "Financial backing and social connections.",
+      "locatingSentence": "Passion-seekers from wealthy families are better able to wait until a job they are passionate about comes along without worrying about student loans in the meantime. They are also better situated to take unpaid internships to get their foot in the door while their parents pay their rent. And they often have access to parents' social networks to help them find jobs.",
+      "locatingSentenceIndex": 15,
+      "judgmentSentence": "wait until a job they are passionate about comes along without worrying about student loans",
+      "judgmentSentenceIndex": 15,
+      "explanation": "What is important to turning one's passion into a stable, good-paying job 问的是某事的关键条件，是事实层面的细节题。；What is important to turning one's passion into a stable, good-paying job 中 turning... job 是动名词短语作介词 to 的宾语，a stable, good-paying job 中两个形容词并列修饰 job，无陷阱。；预判要点是经济和人脉两个维度，Financial backing and social connections 一项即覆盖两条，是与原文论据结构最完整匹配的概括。",
+      "wrongOptionNotes": {
+        "A": "偷换概念。Willingness to take unpaid internships and low-paying jobs 把『愿意做无薪实习和低薪工作』当成转化成功的关键，但原文里无薪实习是富裕者的专利（while their parents pay their rent），而低薪非技能岗位则是工薪阶层 end up in low-paying unskilled jobs 的不利结局，二者都不是『成功条件』。",
+        "B": "无中生有。Full academic preparedness and sound career counseling 提到的『学业准备充分』在 P8 中根本没有任何线索；P9 虽出现 career counselors 但是被批评的对象、不是关键条件。",
+        "C": "张冠李戴。Hard work and sacrifice of leisure time 在原文中是 P10 雇主对激情员工的期待与员工实际付出的代价，与题 53 问的『把激情变成稳定高薪』的关键条件无关。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-c-2/",
+        "answer": "D",
+        "raw": "D"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/reading-2",
+        "answer": "D",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 54,
+      "localNumber": 29,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What happens when everyone is encouraged to follow their passion?",
+      "options": {
+        "A": "Many more career aspirants end up unemployed.",
+        "B": "People are less concerned with socioeconomic inequality.",
+        "C": "Socioeconomic inequality is likely to persist.",
+        "D": "Career counselors are going to lose credibility."
+      },
+      "answer": "C",
+      "answerText": "Socioeconomic inequality is likely to persist.",
+      "locatingSentence": "Colleges, workplaces and career counselors who promote the \"follow your passion\" path for everyone, without leveling the playing field, help perpetuate socioeconomic inequalities among career aspirants.",
+      "locatingSentenceIndex": 19,
+      "judgmentSentence": "help perpetuate socioeconomic inequalities",
+      "judgmentSentenceIndex": 19,
+      "explanation": "What happens when everyone is encouraged to follow their passion 问的是一个已发生在原文里的具体结果，不需推断。；What happens when everyone is encouraged to follow their passion 是 What 引导的疑问句加 when 时间从句，主干 What happens，everyone is encouraged to follow their passion 是被动语态从句，无陷阱。；预判结果是『不平等被延续』，C 用 persist 同义、用 is likely to 对应 help 的中等程度，结构性等值，是 54 的最佳概括。",
+      "wrongOptionNotes": {
+        "A": "无中生有。Many more career aspirants end up unemployed 中的『失业』在原文中没有出现，P8 只说工薪阶层会落入 low-paying unskilled jobs（低薪非技能岗），那是有工作而非失业。",
+        "B": "与原文相反。People are less concerned with socioeconomic inequality 说人们对不平等的关注度下降，原文 P9 说的是不平等本身被延续，并不涉及关注度的变化，且 less 反向于作者的批评立场。",
+        "D": "过度推断。Career counselors are going to lose credibility 推断职业顾问会失去公信力，原文 P9 只是批评他们推行『跟随激情』而不拉平起跑线，并未说他们会丧失公信力。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-c-2/",
+        "answer": "C",
+        "raw": "C"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/reading-2",
+        "answer": "C",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    },
+    {
+      "number": 55,
+      "localNumber": 30,
+      "section": "C",
+      "articleIndex": 2,
+      "stem": "What does the author say about employers of passionate workers?",
+      "options": {
+        "A": "They provide these workers with job stability and a good salary.",
+        "B": "They exploit these workers' passion to benefit themselves.",
+        "C": "They level the playing field for these workers to reach their goals.",
+        "D": "They encourage these workers to realize their aspirations."
+      },
+      "answer": "B",
+      "answerText": "They exploit these workers' passion to benefit themselves.",
+      "locatingSentence": "Employers of passionate workers do, too. Potential employers showed greater interest in passionate applicants in part because they believed the applicants would work hard at their jobs without expecting an increase in pay.",
+      "locatingSentenceIndex": 21,
+      "judgmentSentence": "work hard at their jobs without expecting an increase in pay",
+      "judgmentSentenceIndex": 22,
+      "explanation": "What does the author say about employers of passionate workers 问的是作者就特定对象明示了什么观点，属于事实定位类。；What does the author say about employers of passionate workers 主干 What does the author say about employers，of passionate workers 是 of 短语限定 employers 的范围（雇佣激情工作者的雇主），无陷阱。；预判定性为『雇主占便宜』，exploit 准确对应『利用他人 passion 为自己获利』，是对 P10 整段事实最贴近的概括。",
+      "wrongOptionNotes": {
+        "A": "与原文相反。They provide these workers with job stability and a good salary 说雇主给激情员工稳定和高薪，但 They even sacrifice a good salary, job stability 明示员工是在牺牲稳定和高薪、不是获得它。",
+        "C": "张冠李戴。They level the playing field for these workers to reach their goals 把『拉平起跑线』归给雇主，但原文 without leveling the playing field 表明这事根本没人做，更不是雇主在做。",
+        "D": "偷换概念。They encourage these workers to realize their aspirations 用『鼓励员工实现抱负』的正面表述粉饰雇主行为，但 P10 揭示的恰是雇主借此让员工 work hard... without expecting an increase in pay，本质是利用而非成就员工。"
+      },
+      "answerSourcePrimary": {
+        "name": "懒笔记",
+        "url": "https://english-exam.lazynote.cn/cet6/sections/2025-06-1/part3-section-c-2/",
+        "answer": "B",
+        "raw": "B"
+      },
+      "answerSourceCrossCheck": {
+        "name": "英语真题",
+        "paperId": 139,
+        "url": "https://www.yingyuzhenti.com/cet-6/papers/139/reading-2",
+        "answer": "B",
+        "answerMatches": true
+      },
+      "verificationMethod": "two-source-agreement",
+      "verificationStatus": "verified",
+      "unverifiedReasons": [],
+      "adjudicationReason": "",
+      "originalPaperEvidence": {},
+      "sourceSetMapping": {
+        "paperId": 139,
+        "similarity": 0.992,
+        "sectionSimilarity": {
+          "A": 0.994,
+          "B": 0.982,
+          "C1": 1.0,
+          "C2": 0.989
+        },
+        "minimumSectionSimilarity": 0.982,
+        "contentVerified": true,
+        "method": "Section A、B、C1、C2 全正文词面重合度匹配"
+      }
+    }
+  ],
+  "summary": {
+    "questionCount": 30,
+    "verifiedCount": 30,
+    "unverifiedCount": 0,
+    "rawScore": 248.5
+  }
+}
