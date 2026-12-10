@@ -620,6 +620,8 @@ function renderQuestionPreview() {
   const options = Object.entries(current.options || {}).map(([letter, text]) => {
     const item = node('li', '');
     const label = node('span', text, '');
+    const meaning = current.optionAnalysis?.translations?.[letter] || current.reviewNotes?.choices?.[letter];
+    if (meaning) label.dataset.choiceMeaning = meaning;
     if (!blind) renderHighlightedEnglish(label, text, 'option', letter);
     item.append(node('span', letter, 'option-letter'), label);
     return item;
@@ -693,6 +695,7 @@ function renderExplanation() {
     const head = node('div', '', 'option-detail-head');
     const title = node('div', '', 'option-detail-title');
     const optionText = node('span', '', 'option-text');
+    if (review.translation) optionText.dataset.choiceMeaning = review.translation;
     renderHighlightedEnglish(optionText, current.options[letter], 'option', letter);
     title.append(node('span', retryChoice === letter ? `你选的 ${letter}` : letter, 'option-letter'), optionText);
     head.append(title, node('span', review.verdict, `option-verdict${review.correct ? ' is-correct' : ''}`));

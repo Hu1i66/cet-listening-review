@@ -1,4 +1,4 @@
-import {translateSentence} from './sentence-translation.js?v=1';
+import {firstTranslation, translateSentence} from './sentence-translation.js?v=2';
 
 const MAX_SELECTION_LENGTH = 4000;
 const CACHE_KEY = 'cet-selection-translation-v2';
@@ -12,6 +12,7 @@ let currentText = '';
 let currentKey = '';
 let suppressHideUntil = 0;
 let lastRect = null;
+let placementFrame = 0;
 let siteDictionary = null;
 let dictionaryPromise = null;
 const translationCache = (() => {
@@ -44,7 +45,7 @@ function loadSiteDictionary() {
       return siteDictionary;
     })
     .catch(() => {
-      siteDictionary = null;
+      dictionaryPromise = null;
       return null;
     });
   return dictionaryPromise;
@@ -52,9 +53,7 @@ function loadSiteDictionary() {
 
 function scheduleDictionaryPreload() {
   if (navigator.connection?.saveData) return;
-  const start = () => setTimeout(loadSiteDictionary, 300);
-  if (document.readyState === 'complete') start();
-  else window.addEventListener('load', start, {once: true});
+  loadSiteDictionary();
 }
 
 function localTranslation(text) {
@@ -178,7 +177,9 @@ function selectedTextAndRect() {
     suffix.selectNodeContents(last);
     suffix.setStart(range.endContainer, range.endOffset);
     if (first !== last || /\s/.test(text)) {
-      if (/[A-Za-z]$/.test(prefix.toString()) && /^[A-Za-z]/.test(range.toString())) {
+      const badge = first.firstElementChild;
+      const leadingText = prefix.toString().slice(badge?.matches('.option-letter, .reading-option-letter, .paragraph-label') ? badge.textContent.length : 0);
+      if (/[A-Za-z]$/.test(leadingText) && /^[A-Za-z]/.test(range.toString())) {
         text = text.replace(/^[A-Za-z’'-]+[.,;:!?“”"'’)]*\s*/, '');
       }
       if (/^[A-Za-z]/.test(suffix.toString()) && /[A-Za-z]$/.test(range.toString())) {
@@ -207,16 +208,23 @@ function selectedTextAndRect() {
   const sentence = context.replace(/[【】]/g, '');
   const reference = phrase && context && (referenceTranslation(sentence) || referenceTranslation(first.textContent.slice(first.firstElementChild?.matches('.paragraph-label') ? first.firstElementChild.textContent.length : 0).trim()));
   const key = context ? JSON.stringify([text, context]) : text;
-  return {text, rect, context, key, reference};
+  const option = node?.closest('[data-choice-meaning]') || (first === last && first?.querySelector('[data-choice-meaning]'));
+  if (option && text === first?.textContent.trim()) text = option.textContent.trim();
+  const withoutStop = value => value.trim().replace(/[.!?]+$/, '');
+  const choiceMeaning = option && withoutStop(option.textContent) === withoutStop(text) ? option.dataset.choiceMeaning : '';
+  return {text, rect, context, key, reference, choiceMeaning};
 }
 
 function placePopover(rect) {
   if (!popover || !rect) return;
   lastRect = rect;
-  popover.style.visibility = 'hidden';
+  if (popover.hidden) popover.style.visibility = 'hidden';
   popover.hidden = false;
-  requestAnimationFrame(() => {
-    if (!popover || popover.hidden) return;
+  if (placementFrame) return;
+  placementFrame = requestAnimationFrame(() => {
+    placementFrame = 0;
+    if (popover.hidden || !lastRect) return;
+    const rect = lastRect;
     const margin = 10;
     const gap = 8;
     const box = popover.getBoundingClientRect();
@@ -252,7 +260,7 @@ function setResult(data) {
     list.append(item);
   }
   list.hidden = extra.length === 0;
-  const sourceLabel = data.source === 'context-gloss' ? '本句短语释义' : data.source === 'reference' ? '真题段落对照 · 懒笔记'
+  const sourceLabel = data.source === 'choice' ? '本题选项释义' : data.source === 'context-gloss' ? '本句短语释义' : data.source === 'reference' ? '真题段落对照 · 懒笔记'
     : data.source === 'google' ? 'Google 机器翻译'
     : data.source === 'local'
     ? '本地 CET 词库'
@@ -275,19 +283,19 @@ function setError(message = '暂时无法翻译，请稍后重试') {
   placePopover(lastRect);
 }
 
-async function requestTranslation(text, signal) {
-  try {
+function requestTranslation(text, signal) {
+  const fromSite = async active => {
     const response = await fetch(`/api/translate?q=${encodeURIComponent(text)}`, {
-      signal: AbortSignal.any([signal, AbortSignal.timeout(4500)]), headers: {Accept: 'application/json'},
+      signal: active, headers: {Accept: 'application/json'},
     });
-    if (response.ok) {
-      const data = await response.json();
-      if (data.translation || data.definitions?.length) return data;
-    }
-  } catch (error) {
-    if (signal.aborted) throw error;
-  }
-  return translateSentence(text, signal);
+    if (!response.ok) throw new Error('Translation unavailable');
+    const data = await response.json();
+    if (!data.translation && !data.definitions?.length) throw new Error('Empty translation');
+    return data;
+  };
+  // Give dictionary lookups time to return phonetics and definitions.
+  const delay = /^[A-Za-z]+(?:['’-][A-Za-z]+)*$/.test(text) ? 1500 : 400;
+  return firstTranslation(fromSite, active => translateSentence(text, active), signal, delay);
 }
 
 async function fetchTranslation(text, key, signal, reference) {
@@ -340,7 +348,7 @@ async function showContext(context, key, signal) {
   }
 }
 
-function showTranslation({text, rect, context, key, reference}) {
+function showTranslation({text, rect, context, key, reference, choiceMeaning}) {
   buildPopover();
   lastRect = rect;
   activeRequest?.abort();
@@ -364,6 +372,10 @@ function showTranslation({text, rect, context, key, reference}) {
   popover.classList.toggle('is-passage', text.length > 80);
   if (text.length > MAX_SELECTION_LENGTH) {
     setError('每次最多翻译 4000 个字符，请缩短选区。');
+    return;
+  }
+  if (choiceMeaning) {
+    setResult({query: text, translation: choiceMeaning, source: 'choice'});
     return;
   }
   const gloss = context && referenceTranslation(context);
@@ -391,21 +403,20 @@ function hidePopover() {
   activeRequest?.abort();
 }
 
-function scheduleSelectionCheck(delay = 80) {
-  window.clearTimeout(pendingTimer);
-  pendingTimer = window.setTimeout(() => {
-    const selected = selectedTextAndRect();
-    if (!selected) {
-      if (performance.now() > suppressHideUntil) hidePopover();
-      return;
-    }
-    if (selected.key === currentKey && popover && !popover.hidden) {
-      lastRect = selected.rect;
-      placePopover(selected.rect);
-      return;
-    }
+function checkSelection() {
+  const selected = selectedTextAndRect();
+  if (!selected) {
+    if (performance.now() > suppressHideUntil) hidePopover();
+  } else if (selected.key === currentKey && popover && !popover.hidden) {
+    placePopover(selected.rect);
+  } else {
     showTranslation(selected);
-  }, delay);
+  }
+}
+
+function scheduleSelectionCheck(delay) {
+  window.clearTimeout(pendingTimer);
+  pendingTimer = window.setTimeout(checkSelection, delay);
 }
 
 document.addEventListener('pointerdown', event => {
@@ -421,7 +432,10 @@ document.addEventListener('pointerdown', event => {
 document.addEventListener('pointercancel', () => { dragging = false; });
 document.addEventListener('pointerup', event => {
   dragging = false;
-  if (!popover?.contains(event.target)) scheduleSelectionCheck(16);
+  if (popover?.contains(event.target)) return;
+  window.clearTimeout(pendingTimer);
+  if (event.pointerType === 'mouse') checkSelection();
+  else scheduleSelectionCheck(16);
 }, true);
 
 document.addEventListener('selectionchange', () => { if (!dragging) scheduleSelectionCheck(40); });

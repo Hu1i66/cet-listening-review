@@ -32,25 +32,53 @@ async function memoryTranslation(query, signal) {
   return translation;
 }
 
-export async function translateSentence(query, signal) {
-  try {
-    const params = new URLSearchParams({client: 'gtx', sl: 'en', tl: 'zh-CN', dt: 't', q: query});
-    const response = await fetch('https://translate.googleapis.com/translate_a/single?' + params,
-      {signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(6000)]) : AbortSignal.timeout(6000)});
-    if (!response.ok) throw new Error('Translation unavailable');
-    const data = await response.json();
-    const translation = data[0].map(part => part[0] || '').join('').trim();
-    if (!/\p{Script=Han}/u.test(translation)) throw new Error('No Chinese translation');
-    return {query, translation, source: 'google'};
-  } catch (error) {
-    if (signal?.aborted) throw error;
-    const chunks = memoryChunks(query);
-    const translated = [];
-    for (let i = 0; i < chunks.length; i += 4) {
-      const timeout = AbortSignal.timeout(7000);
-      const batchSignal = signal ? AbortSignal.any([signal, timeout]) : timeout;
-      translated.push(...await Promise.all(chunks.slice(i, i + 4).map(text => memoryTranslation(text, batchSignal))));
-    }
-    return {query, translation: translated.join(''), source: 'mymemory'};
+async function googleTranslation(query, signal) {
+  const params = new URLSearchParams({client: 'gtx', sl: 'en', tl: 'zh-CN', dt: 't', q: query});
+  const response = await fetch('https://translate.googleapis.com/translate_a/single?' + params, {signal});
+  if (!response.ok) throw new Error('Translation unavailable');
+  const data = await response.json();
+  const translation = data[0].map(part => part[0] || '').join('').trim();
+  if (!/\p{Script=Han}/u.test(translation)) throw new Error('No Chinese translation');
+  return {query, translation, source: 'google'};
+}
+
+async function memorySentence(query, signal) {
+  const chunks = memoryChunks(query);
+  const translated = [];
+  for (let i = 0; i < chunks.length; i += 4) {
+    translated.push(...await Promise.all(chunks.slice(i, i + 4).map(text => memoryTranslation(text, signal))));
   }
+  return {query, translation: translated.join(''), source: 'mymemory'};
+}
+
+export async function firstTranslation(primaryRequest, backupRequest, signal, delay) {
+  const controller = new AbortController();
+  const signals = [controller.signal, AbortSignal.timeout(10000)];
+  if (signal) signals.push(signal);
+  const combined = AbortSignal.any(signals);
+  let release;
+  const gate = new Promise(resolve => { release = resolve; });
+  const timer = setTimeout(release, delay);
+  const primary = primaryRequest(combined).catch(error => {
+    release();
+    throw error;
+  });
+  try {
+    return await Promise.any([primary, gate.then(() => {
+      combined.throwIfAborted();
+      return backupRequest(combined);
+    })]);
+  } finally {
+    clearTimeout(timer);
+    controller.abort();
+    release();
+  }
+}
+
+export function translateSentence(query, signal) {
+  return firstTranslation(
+    active => googleTranslation(query, active),
+    active => memorySentence(query, active),
+    signal, 350,
+  );
 }
