@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8fc">
-  <title>六级阅读 · 定位复盘</title>
+  <title>六级阅读 · 真题复盘</title>
   <link rel="stylesheet" href="../style.css?v=20261210-9">
   <link rel="stylesheet" href="../selection-translate.css?v=20261210-3">
-  <link rel="stylesheet" href="reading.css?v=20261210-10">
-  <script type="module" src="app.js?v=20261210-17"></script>
+  <link rel="stylesheet" href="reading.css?v=20261210-11">
+  <script type="module" src="app.js?v=20261210-18"></script>
   <script type="module" src="../selection-translate.js?v=20261210-7"></script>
 </head>
 <body>
@@ -19,7 +19,7 @@
         <span class="mark" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Zm16 0A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5v-16Z"/></svg>
         </span>
-        <span>六级阅读 · 定位复盘</span>
+        <span>六级阅读 · 真题复盘</span>
       </a>
       <div class="reading-top-actions">
         <a class="button quiet-button" href="../">听力复盘</a>
@@ -32,7 +32,7 @@
   <main class="reading-main">
     <section id="loading" class="reading-loading" role="status" aria-live="polite">
       <span class="loading-spinner" aria-hidden="true"></span>
-      <div><strong>正在整理阅读真题</strong><span>载入文章、题目和定位依据…</span></div>
+      <div><strong>正在整理阅读真题</strong><span>载入文章和题目…</span></div>
     </section>
     <p id="load-error" class="status error-status" hidden></p>
 
@@ -40,7 +40,7 @@
       <div class="reading-sidebar">
         <div class="reading-workspace-toolbar">
           <button id="grade-toggle" class="button primary" type="button">整套判分</button>
-          <button id="analysis-toggle" class="button" type="button" aria-controls="analysis" aria-expanded="false">看定位与解析</button>
+          <button id="analysis-toggle" class="button" type="button" aria-controls="analysis" aria-expanded="false">看解析</button>
         </div>
         <aside class="card reading-navigator" aria-label="阅读题号">
           <div class="reading-set-heading">
@@ -51,7 +51,7 @@
             <span id="verified-badge" class="verified-badge">解析已核验</span>
           </div>
           <div id="question-grid" class="reading-question-grid"></div>
-          <div class="reading-legend">
+          <div id="sentence-legend" class="reading-legend" hidden>
             <span><i class="sentence-locator"></i>定位句</span>
             <span><i class="sentence-judgment"></i>判断句</span>
           </div>
@@ -103,8 +103,8 @@
           </section>
           <button id="read-passage" type="button" class="button compact-button passage-jump">去读原文</button>
           <div id="answer-cue" class="answer-cue">
-            <strong>先自己定位</strong>
-            <span>在原文中找题目关键词，再判断哪一句改变了选项之间的可能性。</span>
+            <strong></strong>
+            <span></span>
           </div>
           <section id="analysis" class="reading-analysis" hidden>
             <section id="route-proof" class="route-proof" hidden>
@@ -118,30 +118,37 @@
             <section id="cloze-review" class="cloze-review" aria-label="五分钟选词解析" hidden>
               <h3>五分钟选词</h3>
               <blockquote id="cloze-frame" lang="en"></blockquote>
-              <dl>
-                <dt>判词形</dt><dd id="cloze-pos"></dd>
-                <dt>圈候选</dt><dd id="cloze-candidates"></dd>
-                <dt>做取舍</dt><dd id="cloze-decision"></dd>
+              <dl id="cloze-steps">
+                <dt>判词性和词形</dt><dd id="cloze-pos"></dd>
+                <dt>筛候选词</dt><dd id="cloze-candidates"></dd>
+                <dt>看搭配和句意</dt><dd id="cloze-decision"></dd>
               </dl>
+              <p id="cloze-basic" hidden></p>
               <p id="cloze-verdict" class="cloze-verdict"></p>
               <details id="cloze-bank-guide">
                 <summary>查看本套 15 个词的常见词性与词义</summary>
                 <p class="cloze-key">名复＝复数名词，三单＝动词第三人称单数。遇到 -ing 或 -ed，回到空格看它作动作还是修饰语。</p>
                 <div id="cloze-bank-list"></div>
               </details>
-              <button id="cloze-more" type="button" class="button compact-button" aria-expanded="false">展开原句与完整解析</button>
+              <details id="cloze-context">
+                <summary>把词填回原句，看易混词</summary>
+                <blockquote id="cloze-filled" lang="en"></blockquote>
+                <div id="cloze-alternatives" class="reading-option-review"></div>
+              </details>
             </section>
-            <div class="analysis-block locating-block">
-              <p class="analysis-label"><i class="sentence-locator"></i>定位句</p>
-              <blockquote id="locating-sentence" lang="en"></blockquote>
+            <div id="passage-analysis">
+              <div class="analysis-block locating-block">
+                <p class="analysis-label"><i class="sentence-locator"></i>定位句</p>
+                <blockquote id="locating-sentence" lang="en"></blockquote>
+              </div>
+              <div class="analysis-block judgment-block">
+                <p class="analysis-label"><i class="sentence-judgment"></i>判断句</p>
+                <blockquote id="judgment-sentence" lang="en"></blockquote>
+              </div>
+              <p id="answer-line" class="answer-line"></p>
+              <p id="explanation" class="answer-explanation"></p>
+              <div id="option-review" class="reading-option-review"></div>
             </div>
-            <div class="analysis-block judgment-block">
-              <p class="analysis-label"><i class="sentence-judgment"></i>判断句</p>
-              <blockquote id="judgment-sentence" lang="en"></blockquote>
-            </div>
-            <p id="answer-line" class="answer-line"></p>
-            <p id="explanation" class="answer-explanation"></p>
-            <div id="option-review" class="reading-option-review"></div>
           </section>
         </aside>
       </section>

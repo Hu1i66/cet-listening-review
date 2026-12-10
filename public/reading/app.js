@@ -272,13 +272,20 @@ function sameClasses(left, right) {
   return left && right && left.size === right.size && [...left].every(value => right.has(value));
 }
 
-function renderBlankMarkers(paragraph, text) {
+function renderBlankMarkers(paragraph, text, fillWord = '') {
   const pattern = /(_{2,}\s*\d{2}\s*_{2,}|\{\{?\s*(26|27|28|29|30|31|32|33|34|35)\s*\}?\})/g;
   let cursor = 0;
   for (const match of text.matchAll(pattern)) {
     if (match.index > cursor) paragraph.append(document.createTextNode(text.slice(cursor, match.index)));
     const number = match[0].match(/\d{2}/)?.[0] || '';
-    paragraph.append(node('span', number, 'blank-marker'));
+    const active = current?.section === 'A' && current.number === Number(number);
+    if (active && fillWord) {
+      paragraph.append(node('strong', fillWord, 'filled-word'));
+    } else {
+      const marker = node('span', number, 'blank-marker');
+      if (active) marker.setAttribute('aria-current', 'true');
+      paragraph.append(marker);
+    }
     cursor = match.index + match[0].length;
   }
   if (cursor < text.length) paragraph.append(document.createTextNode(text.slice(cursor)));
@@ -295,7 +302,9 @@ function articleKey(article, index) {
 function scrollToMark() {
   requestAnimationFrame(() => {
     const content = $('passage-content');
-    (content.querySelector('.is-judgment') || content.querySelector('.is-locator'))?.scrollIntoView({
+    const target = currentSection === 'A' ? content.querySelector('.blank-marker[aria-current]')
+      : content.querySelector('.is-judgment') || content.querySelector('.is-locator');
+    target?.scrollIntoView({
       behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
       block: 'center',
     });
@@ -324,16 +333,15 @@ function renderPassage() {
       const label = paragraphLabel(rawParagraph);
       if (label) paragraph.append(currentSection === 'B'
         ? matchLabel(paragraph, label, questions) : node('span', label, 'paragraph-label'));
-      const shouldMark = currentSection === 'A'
-        || !markedArticle
+      const shouldMark = !markedArticle
         || item === markedArticle
         || item?.id === markedArticle?.id;
-      if (shouldMark && analysisOpen && (currentSection !== 'B' || label === current.answer)) {
+      if (currentSection === 'A') {
+        renderBlankMarkers(paragraph, text);
+      } else if (shouldMark && analysisOpen && (currentSection !== 'B' || label === current.answer)) {
         const evidence = current.routeEvidence;
         appendSentenceMarks(paragraph, text, evidence
           ? {locatingSentence: evidence.sentence, judgmentSentence: current.route.clue} : current);
-      } else if (currentSection === 'A') {
-        renderBlankMarkers(paragraph, text);
       } else {
         paragraph.append(document.createTextNode(text));
       }
@@ -391,29 +399,42 @@ function optionNotes() {
 }
 
 function renderClozeReview() {
-  const note = analysisOpen && currentSection === 'A' && current.clozeNote;
-  $('cloze-review').hidden = !note;
-  $('analysis').classList.toggle('cloze-compact', Boolean(note));
-  if (!note) return;
+  const show = analysisOpen && currentSection === 'A';
+  $('cloze-review').hidden = !show;
+  if (!show) return;
+  const note = current.clozeNote;
   const bank = new Map(current.options.map(option => [option.letter, option.text]));
   const choiceLabel = letter => `${letter} · ${bank.get(letter)}`;
-  $('cloze-frame').textContent = note.frame;
-  $('cloze-pos').textContent = note.pos;
-  $('cloze-candidates').replaceChildren(...note.candidates.map(letter =>
-    node('span', `${choiceLabel(letter)}　${clozeVocabulary[bank.get(letter)] || ''}`, 'cloze-choice')));
+  $('cloze-frame').replaceChildren();
+  renderBlankMarkers($('cloze-frame'), note?.frame || current.stem);
+  $('cloze-steps').hidden = !note;
+  $('cloze-basic').hidden = Boolean(note);
+  if (note) {
+    $('cloze-pos').textContent = note.pos;
+    $('cloze-candidates').replaceChildren(...note.candidates.map(letter =>
+      node('span', `${choiceLabel(letter)}　${clozeVocabulary[bank.get(letter)] || ''}`, 'cloze-choice')));
+    $('cloze-decision').textContent = note.decision;
+  } else {
+    $('cloze-basic').textContent = current.explanation;
+  }
   $('cloze-bank-guide').open = false;
   $('cloze-bank-list').replaceChildren(...current.options.map(({letter, text}) => {
     const row = node('div');
     row.append(node('strong', `${letter} · ${text}`), node('span', clozeVocabulary[text] || ''));
     return row;
   }));
-  $('cloze-decision').textContent = note.decision;
   const chosen = submittedAnswers[current.number - 26];
   $('cloze-verdict').textContent = chosen && chosen !== current.answer
     ? `你选了 ${choiceLabel(chosen)}（${clozeVocabulary[bank.get(chosen)]}）　｜　答案 ${choiceLabel(current.answer)}`
     : `答案 ${choiceLabel(current.answer)}`;
-  $('cloze-more').setAttribute('aria-expanded', 'false');
-  $('cloze-more').textContent = '展开原句与完整解析';
+  $('cloze-context').open = false;
+  $('cloze-filled').replaceChildren();
+  renderBlankMarkers($('cloze-filled'), current.locatingSentence || current.stem, bank.get(current.answer));
+  $('cloze-alternatives').replaceChildren(...optionNotes().map(({letter, text}) => {
+    const row = node('div', '', 'review-row');
+    row.append(node('strong', choiceLabel(letter)), document.createTextNode('　' + text));
+    return row;
+  }));
 }
 
 async function loadClozeNotes(data) {
@@ -478,7 +499,8 @@ function renderAnalysis() {
   $('analysis-toggle').textContent = analysisOpen ? '收起解析'
     : currentSection === 'A' ? '看选词解析' : currentSection === 'B' ? '看匹配依据' : '看定位句';
   $('answer-cue').hidden = analysisOpen;
-  if (!analysisOpen) {
+  $('passage-analysis').hidden = currentSection === 'A';
+  if (!analysisOpen || currentSection === 'A') {
     $('clear-marks').hidden = true;
     renderPassage();
     return;
@@ -525,6 +547,7 @@ function renderQuestion() {
   currentSection = current.section;
   const meta = sectionMeta[currentSection];
   const cloze = currentSection === 'A';
+  $('sentence-legend').hidden = cloze;
   $('answer-cue').querySelector('strong').textContent = cloze ? '五分钟怎么分' : currentSection === 'B' ? '从第一段往下读' : '带着选项差别回原文';
   $('answer-cue').querySelector('span').textContent = cloze
     ? '前 40 秒给词库粗分词性；接着用 3 分钟填有把握的空；最后 80 秒划掉确定用过的词。两个候选都陌生，先记字母跳过。'
@@ -834,11 +857,6 @@ $('route-more').addEventListener('click', () => {
   const compact = $('analysis').classList.toggle('route-compact');
   $('route-more').setAttribute('aria-expanded', String(!compact));
   $('route-more').textContent = compact ? '展开完整解析' : '收起完整解析';
-});
-$('cloze-more').addEventListener('click', () => {
-  const compact = $('analysis').classList.toggle('cloze-compact');
-  $('cloze-more').setAttribute('aria-expanded', String(!compact));
-  $('cloze-more').textContent = compact ? '展开原句与完整解析' : '收起完整解析';
 });
 $('analysis-toggle').addEventListener('click', () => {
   analysisOpen = !analysisOpen;

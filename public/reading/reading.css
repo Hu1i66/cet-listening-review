@@ -848,10 +848,12 @@ body.is-analyzing .reading-footer {
 #cloze-candidates { display: flex; flex-wrap: wrap; gap: 4px 6px; }
 .cloze-choice { padding: 1px 6px; border-radius: 4px; background: #eff3fb; }
 .cloze-verdict { margin: 10px 0 7px; font-weight: 650; }
-.cloze-compact > :not(.cloze-review) { display: none; }
+:where(#passage-analysis) { display: contents; }
+.blank-marker[aria-current], .filled-word { background: #e9efff; color: #173fa9; border-radius: 3px; }
+.filled-word { padding-inline: 3px; }
 
-#cloze-bank-guide { margin: 7px 0; color: var(--muted); }
-#cloze-bank-guide summary { cursor: pointer; font-size: .92em; }
+#cloze-context, #cloze-bank-guide { margin: 7px 0; color: var(--muted); }
+#cloze-context summary, #cloze-bank-guide summary { cursor: pointer; font-size: .92em; }
 .cloze-key { margin: 6px 0; font-size: .9em; }
 #cloze-bank-list {
   display: grid;
