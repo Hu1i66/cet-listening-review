@@ -122,3 +122,17 @@
   font-weight: 500;
 }
 .is-passage .selection-translate-result { white-space: pre-line; }
+
+.selection-translate-context {
+  margin: 5px 0 7px;
+  padding-block: 3px 7px;
+  border-bottom: 1px solid #dce4ef;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.45;
+}
+.selection-translate-context:not([hidden]) + .selection-translate-result {
+  color: #586984;
+  font-size: 13px;
+  font-weight: 400;
+}

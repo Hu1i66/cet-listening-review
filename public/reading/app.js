@@ -1,4 +1,4 @@
-import {preloadReadingReferences} from '../selection-translate.js?v=20261210-5';
+import {preloadReadingReferences} from '../selection-translate.js?v=20261210-6';
 import {updateNextMissed} from '../missed-navigation.js?v=1';
 import {
   READING_TOTAL,
