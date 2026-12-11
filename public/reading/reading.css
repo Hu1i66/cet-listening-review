@@ -900,3 +900,15 @@ body.is-analyzing .reading-footer {
   .passage-jump { display: inline-flex; }
   #section-title, #question-title { scroll-margin-top: 12px; }
 }
+
+.selection-translate-head .selection-speak {
+  width: auto;
+  min-height: 28px;
+  margin: 0 6px 0 auto;
+  padding: 2px 9px;
+  background: #edf2ff;
+  color: var(--blue);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+}

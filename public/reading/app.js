@@ -1,6 +1,6 @@
 import {findEvidence, markPhrases, matchLabel, renderOverview, renderRouteProof} from './study-route.js?v=1';
 import {clozeVocabulary} from './cloze-vocabulary.js?v=1';
-import {preloadReadingReferences} from '../selection-translate.js?v=20261211-3';
+import {preloadReadingReferences} from '../selection-translate.js?v=20261211-4';
 import {updateNextMissed} from '../missed-navigation.js?v=1';
 import {
   SECTION_WEIGHTS,
@@ -809,13 +809,46 @@ function setupInput() {
     refreshNextMissed();
     if (analysisOpen) renderAnalysis();
   });
-  answerInput.addEventListener('input', () => {
-    answerInput.value = answerInput.value.toUpperCase().replace(/[^A-Z\s]/g, '');
+  let composition = null;
+  let confirmingCandidate = false;
+  const normalize = value => value.normalize('NFKC').toUpperCase().replace(/[、，,；;]/g, ' ');
+  function commitInput() {
+    const value = answerInput.value;
+    const normalized = normalize(value);
+    if (value !== normalized) {
+      const start = normalize(value.slice(0, answerInput.selectionStart)).length;
+      const end = normalize(value.slice(0, answerInput.selectionEnd)).length;
+      answerInput.value = normalized;
+      answerInput.setSelectionRange(start, end);
+    }
     renderScoreDraft();
     saveScoreDraft();
+  }
+  answerInput.addEventListener('compositionstart', () => {
+    composition = {start: answerInput.selectionStart, letters: ''};
+  });
+  answerInput.addEventListener('compositionupdate', event => {
+    const raw = normalize(event.data || '').replace(/['’ ]/g, '');
+    if (composition && /^[A-Z]+$/.test(raw)) composition.letters = raw;
+  });
+  answerInput.addEventListener('compositionend', event => {
+    const entry = composition;
+    composition = null;
+    confirmingCandidate = true;
+    setTimeout(() => { confirmingCandidate = false; }, 0);
+    // Some pinyin IMEs commit a Chinese candidate for the typed answer letters.
+    if (entry?.letters && /\p{Script=Han}/u.test(event.data) &&
+        answerInput.value.startsWith(event.data, entry.start)) {
+      answerInput.setRangeText(entry.letters, entry.start, entry.start + event.data.length, 'end');
+    }
+    commitInput();
+  });
+  answerInput.addEventListener('input', event => {
+    if (!composition && !event.isComposing) commitInput();
   });
   $('grading-form').addEventListener('submit', event => {
     event.preventDefault();
+    if (composition || confirmingCandidate) return;
     const answers = parseReadingAnswers(answerInput.value);
     const error = readingAnswerError(scoredQuestions, answers);
     if (error) {

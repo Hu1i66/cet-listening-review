@@ -9,6 +9,7 @@ let popover = null;
 let activeRequest = null;
 let pendingTimer = 0;
 let dragging = false;
+let stopReading = () => {};
 let currentText = '';
 let currentKey = '';
 let suppressHideUntil = 0;
@@ -76,6 +77,54 @@ function localTranslation(text) {
   };
 }
 
+function addReadingSpeech(header) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'selection-speak';
+  button.textContent = '朗读';
+  button.setAttribute('aria-label', '朗读所选英文');
+  header.insertBefore(button, header.lastElementChild);
+  const synth = window.speechSynthesis;
+  if (!synth || !window.SpeechSynthesisUtterance) {
+    button.disabled = true;
+    button.textContent = '此浏览器无朗读功能';
+    return;
+  }
+  let active = null;
+  const reset = () => {
+    active = null;
+    button.textContent = '朗读';
+    button.setAttribute('aria-label', '朗读所选英文');
+  };
+  stopReading = () => {
+    const wasActive = Boolean(active);
+    reset();
+    if (wasActive) synth.cancel();
+  };
+  button.addEventListener('mousedown', event => event.preventDefault());
+  button.addEventListener('click', () => {
+    if (active) { stopReading(); return; }
+    if (!currentText) return;
+    const speech = new SpeechSynthesisUtterance(currentText);
+    const local = synth.getVoices().filter(v => v.localService && /^en(?:[-_]|$)/i.test(v.lang));
+    const voice = local.find(v => v.default) || local.find(v => /Samantha|Aria|David|Zira|Alex/i.test(v.name))
+      || local.find(v => /Daniel/i.test(v.name));
+    speech.lang = voice?.lang || 'en-US';
+    if (voice) speech.voice = voice;
+    active = speech;
+    button.textContent = '停止';
+    button.setAttribute('aria-label', '停止朗读');
+    speech.onend = () => { if (active === speech) reset(); };
+    speech.onerror = () => {
+      if (active !== speech) return;
+      reset();
+      button.textContent = '朗读失败 · 重试';
+    };
+    synth.speak(speech);
+  });
+  window.addEventListener('pagehide', stopReading);
+}
+
 function buildPopover() {
   if (popover) return popover;
   popover = document.createElement('aside');
@@ -99,6 +148,7 @@ function buildPopover() {
     <p class="selection-translate-meta"></p>
   `;
   popover.querySelector('button').addEventListener('click', hidePopover);
+  if (document.getElementById('reading-catalog-bootstrap')) addReadingSpeech(popover.querySelector('.selection-translate-head'));
   document.body.append(popover);
   return popover;
 }
@@ -378,6 +428,7 @@ async function showContext(context, key, signal, localSense) {
 
 function showTranslation({text, rect, context, key, reference, choiceMeaning, localSense}) {
   buildPopover();
+  stopReading();
   lastRect = rect;
   activeRequest?.abort();
   activeRequest = new AbortController();
@@ -423,6 +474,7 @@ function showTranslation({text, rect, context, key, reference, choiceMeaning, lo
 
 function hidePopover() {
   if (!popover) return;
+  stopReading();
   popover.hidden = true;
   popover.style.visibility = '';
   currentText = '';
@@ -483,3 +535,9 @@ window.addEventListener('scroll', event => {
 }, {capture: true, passive: true});
 window.addEventListener('resize', hidePopover, {passive: true});
 scheduleDictionaryPreload();
+if (document.getElementById('reading-catalog-bootstrap') && window.speechSynthesis) {
+  // Warm the system voice list without delaying the paper or starting audio.
+  const warmVoices = () => window.speechSynthesis.getVoices();
+  if (window.requestIdleCallback) window.requestIdleCallback(warmVoices, {timeout: 1000});
+  else setTimeout(warmVoices, 0);
+}
