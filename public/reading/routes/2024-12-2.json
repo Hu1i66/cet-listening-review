@@ -10,6 +10,18 @@
     "locator": [
       "positioned right between",
       "parked right between"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "positioned",
+        "parked"
+      ],
+      [
+        "原词",
+        "right between",
+        "right between"
+      ]
     ]
   },
   {
@@ -23,6 +35,13 @@
     "locator": [
       "Volcanic eruptions",
       "volcanic eruptions"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "Volcanic eruptions",
+        "volcanic eruptions"
+      ]
     ]
   },
   {
@@ -36,6 +55,18 @@
     "locator": [
       "supermoon occurs in February",
       "February's supermoon"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "supermoon",
+        "supermoon"
+      ],
+      [
+        "原词",
+        "February",
+        "February"
+      ]
     ]
   },
   {
@@ -49,6 +80,13 @@
     "locator": [
       "a bloody wolf head",
       "a bloody wolf head"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "a bloody wolf head",
+        "a bloody wolf head"
+      ]
     ]
   },
   {
@@ -62,6 +100,18 @@
     "locator": [
       "an atmosphere thicker than usual",
       "a thicker atmosphere"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "atmosphere",
+        "atmosphere"
+      ],
+      [
+        "原词",
+        "thicker",
+        "thicker"
+      ]
     ]
   },
   {
@@ -76,6 +126,13 @@
     "locator": [
       "contrary to logic",
       "illogical"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "contrary to logic",
+        "illogical"
+      ]
     ]
   },
   {
@@ -90,6 +147,23 @@
     "locator": [
       "not a hundred-percent circle",
       "isn't perfectly circular"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "not",
+        "isn't"
+      ],
+      [
+        "替换",
+        "hundred-percent",
+        "perfectly"
+      ],
+      [
+        "替换",
+        "circle",
+        "circular"
+      ]
     ]
   },
   {
@@ -104,6 +178,13 @@
     "locator": [
       "given month or season",
       "given month or season"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "given month or season",
+        "given month or season"
+      ]
     ]
   },
   {
@@ -117,6 +198,18 @@
     "locator": [
       "change its size regularly",
       "get bigger and smaller at regular intervals"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "change its size",
+        "get bigger and smaller"
+      ],
+      [
+        "替换",
+        "regularly",
+        "at regular intervals"
+      ]
     ]
   },
   {
@@ -130,6 +223,23 @@
     "locator": [
       "twice in the same month",
       "two full moons fall in the same calendar month"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "twice",
+        "two full moons"
+      ],
+      [
+        "原词",
+        "in the same",
+        "in the same"
+      ],
+      [
+        "原词",
+        "month",
+        "month"
+      ]
     ]
   },
   {
@@ -140,6 +250,13 @@
     "locator": [
       "the rural areas",
       "rural communities"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "rural",
+        "rural"
+      ]
     ]
   },
   {
@@ -150,6 +267,13 @@
     "locator": [
       "the rural lifestyle",
       "such a lifestyle choice"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "lifestyle",
+        "lifestyle"
+      ]
     ]
   },
   {
@@ -160,6 +284,23 @@
     "locator": [
       "buying a second home",
       "buy second homes"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "buying",
+        "buy"
+      ],
+      [
+        "原词",
+        "second",
+        "second"
+      ],
+      [
+        "替换",
+        "home",
+        "homes"
+      ]
     ]
   },
   {
@@ -170,6 +311,13 @@
     "locator": [
       "industrialisation",
       "Industrialisation"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "industrialisation",
+        "Industrialisation"
+      ]
     ]
   },
   {
@@ -180,6 +328,13 @@
     "locator": [
       "future of the countryside",
       "future of the countryside"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "future of the countryside",
+        "future of the countryside"
+      ]
     ]
   },
   {
@@ -190,6 +345,13 @@
     "locator": [
       "in the eye of the beholder",
       "in the eye of the beholder"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "in the eye of the beholder",
+        "in the eye of the beholder"
+      ]
     ]
   },
   {
@@ -200,6 +362,13 @@
     "locator": [
       "study exploring aesthetic taste",
       "study exploring aesthetic taste"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "study exploring aesthetic taste",
+        "study exploring aesthetic taste"
+      ]
     ]
   },
   {
@@ -210,6 +379,13 @@
     "locator": [
       "artifacts",
       "Art and architecture"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "artifacts",
+        "Art and architecture"
+      ]
     ]
   },
   {
@@ -220,6 +396,13 @@
     "locator": [
       "example of sunset",
       "a sunset"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "sunset",
+        "sunset"
+      ]
     ]
   },
   {
@@ -230,6 +413,18 @@
     "locator": [
       "hold universal appeal",
       "have universal appeal"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "hold",
+        "have"
+      ],
+      [
+        "原词",
+        "universal appeal",
+        "universal appeal"
+      ]
     ]
   }
 ]

@@ -6,18 +6,34 @@ function element(tag, text, className) {
   return el;
 }
 
-export function markPhrases(container, text, phrases = [], className = 'route-key') {
-  const matches = phrases.map(phrase => ({start: text.indexOf(phrase), phrase}))
-    .filter(item => item.start >= 0)
-    .sort((a, b) => a.start - b.start || b.phrase.length - a.phrase.length);
-  let cursor = 0;
-  container.replaceChildren();
-  for (const {start, phrase} of matches) {
-    if (start < cursor) continue;
-    container.append(text.slice(cursor, start), element('mark', phrase, className));
-    cursor = start + phrase.length;
+// Offsets stay relative to the hand-checked locator, even when a paragraph repeats a word.
+function locatorMarks(route, side) {
+  const phrase = route?.locator?.[side];
+  if (!phrase) return [];
+  return (route.highlights || []).map(([kind, stem, source]) => {
+    const text = side === 0 ? stem : source;
+    return {start: phrase.indexOf(text), text, kind: kind === '原词' ? 'same' : 'equiv'};
+  }).filter(mark => mark.start >= 0);
+}
+
+export function markLocator(container, text, route, side, previewKeys = [], offset) {
+  const phrase = route?.locator?.[side];
+  const base = offset ?? (phrase ? text.indexOf(phrase) : -1);
+  const marks = base < 0 ? [] : locatorMarks(route, side).map(mark => ({...mark, start: base + mark.start}));
+  const styles = Array(text.length);
+  for (const key of previewKeys) {
+    const start = text.indexOf(key);
+    if (start >= 0) styles.fill('route-key', start, start + key.length);
   }
-  container.append(text.slice(cursor));
+  for (const mark of marks) styles.fill('locator-word locator-' + mark.kind, mark.start, mark.start + mark.text.length);
+  container.replaceChildren();
+  for (let i = 0; i < text.length;) {
+    let end = i + 1;
+    while (end < text.length && styles[end] === styles[i]) end++;
+    const part = text.slice(i, end);
+    container.append(styles[i] ? element('mark', part, styles[i]) : part);
+    i = end;
+  }
 }
 
 export function renderOverview(paper, current, selectQuestion) {
@@ -47,7 +63,7 @@ export function renderOverview(paper, current, selectQuestion) {
     button.onclick = () => { panel.open = false; selectQuestion(q.number); };
     const stem = element('span');
     stem.lang = 'en';
-    markPhrases(stem, q.stem, matching ? q.route?.keys : q.route?.locator?.slice(0, 1));
+    markLocator(stem, q.stem, q.route, 0, matching ? q.route?.keys : []);
     li.append(button, stem);
     return li;
   });
@@ -77,18 +93,21 @@ export function findEvidence(q, paragraphs) {
     for (let i = source.indexOf(phrase); i >= 0; i = source.indexOf(phrase, i + phrase.length)) {
       if (closest < 0 || Math.abs(i - near) < Math.abs(closest - near)) closest = i;
     }
-    if (closest >= 0) anchor = {paragraphIndex, start: closest, phrase,
+    if (closest >= 0) anchor = {paragraphIndex, start: closest, phrase, marks: locatorMarks(q.route, 1),
       label: index === paragraphIndex ? label : `第 ${paragraphIndex + 1} 段`};
   }
-  return {label, sentence, paragraphIndex: index, anchor};
+  return {label, sentence, sentenceStart: parts[0].index + parts[0].segment.length - parts[0].segment.trimStart().length, paragraphIndex: index, anchor};
 }
 
 function locatorPair(q) {
   const row = element('p', '', 'locator-pair');
   const anchor = q.routeEvidence?.anchor;
   if (anchor) {
-    row.append('题干 ', element('mark', q.route.locator[0], 'locator-word'), ' → ',
-      anchor.label + ' ', element('mark', anchor.phrase, 'locator-word'));
+    const stem = element('span');
+    const source = element('span');
+    markLocator(stem, q.route.locator[0], q.route, 0);
+    markLocator(source, anchor.phrase, q.route, 1);
+    row.append('题干 ', stem, ' → ', anchor.label + ' ', source);
   } else if (q.route?.locator === null) {
     row.textContent = '这题要概括段意或全文观点，结合段落主旨判断。';
   }
@@ -102,8 +121,10 @@ export function renderRouteProof(q, evidence, submitted, decisionOpen) {
   if (!evidence) return;
   document.getElementById('route-place').textContent = `${evidence.label} · 答案依据原句`;
   document.getElementById('route-locator').replaceChildren(locatorPair(q));
-  markPhrases(document.getElementById('route-sentence'), evidence.sentence,
-    evidence.anchor && evidence.anchor.paragraphIndex === evidence.paragraphIndex ? [evidence.anchor.phrase] : [], 'locator-word');
+  const anchor = evidence.anchor;
+  const offset = anchor?.paragraphIndex === evidence.paragraphIndex && anchor ? anchor.start - evidence.sentenceStart : -1;
+  markLocator(document.getElementById('route-sentence'), evidence.sentence, q.route, 1, [],
+    offset >= 0 && evidence.sentence.startsWith(anchor.phrase, offset) ? offset : -1);
   const pending = q.section === 'C' && !decisionOpen;
   document.getElementById('route-decide').hidden = !pending;
   for (const id of ['route-why', 'route-verdict', 'route-more']) {
@@ -137,7 +158,7 @@ export function matchLabel(paragraph, label, questions) {
         result.append(element('strong', `${label} 段 → 第 ${q.number} 题`));
         const stem = element('p');
         stem.lang = 'en';
-        markPhrases(stem, q.stem, q.route?.keys);
+        markLocator(stem, q.stem, q.route, 0, q.route?.keys);
         result.append(stem, locatorPair(q), element('p', q.route?.why || q.explanation));
       }
       if (!matches.length) result.textContent = '本段没有对应陈述，继续读下一段。';

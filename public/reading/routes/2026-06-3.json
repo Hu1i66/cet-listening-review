@@ -11,6 +11,13 @@
     "locator": [
       "actually don't do much",
       "does not always carry through to practice"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "don't do much",
+        "does not always carry through to practice"
+      ]
     ]
   },
   {
@@ -24,6 +31,13 @@
     "locator": [
       "People differ substantially",
       "the difference between the shrewd saver and the more reckless spender"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "differ",
+        "difference"
+      ]
     ]
   },
   {
@@ -37,6 +51,23 @@
     "locator": [
       "bad decisions on spending",
       "foolish spending decisions"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "bad",
+        "foolish"
+      ],
+      [
+        "原词",
+        "decisions",
+        "decisions"
+      ],
+      [
+        "原词",
+        "spending",
+        "spending"
+      ]
     ]
   },
   {
@@ -50,6 +81,23 @@
     "locator": [
       "young British people",
       "young people in the UK"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "young",
+        "young"
+      ],
+      [
+        "替换",
+        "British",
+        "in the UK"
+      ],
+      [
+        "原词",
+        "people",
+        "people"
+      ]
     ]
   },
   {
@@ -64,6 +112,18 @@
     "locator": [
       "influenced the most",
       "had the biggest influence"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "influenced",
+        "influence"
+      ],
+      [
+        "替换",
+        "the most",
+        "the biggest"
+      ]
     ]
   },
   {
@@ -78,6 +138,23 @@
     "locator": [
       "track pocket money spending",
       "pocket-money-tracking"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "track",
+        "tracking"
+      ],
+      [
+        "原词",
+        "pocket",
+        "pocket"
+      ],
+      [
+        "原词",
+        "money",
+        "money"
+      ]
     ]
   },
   {
@@ -92,6 +169,18 @@
     "locator": [
       "manage finance responsibly",
       "spend responsibly"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "manage finance",
+        "spend"
+      ],
+      [
+        "原词",
+        "responsibly",
+        "responsibly"
+      ]
     ]
   },
   {
@@ -106,6 +195,18 @@
     "locator": [
       "financial decisions at a younger age",
       "financial decisions earlier"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "financial decisions",
+        "financial decisions"
+      ],
+      [
+        "替换",
+        "at a younger age",
+        "earlier"
+      ]
     ]
   },
   {
@@ -119,6 +220,13 @@
     "locator": [
       "role models",
       "modelled, discussed and demonstrated by parents"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "role models",
+        "modelled"
+      ]
     ]
   },
   {
@@ -133,6 +241,18 @@
     "locator": [
       "about 30% of parents",
       "a third of parents"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "about 30%",
+        "a third"
+      ],
+      [
+        "原词",
+        "of parents",
+        "of parents"
+      ]
     ]
   },
   {
@@ -143,6 +263,13 @@
     "locator": [
       "Stability AI, DeviantArt, and Midjourney",
       "Stability AI, DeviantArt, and Midjourney"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "Stability AI, DeviantArt, and Midjourney",
+        "Stability AI, DeviantArt, and Midjourney"
+      ]
     ]
   },
   {
@@ -153,6 +280,13 @@
     "locator": [
       "continue to operate as they do now",
       "continue to operate as they do now"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "continue to operate as they do now",
+        "continue to operate as they do now"
+      ]
     ]
   },
   {
@@ -163,6 +297,18 @@
     "locator": [
       "copyright infringement",
       "copyright violations"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "copyright",
+        "copyright"
+      ],
+      [
+        "替换",
+        "infringement",
+        "violations"
+      ]
     ]
   },
   {
@@ -173,6 +319,13 @@
     "locator": [
       "AI enthusiasts",
       "tech enthusiasts"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "enthusiasts",
+        "enthusiasts"
+      ]
     ]
   },
   {
@@ -183,6 +336,13 @@
     "locator": [
       "\"fair use\" clause",
       "fair use applies differently to each case"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "fair use",
+        "fair use"
+      ]
     ]
   },
   {
@@ -193,6 +353,18 @@
     "locator": [
       "current electric supply system",
       "The current system"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "current",
+        "current"
+      ],
+      [
+        "原词",
+        "system",
+        "system"
+      ]
     ]
   },
   {
@@ -203,6 +375,13 @@
     "locator": [
       "past electrification efforts",
       "have led electrification efforts"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "electrification efforts",
+        "electrification efforts"
+      ]
     ]
   },
   {
@@ -213,6 +392,13 @@
     "locator": [
       "essential to tackling",
       "essential to replacing these temporary solutions"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "essential",
+        "essential"
+      ]
     ]
   },
   {
@@ -223,6 +409,13 @@
     "locator": [
       "many governments in Africa",
       "many governments agree"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "many governments",
+        "many governments"
+      ]
     ]
   },
   {
@@ -233,6 +426,13 @@
     "locator": [
       "electrifying sub-Saharan Africa",
       "electrifying sub-Saharan Africa"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "electrifying sub-Saharan Africa",
+        "electrifying sub-Saharan Africa"
+      ]
     ]
   }
 ]

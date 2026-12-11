@@ -11,6 +11,13 @@
     "locator": [
       "chat system",
       "membership-based chat system"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "chat system",
+        "chat system"
+      ]
     ]
   },
   {
@@ -24,6 +31,18 @@
     "locator": [
       "as much freedom as most people suppose",
       "as much freedom as most people think"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "as much freedom as most people",
+        "as much freedom as most people"
+      ],
+      [
+        "替换",
+        "suppose",
+        "think"
+      ]
     ]
   },
   {
@@ -37,6 +56,18 @@
     "locator": [
       "Different from tourists",
       "unlike a tourist"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "Different from",
+        "unlike"
+      ],
+      [
+        "替换",
+        "tourists",
+        "tourist"
+      ]
     ]
   },
   {
@@ -50,6 +81,18 @@
     "locator": [
       "broaden their vision",
       "giving them a broader perspective"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "broaden",
+        "broader"
+      ],
+      [
+        "替换",
+        "vision",
+        "perspective"
+      ]
     ]
   },
   {
@@ -64,6 +107,18 @@
     "locator": [
       "popular tourist attractions",
       "a popular tourist attraction"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "popular tourist",
+        "popular tourist"
+      ],
+      [
+        "替换",
+        "attractions",
+        "attraction"
+      ]
     ]
   },
   {
@@ -77,6 +132,13 @@
     "locator": [
       "has its disadvantages",
       "has its downsides"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "disadvantages",
+        "downsides"
+      ]
     ]
   },
   {
@@ -90,6 +152,18 @@
     "locator": [
       "Travelling around",
       "travel and get around"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "Travelling",
+        "travel"
+      ],
+      [
+        "原词",
+        "around",
+        "around"
+      ]
     ]
   },
   {
@@ -103,6 +177,18 @@
     "locator": [
       "fast increasing",
       "growing quickly"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "fast",
+        "quickly"
+      ],
+      [
+        "替换",
+        "increasing",
+        "growing"
+      ]
     ]
   },
   {
@@ -117,6 +203,13 @@
     "locator": [
       "choice of companions",
       "the people he chooses to spend time with"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "choice of companions",
+        "people he chooses to spend time with"
+      ]
     ]
   },
   {
@@ -130,6 +223,18 @@
     "locator": [
       "a visit to the national museum",
       "a trip to the national museum"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "visit",
+        "trip"
+      ],
+      [
+        "原词",
+        "national museum",
+        "national museum"
+      ]
     ]
   },
   {
@@ -140,6 +245,13 @@
     "locator": [
       "social media",
       "Children's use of social media"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "social media",
+        "social media"
+      ]
     ]
   },
   {
@@ -150,6 +262,13 @@
     "locator": [
       "British teenage girls",
       "British teenage girls"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "British teenage girls",
+        "British teenage girls"
+      ]
     ]
   },
   {
@@ -160,6 +279,13 @@
     "locator": [
       "research finding",
       "the finding that there is a connection"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "finding",
+        "finding"
+      ]
     ]
   },
   {
@@ -170,6 +296,13 @@
     "locator": [
       "Matt Hancock",
       "Matt Hancock"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "Matt Hancock",
+        "Matt Hancock"
+      ]
     ]
   },
   {
@@ -180,6 +313,18 @@
     "locator": [
       "Besides social media companies",
       "social media companies are not the source of all our ills"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "Besides",
+        "are not the source of all our ills"
+      ],
+      [
+        "原词",
+        "social media companies",
+        "social media companies"
+      ]
     ]
   },
   {
@@ -190,6 +335,18 @@
     "locator": [
       "curbing the use of tax havens",
       "reining in the use of tax havens"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "curbing",
+        "reining in"
+      ],
+      [
+        "原词",
+        "the use of tax havens",
+        "the use of tax havens"
+      ]
     ]
   },
   {
@@ -200,6 +357,18 @@
     "locator": [
       "shift of profits",
       "shift profits"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "shift",
+        "shift"
+      ],
+      [
+        "原词",
+        "profits",
+        "profits"
+      ]
     ]
   },
   {
@@ -210,6 +379,13 @@
     "locator": [
       "policymakers",
       "How do policymakers fix this"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "policymakers",
+        "policymakers"
+      ]
     ]
   },
   {
@@ -220,6 +396,18 @@
     "locator": [
       "bring tax havens to an end",
       "tax havens would simply cease to exist"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "tax havens",
+        "tax havens"
+      ],
+      [
+        "替换",
+        "to an end",
+        "cease to exist"
+      ]
     ]
   },
   {
@@ -230,6 +418,13 @@
     "locator": [
       "in the near future",
       "set to begin soon"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "in the near future",
+        "soon"
+      ]
     ]
   }
 ]

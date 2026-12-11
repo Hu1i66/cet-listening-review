@@ -11,6 +11,13 @@
     "locator": [
       "a flashing yellow arrow",
       "a flashing yellow arrow"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "a flashing yellow arrow",
+        "a flashing yellow arrow"
+      ]
     ]
   },
   {
@@ -25,6 +32,18 @@
     "locator": [
       "red and green automatic traffic light system",
       "red and green electric light system"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "red and green",
+        "red and green"
+      ],
+      [
+        "原词",
+        "light system",
+        "light system"
+      ]
     ]
   },
   {
@@ -39,6 +58,23 @@
     "locator": [
       "time saved on the road",
       "saving time on the road"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "time",
+        "time"
+      ],
+      [
+        "替换",
+        "saved",
+        "saving"
+      ],
+      [
+        "原词",
+        "on the road",
+        "on the road"
+      ]
     ]
   },
   {
@@ -52,6 +88,18 @@
     "locator": [
       "Mass production",
       "larger scale factory production"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "Mass",
+        "larger scale"
+      ],
+      [
+        "原词",
+        "production",
+        "production"
+      ]
     ]
   },
   {
@@ -65,6 +113,18 @@
     "locator": [
       "almost the same everywhere",
       "fairly consistent across the board"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "almost the same",
+        "fairly consistent"
+      ],
+      [
+        "替换",
+        "everywhere",
+        "across the board"
+      ]
     ]
   },
   {
@@ -78,6 +138,13 @@
     "locator": [
       "Pedestrian crossings",
       "Crosswalks"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "Pedestrian crossings",
+        "Crosswalks"
+      ]
     ]
   },
   {
@@ -91,6 +158,28 @@
     "locator": [
       "raced to address increasing traffic problems",
       "the race to solve growing traffic problems"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "raced",
+        "race"
+      ],
+      [
+        "替换",
+        "address",
+        "solve"
+      ],
+      [
+        "替换",
+        "increasing",
+        "growing"
+      ],
+      [
+        "原词",
+        "traffic problems",
+        "traffic problems"
+      ]
     ]
   },
   {
@@ -104,6 +193,18 @@
     "locator": [
       "warning yellow light",
       "cautionary yellow light"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "warning",
+        "cautionary"
+      ],
+      [
+        "原词",
+        "yellow light",
+        "yellow light"
+      ]
     ]
   },
   {
@@ -117,6 +218,18 @@
     "locator": [
       "signal system on the railroad",
       "railroad signal system"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "signal system",
+        "signal system"
+      ],
+      [
+        "原词",
+        "railroad",
+        "railroad"
+      ]
     ]
   },
   {
@@ -131,6 +244,18 @@
     "locator": [
       "traffic on either side",
       "check both ways for oncoming traffic"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "traffic",
+        "traffic"
+      ],
+      [
+        "替换",
+        "either side",
+        "both ways"
+      ]
     ]
   },
   {
@@ -141,6 +266,18 @@
     "locator": [
       "practicing mindfulness",
       "practice of mindfulness"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "practicing",
+        "practice"
+      ],
+      [
+        "原词",
+        "mindfulness",
+        "mindfulness"
+      ]
     ]
   },
   {
@@ -151,6 +288,13 @@
     "locator": [
       "Jenny Odell",
       "Jenny Odell"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "Jenny Odell",
+        "Jenny Odell"
+      ]
     ]
   },
   {
@@ -161,6 +305,23 @@
     "locator": [
       "prevalent use of mobile phones",
       "The devices most people use"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "prevalent",
+        "most people"
+      ],
+      [
+        "原词",
+        "use",
+        "use"
+      ],
+      [
+        "替换",
+        "mobile phones",
+        "devices"
+      ]
     ]
   },
   {
@@ -171,6 +332,13 @@
     "locator": [
       "some scholars",
       "some scholars"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "some scholars",
+        "some scholars"
+      ]
     ]
   },
   {
@@ -181,6 +349,13 @@
     "locator": [
       "in another person's presence",
       "in another person's presence"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "in another person's presence",
+        "in another person's presence"
+      ]
     ]
   },
   {
@@ -192,7 +367,14 @@
       "Captcha test",
       "Captcha test"
     ],
-    "locatorParagraph": 1
+    "locatorParagraph": 1,
+    "highlights": [
+      [
+        "原词",
+        "Captcha test",
+        "Captcha test"
+      ]
+    ]
   },
   {
     "number": 52,
@@ -202,6 +384,13 @@
     "locator": [
       "ironic",
       "irony"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "ironic",
+        "irony"
+      ]
     ]
   },
   {
@@ -212,6 +401,13 @@
     "locator": [
       "the metaphor of the boiling frog",
       "The metaphor of the boiling frog"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "the metaphor of the boiling frog",
+        "The metaphor of the boiling frog"
+      ]
     ]
   },
   {
@@ -223,7 +419,14 @@
       "Brett Frischmann",
       "Brett Frischmann"
     ],
-    "locatorParagraph": 6
+    "locatorParagraph": 6,
+    "highlights": [
+      [
+        "原词",
+        "Brett Frischmann",
+        "Brett Frischmann"
+      ]
+    ]
   },
   {
     "number": 55,
@@ -233,6 +436,13 @@
     "locator": [
       "jump out before it's too late",
       "jump out before it's too late"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "jump out before it's too late",
+        "jump out before it's too late"
+      ]
     ]
   }
 ]

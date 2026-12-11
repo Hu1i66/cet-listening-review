@@ -11,6 +11,23 @@
     "locator": [
       "little human supervision",
       "minimal human oversight"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "little",
+        "minimal"
+      ],
+      [
+        "原词",
+        "human",
+        "human"
+      ],
+      [
+        "替换",
+        "supervision",
+        "oversight"
+      ]
     ]
   },
   {
@@ -25,6 +42,18 @@
     "locator": [
       "complicated tasks",
       "the more difficult jobs"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "complicated",
+        "more difficult"
+      ],
+      [
+        "替换",
+        "tasks",
+        "jobs"
+      ]
     ]
   },
   {
@@ -39,6 +68,28 @@
     "locator": [
       "cut labor costs and raise profits",
       "slash labor costs and increase profits"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "cut",
+        "slash"
+      ],
+      [
+        "原词",
+        "labor costs",
+        "labor costs"
+      ],
+      [
+        "替换",
+        "raise",
+        "increase"
+      ],
+      [
+        "原词",
+        "profits",
+        "profits"
+      ]
     ]
   },
   {
@@ -53,6 +104,13 @@
     "locator": [
       "front-page reports",
       "hit the headlines"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "front-page reports",
+        "hit the headlines"
+      ]
     ]
   },
   {
@@ -67,6 +125,13 @@
     "locator": [
       "make any complaints",
       "hear Flippy complain"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "complaints",
+        "complain"
+      ]
     ]
   },
   {
@@ -80,6 +145,23 @@
     "locator": [
       "innovate restaurant models",
       "create new versions of restaurants"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "innovate",
+        "create new"
+      ],
+      [
+        "替换",
+        "restaurant",
+        "restaurants"
+      ],
+      [
+        "替换",
+        "models",
+        "versions"
+      ]
     ]
   },
   {
@@ -94,6 +176,18 @@
     "locator": [
       "human warmth in catering to customers",
       "the human art of hospitality"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "human",
+        "human"
+      ],
+      [
+        "替换",
+        "catering to customers",
+        "hospitality"
+      ]
     ]
   },
   {
@@ -107,6 +201,28 @@
     "locator": [
       "acute shortage of experienced chefs",
       "severe shortage of skilled chefs"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "acute",
+        "severe"
+      ],
+      [
+        "原词",
+        "shortage",
+        "shortage"
+      ],
+      [
+        "替换",
+        "experienced",
+        "skilled"
+      ],
+      [
+        "原词",
+        "chefs",
+        "chefs"
+      ]
     ]
   },
   {
@@ -121,6 +237,18 @@
     "locator": [
       "the coming decade",
       "the next 10 years"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "coming",
+        "next"
+      ],
+      [
+        "替换",
+        "decade",
+        "10 years"
+      ]
     ]
   },
   {
@@ -134,6 +262,18 @@
     "locator": [
       "a master robot-chef",
       "a five-star robot-chef"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "master",
+        "five-star"
+      ],
+      [
+        "原词",
+        "robot-chef",
+        "robot-chef"
+      ]
     ]
   },
   {
@@ -144,6 +284,18 @@
     "locator": [
       "pursue individual success",
       "seek individual success"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "pursue",
+        "seek"
+      ],
+      [
+        "原词",
+        "individual success",
+        "individual success"
+      ]
     ]
   },
   {
@@ -154,6 +306,18 @@
     "locator": [
       "radical individualism",
       "radical, individual freedom"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "radical",
+        "radical"
+      ],
+      [
+        "替换",
+        "individualism",
+        "individual freedom"
+      ]
     ]
   },
   {
@@ -164,6 +328,13 @@
     "locator": [
       "personal achievement",
       "personal achievement"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "personal achievement",
+        "personal achievement"
+      ]
     ]
   },
   {
@@ -174,6 +345,13 @@
     "locator": [
       "preached in many success stories",
       "preached in many success stories"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "preached in many success stories",
+        "preached in many success stories"
+      ]
     ]
   },
   {
@@ -184,6 +362,18 @@
     "locator": [
       "the pursuit of success",
       "pursue success"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "pursuit",
+        "pursue"
+      ],
+      [
+        "原词",
+        "success",
+        "success"
+      ]
     ]
   },
   {
@@ -201,6 +391,18 @@
     "locator": [
       "the past 20 years",
       "the past two decades"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "past",
+        "past"
+      ],
+      [
+        "替换",
+        "20 years",
+        "two decades"
+      ]
     ]
   },
   {
@@ -211,6 +413,13 @@
     "locator": [
       "bridge the differences that divide them",
       "bridge the differences that divide us"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "bridge the differences that divide",
+        "bridge the differences that divide"
+      ]
     ]
   },
   {
@@ -221,6 +430,13 @@
     "locator": [
       "a recent survey",
       "A recent survey"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "a recent survey",
+        "A recent survey"
+      ]
     ]
   },
   {
@@ -231,6 +447,13 @@
     "locator": [
       "suggest Americans do",
       "let's commit to"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "suggest",
+        "let's"
+      ]
     ]
   }
 ]

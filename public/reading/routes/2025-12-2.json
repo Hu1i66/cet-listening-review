@@ -11,6 +11,13 @@
     "locator": [
       "get more committed",
       "doubling down"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "get more committed",
+        "doubling down"
+      ]
     ]
   },
   {
@@ -25,6 +32,18 @@
     "locator": [
       "trapped in your course of action",
       "staying stuck in a course of action"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "trapped",
+        "staying stuck"
+      ],
+      [
+        "原词",
+        "course of action",
+        "course of action"
+      ]
     ]
   },
   {
@@ -39,6 +58,13 @@
     "locator": [
       "a design project",
       "a design project"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "a design project",
+        "a design project"
+      ]
     ]
   },
   {
@@ -52,6 +78,23 @@
     "locator": [
       "gains of quitting timely",
       "gain by cutting my losses now"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "gains",
+        "gain"
+      ],
+      [
+        "替换",
+        "quitting",
+        "cutting my losses"
+      ],
+      [
+        "替换",
+        "timely",
+        "now"
+      ]
     ]
   },
   {
@@ -65,6 +108,23 @@
     "locator": [
       "less stake in your decision",
       "less invested in your decision"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "less",
+        "less"
+      ],
+      [
+        "替换",
+        "stake",
+        "invested"
+      ],
+      [
+        "原词",
+        "in your decision",
+        "in your decision"
+      ]
     ]
   },
   {
@@ -79,6 +139,18 @@
     "locator": [
       "their identity is threatened",
       "a threat to our identity"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "identity",
+        "identity"
+      ],
+      [
+        "替换",
+        "is threatened",
+        "a threat to"
+      ]
     ]
   },
   {
@@ -93,6 +165,23 @@
     "locator": [
       "making wise decisions",
       "making intelligent decisions"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "making",
+        "making"
+      ],
+      [
+        "替换",
+        "wise",
+        "intelligent"
+      ],
+      [
+        "原词",
+        "decisions",
+        "decisions"
+      ]
     ]
   },
   {
@@ -107,6 +196,18 @@
     "locator": [
       "The wisest leaders",
       "the smartest leaders"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "wisest",
+        "smartest"
+      ],
+      [
+        "原词",
+        "leaders",
+        "leaders"
+      ]
     ]
   },
   {
@@ -121,6 +222,18 @@
     "locator": [
       "reliable data",
       "hard data"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "reliable",
+        "hard"
+      ],
+      [
+        "原词",
+        "data",
+        "data"
+      ]
     ]
   },
   {
@@ -135,6 +248,18 @@
     "locator": [
       "give up or stick it out",
       "call it quits or persevere"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "give up",
+        "call it quits"
+      ],
+      [
+        "替换",
+        "stick it out",
+        "persevere"
+      ]
     ]
   },
   {
@@ -145,6 +270,13 @@
     "locator": [
       "human beings",
       "interdependent beings"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "beings",
+        "beings"
+      ]
     ]
   },
   {
@@ -155,6 +287,13 @@
     "locator": [
       "an increasingly diverse society",
       "this increasingly diverse society"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "increasingly diverse society",
+        "increasingly diverse society"
+      ]
     ]
   },
   {
@@ -165,6 +304,13 @@
     "locator": [
       "communitarianism",
       "communitarianism"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "communitarianism",
+        "communitarianism"
+      ]
     ]
   },
   {
@@ -175,6 +321,13 @@
     "locator": [
       "solidarity entail",
       "Solidarity is also viewed as"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "solidarity",
+        "Solidarity"
+      ]
     ]
   },
   {
@@ -185,6 +338,13 @@
     "locator": [
       "social theorists",
       "social theorists"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "social theorists",
+        "social theorists"
+      ]
     ]
   },
   {
@@ -195,6 +355,18 @@
     "locator": [
       "finding of one study",
       "One study found"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "finding",
+        "found"
+      ],
+      [
+        "原词",
+        "one study",
+        "One study"
+      ]
     ]
   },
   {
@@ -206,7 +378,24 @@
       "driven to give you unsolicited advice",
       "driven to give you unwanted advice"
     ],
-    "locatorParagraph": 2
+    "locatorParagraph": 2,
+    "highlights": [
+      [
+        "原词",
+        "driven to give you",
+        "driven to give you"
+      ],
+      [
+        "替换",
+        "unsolicited",
+        "unwanted"
+      ],
+      [
+        "原词",
+        "advice",
+        "advice"
+      ]
+    ]
   },
   {
     "number": 53,
@@ -216,6 +405,13 @@
     "locator": [
       "underlying anxiety",
       "underlying anxiety"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "underlying anxiety",
+        "underlying anxiety"
+      ]
     ]
   },
   {
@@ -226,6 +422,13 @@
     "locator": [
       "the rejection of their advice",
       "rejection may be perceived"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "rejection",
+        "rejection"
+      ]
     ]
   },
   {
@@ -236,6 +439,13 @@
     "locator": [
       "avoid unnecessary conflict",
       "avoid unnecessary conflict"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "avoid unnecessary conflict",
+        "avoid unnecessary conflict"
+      ]
     ]
   }
 ]

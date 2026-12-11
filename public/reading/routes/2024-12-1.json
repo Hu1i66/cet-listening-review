@@ -10,6 +10,13 @@
     "locator": [
       "ignorance about native crops",
       "food ignorance"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "ignorance",
+        "ignorance"
+      ]
     ]
   },
   {
@@ -23,6 +30,18 @@
     "locator": [
       "Most of the world's food supply",
       "two-thirds of the world's food supply"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "Most",
+        "two-thirds"
+      ],
+      [
+        "原词",
+        "of the world's food supply",
+        "of the world's food supply"
+      ]
     ]
   },
   {
@@ -37,6 +56,18 @@
     "locator": [
       "when the staple crops failed",
       "when the big crops failed"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "staple",
+        "big"
+      ],
+      [
+        "原词",
+        "crops failed",
+        "crops failed"
+      ]
     ]
   },
   {
@@ -51,6 +82,18 @@
     "locator": [
       "a dominant position in modern agriculture",
       "dominated modern agriculture"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "dominant position",
+        "dominated"
+      ],
+      [
+        "原词",
+        "modern agriculture",
+        "modern agriculture"
+      ]
     ]
   },
   {
@@ -64,6 +107,18 @@
     "locator": [
       "whether they would be marketable",
       "whether these crops would be marketable"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "they",
+        "these crops"
+      ],
+      [
+        "原词",
+        "would be marketable",
+        "would be marketable"
+      ]
     ]
   },
   {
@@ -77,6 +132,18 @@
     "locator": [
       "adapt to eating",
       "get used to eating"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "adapt to",
+        "get used to"
+      ],
+      [
+        "原词",
+        "eating",
+        "eating"
+      ]
     ]
   },
   {
@@ -90,6 +157,23 @@
     "locator": [
       "without aggravating the climate",
       "without contributing to climate change"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "without",
+        "without"
+      ],
+      [
+        "替换",
+        "aggravating",
+        "contributing to"
+      ],
+      [
+        "原词",
+        "climate",
+        "climate"
+      ]
     ]
   },
   {
@@ -103,6 +187,13 @@
     "locator": [
       "punishing Africans",
       "were actually punished"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "punishing",
+        "punished"
+      ]
     ]
   },
   {
@@ -116,6 +207,18 @@
     "locator": [
       "increase food security",
       "boosts food security"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "increase",
+        "boosts"
+      ],
+      [
+        "原词",
+        "food security",
+        "food security"
+      ]
     ]
   },
   {
@@ -129,6 +232,18 @@
     "locator": [
       "nutritional composition",
       "nutritional make-up"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "nutritional",
+        "nutritional"
+      ],
+      [
+        "替换",
+        "composition",
+        "make-up"
+      ]
     ]
   },
   {
@@ -139,6 +254,13 @@
     "locator": [
       "clearly in a state of",
       "clearly in a state of"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "clearly in a state of",
+        "clearly in a state of"
+      ]
     ]
   },
   {
@@ -149,6 +271,18 @@
     "locator": [
       "the author's research",
       "My research suggests"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "the author's",
+        "My"
+      ],
+      [
+        "原词",
+        "research",
+        "research"
+      ]
     ]
   },
   {
@@ -160,7 +294,14 @@
       "hide-and-seek",
       "hide-and-seek"
     ],
-    "locatorParagraph": 8
+    "locatorParagraph": 8,
+    "highlights": [
+      [
+        "原词",
+        "hide-and-seek",
+        "hide-and-seek"
+      ]
+    ]
   },
   {
     "number": 49,
@@ -170,6 +311,18 @@
     "locator": [
       "gratifying to many people",
       "pleasurable to many people"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "gratifying",
+        "pleasurable"
+      ],
+      [
+        "原词",
+        "to many people",
+        "to many people"
+      ]
     ]
   },
   {
@@ -180,6 +333,18 @@
     "locator": [
       "through without being hurt",
       "through the film in one piece"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "through",
+        "through"
+      ],
+      [
+        "替换",
+        "without being hurt",
+        "in one piece"
+      ]
     ]
   },
   {
@@ -190,6 +355,13 @@
     "locator": [
       "digital arena",
       "digital arena"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "digital arena",
+        "digital arena"
+      ]
     ]
   },
   {
@@ -200,6 +372,13 @@
     "locator": [
       "physical world",
       "physical world"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "physical world",
+        "physical world"
+      ]
     ]
   },
   {
@@ -210,6 +389,13 @@
     "locator": [
       "Instagram face",
       "Instagram face"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "Instagram face",
+        "Instagram face"
+      ]
     ]
   },
   {
@@ -220,6 +406,13 @@
     "locator": [
       "obsessive filtering",
       "obsessive filtering"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "obsessive filtering",
+        "obsessive filtering"
+      ]
     ]
   },
   {
@@ -230,6 +423,13 @@
     "locator": [
       "obsession with looks",
       "obsession with looks"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "obsession with looks",
+        "obsession with looks"
+      ]
     ]
   }
 ]

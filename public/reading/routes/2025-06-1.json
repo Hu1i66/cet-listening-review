@@ -10,6 +10,18 @@
     "locator": [
       "in search of information",
       "looking mainly for information"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "in search of",
+        "looking"
+      ],
+      [
+        "原词",
+        "information",
+        "information"
+      ]
     ]
   },
   {
@@ -24,6 +36,18 @@
     "locator": [
       "change their communities",
       "changing neighborhoods"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "change",
+        "changing"
+      ],
+      [
+        "替换",
+        "communities",
+        "neighborhoods"
+      ]
     ]
   },
   {
@@ -38,6 +62,18 @@
     "locator": [
       "costs of education continually rising",
       "education is increasingly expensive"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "education",
+        "education"
+      ],
+      [
+        "替换",
+        "continually rising",
+        "increasingly expensive"
+      ]
     ]
   },
   {
@@ -52,6 +88,23 @@
     "locator": [
       "draw large crowds",
       "attract large numbers of people"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "draw",
+        "attract"
+      ],
+      [
+        "原词",
+        "large",
+        "large"
+      ],
+      [
+        "替换",
+        "crowds",
+        "numbers of people"
+      ]
     ]
   },
   {
@@ -66,6 +119,18 @@
     "locator": [
       "sometimes underestimate",
       "at times undervalued"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "sometimes",
+        "at times"
+      ],
+      [
+        "替换",
+        "underestimate",
+        "undervalued"
+      ]
     ]
   },
   {
@@ -80,6 +145,18 @@
     "locator": [
       "narrow the gap",
       "bridge the economic divide"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "narrow",
+        "bridge"
+      ],
+      [
+        "替换",
+        "gap",
+        "divide"
+      ]
     ]
   },
   {
@@ -94,6 +171,13 @@
     "locator": [
       "their family history",
       "their ancestry"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "family history",
+        "ancestry"
+      ]
     ]
   },
   {
@@ -108,6 +192,23 @@
     "locator": [
       "different income levels",
       "any income level"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "different",
+        "any"
+      ],
+      [
+        "原词",
+        "income",
+        "income"
+      ],
+      [
+        "替换",
+        "levels",
+        "level"
+      ]
     ]
   },
   {
@@ -121,6 +222,18 @@
     "locator": [
       "Besides being an information provider",
       "more than just about information"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "Besides",
+        "more than just"
+      ],
+      [
+        "原词",
+        "information",
+        "information"
+      ]
     ]
   },
   {
@@ -134,6 +247,18 @@
     "locator": [
       "build small communities of people with different backgrounds",
       "build small communities of difference"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "build small communities",
+        "build small communities"
+      ],
+      [
+        "替换",
+        "different backgrounds",
+        "difference"
+      ]
     ]
   },
   {
@@ -144,6 +269,13 @@
     "locator": [
       "open letter",
       "open letter"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "open letter",
+        "open letter"
+      ]
     ]
   },
   {
@@ -154,6 +286,13 @@
     "locator": [
       "school absences",
       "absences excused by a parent"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "absences",
+        "absences"
+      ]
     ]
   },
   {
@@ -164,6 +303,18 @@
     "locator": [
       "unexcused school absences",
       "unexcused absence"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "unexcused",
+        "unexcused"
+      ],
+      [
+        "替换",
+        "absences",
+        "absence"
+      ]
     ]
   },
   {
@@ -174,6 +325,18 @@
     "locator": [
       "assumption underlying education policies",
       "These policies assume"
+    ],
+    "highlights": [
+      [
+        "替换",
+        "assumption",
+        "assume"
+      ],
+      [
+        "原词",
+        "policies",
+        "policies"
+      ]
     ]
   },
   {
@@ -184,6 +347,18 @@
     "locator": [
       "school absences",
       "unexcused absence from school"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "school",
+        "school"
+      ],
+      [
+        "替换",
+        "absences",
+        "absence"
+      ]
     ]
   },
   {
@@ -194,6 +369,13 @@
     "locator": [
       "almost a decade",
       "almost a decade"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "almost a decade",
+        "almost a decade"
+      ]
     ]
   },
   {
@@ -204,6 +386,13 @@
     "locator": [
       "the passion principle",
       "the passion principle"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "the passion principle",
+        "the passion principle"
+      ]
     ]
   },
   {
@@ -214,6 +403,13 @@
     "locator": [
       "a stable, good-paying job",
       "a stable, good-paying job"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "a stable, good-paying job",
+        "a stable, good-paying job"
+      ]
     ]
   },
   {
@@ -224,6 +420,28 @@
     "locator": [
       "everyone is encouraged to follow their passion",
       "promote the \"follow your passion\" path for everyone"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "everyone",
+        "everyone"
+      ],
+      [
+        "替换",
+        "encouraged",
+        "promote"
+      ],
+      [
+        "原词",
+        "follow",
+        "follow"
+      ],
+      [
+        "原词",
+        "passion",
+        "passion"
+      ]
     ]
   },
   {
@@ -234,6 +452,13 @@
     "locator": [
       "employers of passionate workers",
       "Employers of passionate workers"
+    ],
+    "highlights": [
+      [
+        "原词",
+        "employers of passionate workers",
+        "Employers of passionate workers"
+      ]
     ]
   }
 ]

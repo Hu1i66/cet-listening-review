@@ -1,4 +1,4 @@
-import {findEvidence, markPhrases, matchLabel, renderOverview, renderRouteProof} from './study-route.js?v=2';
+import {findEvidence, markLocator, matchLabel, renderOverview, renderRouteProof} from './study-route.js?v=3';
 import {clozeVocabulary} from './cloze-vocabulary.js?v=1';
 import {preloadReadingReferences} from '../selection-translate.js?v=20261211-4';
 import {updateNextMissed} from '../missed-navigation.js?v=1';
@@ -270,7 +270,11 @@ function appendSentenceMarks(paragraph, text, question, anchor) {
   };
   addInterval(locating, 'is-locator');
   addInterval(judgment, 'is-judgment');
-  if (anchor) addInterval(anchor.phrase, 'locator-word', anchor.start);
+  for (const mark of anchor?.marks || []) {
+    const start = anchor.start + mark.start;
+    addInterval(mark.text, 'locator-word', start);
+    addInterval(mark.text, 'locator-' + mark.kind, start);
+  }
   if (!intervalMap.size) {
     renderBlankMarkers(paragraph, text);
     return;
@@ -479,7 +483,7 @@ async function loadClozeNotes(data) {
 
 async function loadStudyRoutes(data) {
   try {
-    const response = await fetch(`routes/${encodeURIComponent(data.id)}.json?v=2`);
+    const response = await fetch(`routes/${encodeURIComponent(data.id)}.json?v=3`);
     if (!response.ok) return;
     const notes = await response.json();
     if (paper !== data) return;
@@ -504,8 +508,8 @@ async function loadStudyRoutes(data) {
 function renderStudyPreview() {
   renderOverview(paper, current, selectQuestion);
   if (current.route?.locator) {
-    markPhrases($('question-stem'), current.stem, [current.route.locator[0]], 'locator-word');
-  } else if (currentSection === 'B') markPhrases($('question-stem'), current.stem, current.route?.keys);
+    markLocator($('question-stem'), current.stem, current.route, 0);
+  } else if (currentSection === 'B') markLocator($('question-stem'), current.stem, current.route, 0, current.route?.keys);
   const contrast = $('route-contrast');
   contrast.hidden = !current.route?.contrast;
   if (!contrast.hidden) contrast.querySelector('p').textContent = current.route.contrast;
@@ -533,8 +537,8 @@ function renderAnalysis() {
     return;
   }
   $('clear-marks').hidden = false;
-  $('locating-sentence').textContent = current.locatingSentence || '暂无可靠定位句';
-  $('judgment-sentence').textContent = current.judgmentSentence || current.locatingSentence || '暂无判断句';
+  markLocator($('locating-sentence'), current.locatingSentence || '暂无可靠定位句', current.route, 1);
+  markLocator($('judgment-sentence'), current.judgmentSentence || current.locatingSentence || '暂无判断句', current.route, 1);
   $('answer-line').textContent = current.answer
     ? `答案 ${current.answer}${answerTextForCurrent() ? ` · ${answerTextForCurrent()}` : ''}`
     : '答案暂未载入';
