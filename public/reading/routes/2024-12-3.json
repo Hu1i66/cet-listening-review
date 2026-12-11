@@ -7,7 +7,11 @@
       "feel less so"
     ],
     "clue": "we become less and less conscious of our dependence on others",
-    "why": "题干的 less so 要回指前面的依赖感。谈现代分工的段落正好写出这种反差，人们在生活中越来越依赖别人，自己却越来越感觉独立。"
+    "why": "题干的 less so 要回指前面的依赖感。谈现代分工的段落正好写出这种反差，人们在生活中越来越依赖别人，自己却越来越感觉独立。",
+    "locator": [
+      "reliant on others for basic needs",
+      "dependent on others for their basic needs"
+    ]
   },
   {
     "number": 37,
@@ -16,7 +20,11 @@
       "mutual condemnation"
     ],
     "clue": "Fruitful debates might actually take place in this area",
-    "why": "找 productive 的近义词 fruitful，再读后面的 condemnation met with counter-condemnation，正是双方互相指责。前一段也提到争论，重点在双方都有具体方案。"
+    "why": "找 productive 的近义词 fruitful，再读后面的 condemnation met with counter-condemnation，正是双方互相指责。前一段也提到争论，重点在双方都有具体方案。",
+    "locator": [
+      "productive debates",
+      "Fruitful debates"
+    ]
   },
   {
     "number": 38,
@@ -26,7 +34,11 @@
       "without building any relationships"
     ],
     "clue": "No relationship has to be built before an exchange can take place",
-    "why": "用 money 和 relationships 找到交易过程，双方谈妥价格就能成交，省去了建立关系这一步。接下来的 In this way 把这件事连到自觉更独立的结果。"
+    "why": "用 money 和 relationships 找到交易过程，双方谈妥价格就能成交，省去了建立关系这一步。接下来的 In this way 把这件事连到自觉更独立的结果。",
+    "locator": [
+      "without building any relationships",
+      "No relationship has to be built"
+    ]
   },
   {
     "number": 39,
@@ -35,7 +47,11 @@
       "misconceptions rather than money"
     ],
     "clue": "It's a matter of false consciousness",
-    "why": "先把 misconceptions 换成 false consciousness，再向前核对 dollars and cents。这一段给贸易问题定性，后面谈金钱的段落解释的是错觉怎样产生。"
+    "why": "先把 misconceptions 换成 false consciousness，再向前核对 dollars and cents。这一段给贸易问题定性，后面谈金钱的段落解释的是错觉怎样产生。",
+    "locator": [
+      "misconceptions",
+      "false consciousness"
+    ]
   },
   {
     "number": 40,
@@ -45,7 +61,11 @@
       "overseas"
     ],
     "clue": "forging bonds of affection between American consumers and foreign producers",
-    "why": "用少见的 bonds of affection 找到建议，再核对一端是本国消费者，另一端是国外生产者。前段解释感恩陌生人有多难，这里才提出赢得政策辩论的做法。"
+    "why": "用少见的 bonds of affection 找到建议，再核对一端是本国消费者，另一端是国外生产者。前段解释感恩陌生人有多难，这里才提出赢得政策辩论的做法。",
+    "locator": [
+      "forge bonds of affection",
+      "forging bonds of affection"
+    ]
   },
   {
     "number": 41,
@@ -55,7 +75,11 @@
       "strangers to each other"
     ],
     "clue": "when we trade, we trade with strangers",
-    "why": "Tocqueville 在多段出现，先用「和谁交易」找 trade with strangers，再核对与祖辈的对照。本段用匿名性解释现代交易双方为何互不相识。"
+    "why": "Tocqueville 在多段出现，先用「和谁交易」找 trade with strangers，再核对与祖辈的对照。本段用匿名性解释现代交易双方为何互不相识。",
+    "locator": [
+      "unlike our ancestors",
+      "As opposed to the ancestors"
+    ]
   },
   {
     "number": 42,
@@ -64,7 +88,11 @@
       "rely mostly on themselves"
     ],
     "clue": "meeting their own basic material needs",
-    "why": "找到分工尚未发展的时代，再看人们自己建房、耕地和养牲畜，这些例子都在解释如何满足基本需要。mostly 与原文 relatively independent 的程度相符。"
+    "why": "找到分工尚未发展的时代，再看人们自己建房、耕地和养牲畜，这些例子都在解释如何满足基本需要。mostly 与原文 relatively independent 的程度相符。",
+    "locator": [
+      "meet their personal needs",
+      "meeting their own basic material needs"
+    ]
   },
   {
     "number": 43,
@@ -74,7 +102,11 @@
       "people abroad"
     ],
     "clue": "scarcely a single commodity in any American household",
-    "why": "先用 manufacture and sale 找供应链，scarcely 和 isn't 连起来是说几乎件件美国家庭商品的生产和销售都要靠全球劳动者。"
+    "why": "先用 manufacture and sale 找供应链，scarcely 和 isn't 连起来是说几乎件件美国家庭商品的生产和销售都要靠全球劳动者。",
+    "locator": [
+      "in American homes",
+      "in any American household"
+    ]
   },
   {
     "number": 44,
@@ -83,7 +115,11 @@
       "domestic producers and communities"
     ],
     "clue": "lost livelihoods and hollowed-out communities",
-    "why": "顺着 Protectionists 找国内生产者付出的代价，lost livelihoods 和 hollowed-out communities 分别指失去生计和社区衰落。同段开头是自由贸易派从消费者一方列举好处，题干问的是另一方的理由。"
+    "why": "顺着 Protectionists 找国内生产者付出的代价，lost livelihoods 和 hollowed-out communities 分别指失去生计和社区衰落。同段开头是自由贸易派从消费者一方列举好处，题干问的是另一方的理由。",
+    "locator": [
+      "domestic producers",
+      "domestic producers"
+    ]
   },
   {
     "number": 45,
@@ -92,66 +128,107 @@
       "grateful to strangers overseas"
     ],
     "clue": "gratitude toward foreign strangers is therefore an uphill task",
-    "why": "找 grateful 对应的 gratitude，配合 foreign strangers 锁定对象。段末的 an uphill task 对应极难让人意识到依赖、心怀感激，下一段才提解决办法。"
+    "why": "找 grateful 对应的 gratitude，配合 foreign strangers 锁定对象。段末的 an uphill task 对应极难让人意识到依赖、心怀感激，下一段才提解决办法。",
+    "locator": [
+      "grateful to strangers overseas",
+      "gratitude toward foreign strangers"
+    ]
   },
   {
     "number": 46,
     "contrast": "A 说辨认大脑两半球，B 说判定个人由哪一侧主导，C 说区分语言和数学特长，D 说查明大脑如何执行任务。",
     "clue": "whether the right or left half of your brain is dominant",
-    "why": "在首句顺着 assert 找测试承诺判断的内容，whether 引出的是哪侧占主导，选 B。A 只说区分两侧，漏掉整个问题围绕的 dominant。"
+    "why": "在首句顺着 assert 找测试承诺判断的内容，whether 引出的是哪侧占主导，选 B。A 只说区分两侧，漏掉整个问题围绕的 dominant。",
+    "locator": [
+      "personality quizzes online",
+      "personality quizzes online"
+    ]
   },
   {
     "number": 47,
     "contrast": "A 谈单侧怎样影响创造力，B 谈两侧怎样交替工作，C 谈两侧怎样协作，D 谈一侧怎样支配另一侧。",
     "clue": "how the two halves of our brains work together",
-    "why": "用 stranger than fiction 回找同一句的主语，work together 就是 cooperate，选 C。B 的 alternately 把同时合作改成了轮流工作。"
+    "why": "用 stranger than fiction 回找同一句的主语，work together 就是 cooperate，选 C。B 的 alternately 把同时合作改成了轮流工作。",
+    "locator": [
+      "stranger than fiction",
+      "stranger than fiction"
+    ]
   },
   {
     "number": 48,
     "contrast": "A 指与两半球对称的假设冲突，B 指与宇宙演化观冲突，C 指与两半球协作冲突，D 指与右脑控制左侧身体冲突。",
     "clue": "disrupted the idea that nature tends toward perfect symmetry",
-    "why": "scientists struggled 后的 because 点出科学家预设自然倾向完美对称，因而难以接受两半球功能有别，选 A。C 借了前文的协作，却没解释对称性这一顾虑。"
+    "why": "scientists struggled 后的 because 点出科学家预设自然倾向完美对称，因而难以接受两半球功能有别，选 A。C 借了前文的协作，却没解释对称性这一顾虑。",
+    "locator": [
+      "difficulty endorsing the idea",
+      "struggled with this idea"
+    ]
   },
   {
     "number": 49,
     "contrast": "A 把半球主导类型与性格挂钩，B 说左右半球有显著差别，C 说半球与性格几乎无关，D 说不同脑区分管不同活动。",
     "clue": "and that this is related to personality, is categorically false",
-    "why": "题干问被否定的观点，从 categorically false 向前追溯，就能找到「按左右脑主导给人分类并解释性格」的说法，选 A。C 是科学家的判断，放进 rejected 后方向正好相反。"
+    "why": "题干问被否定的观点，从 categorically false 向前追溯，就能找到「按左右脑主导给人分类并解释性格」的说法，选 A。C 是科学家的判断，放进 rejected 后方向正好相反。",
+    "locator": [
+      "long rejected",
+      "don't believe that and never have"
+    ]
   },
   {
     "number": 50,
     "contrast": "A 质疑测验的权威地位，B 审查它是否原创，C 评估它有多流行，D 质疑它的结论是否可靠。",
     "clue": "take it with an enormous grain of salt",
-    "why": "末段先说测试吸引人，再用 But 引出建议。take it with a grain of salt 是对结果持保留态度，对应 D，A 把怀疑的对象换成了权威地位。"
+    "why": "末段先说测试吸引人，再用 But 引出建议。take it with a grain of salt 是对结果持保留态度，对应 D，A 把怀疑的对象换成了权威地位。",
+    "locator": [
+      "online quiz",
+      "online quiz"
+    ]
   },
   {
     "number": 51,
     "contrast": "A 说教室通常没有墙，B 说学生可以选老师，C 说同伴合作优先于授课，D 说表面混乱但配合紧密。",
     "clue": "What looks at times like chaos is in fact a carefully orchestrated plan",
-    "why": "从轮换授课方式往下读，教师每天早上一起敲定学生的个别计划，正好解释看似混乱却协调严密，选 D。A 把打通班级界限理解成了教室的建筑特征。"
+    "why": "从轮换授课方式往下读，教师每天早上一起敲定学生的个别计划，正好解释看似混乱却协调严密，选 D。A 把打通班级界限理解成了教室的建筑特征。",
+    "locator": null
   },
   {
     "number": 52,
     "contrast": "A 预测教师加薪，B 预测模式可能成功，C 预测总成本下降，D 预测结果会像一场赌博。",
     "clue": "the gamble could pay off",
-    "why": "按 initial research 找原句，判断方向看动词 pay off，指这次尝试可能奏效，选 B。D 抄到 gamble，却把对既有尝试的比喻当作研究预测的结果。"
+    "why": "按 initial research 找原句，判断方向看动词 pay off，指这次尝试可能奏效，选 B。D 抄到 gamble，却把对既有尝试的比喻当作研究预测的结果。",
+    "locator": [
+      "initial research",
+      "Initial research"
+    ]
   },
   {
     "number": 53,
     "contrast": "A 谈改革教学方式才能提振士气，B 把少听同事的课归因于太忙，C 把进步缓慢归因于缺乏协作，D 说教师的出色工作常被忽略。",
     "clue": "slow to advance because we are working in isolation",
-    "why": "用 Andi Fourlis 找引语，第二句的 because 把职业进步慢与各自孤立工作直接连起来，选 C。B 来自前一句很少串班听课的现象，却自行加了忙碌这个原因。"
+    "why": "用 Andi Fourlis 找引语，第二句的 because 把职业进步慢与各自孤立工作直接连起来，选 C。B 来自前一句很少串班听课的现象，却自行加了忙碌这个原因。",
+    "locator": [
+      "Andi Fourlis",
+      "Andi Fourlis"
+    ]
   },
   {
     "number": 54,
     "contrast": "A 谈文理教师分工互补，B 谈文科教师听不懂科学课，C 谈新模式让老师了解听课反馈，D 谈科学教师依靠正式评价发现问题。",
     "clue": "wouldn't have known about the confusion on her own",
-    "why": "Hall 听不懂就当面指出困惑，让授课老师知道内容可能也难住了学生，这个例子支持团队能提供教学反馈，选 C。D 把一次同伴反馈推广成科学教师都依赖特定评价。"
+    "why": "Hall 听不懂就当面指出困惑，让授课老师知道内容可能也难住了学生，这个例子支持团队能提供教学反馈，选 C。D 把一次同伴反馈推广成科学教师都依赖特定评价。",
+    "locator": [
+      "Jeff Hall",
+      "Hall said"
+    ]
   },
   {
     "number": 55,
     "contrast": "A 问怎样安置单独授课的教师，B 问课表应放哪些内容，C 问怎样招募志愿教师，D 问怎样评估每位教师的表现。",
     "clue": "how to evaluate four teachers on the performance of 135 students",
-    "why": "用 difficult problems 找末段的 thorny questions，后面的例子问四位教师共同带班时怎样分别评价，选 D。B 容易联想到 scheduling nightmare，但文中难的是安排时间，选项问的是课表内容。"
+    "why": "用 difficult problems 找末段的 thorny questions，后面的例子问四位教师共同带班时怎样分别评价，选 D。B 容易联想到 scheduling nightmare，但文中难的是安排时间，选项问的是课表内容。",
+    "locator": [
+      "difficult problems",
+      "thorny questions"
+    ]
   }
 ]

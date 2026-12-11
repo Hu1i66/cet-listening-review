@@ -7,7 +7,11 @@
       "deforested and degraded land"
     ],
     "clue": "the company's drive fits into the Bonn Challenge",
-    "why": "先找以百万公顷为单位的全球目标。Bonn Challenge 后写到 1.5 亿和 3.5 亿公顷，句首 fits into 交代了公司项目与全球目标的关系。"
+    "why": "先找以百万公顷为单位的全球目标。Bonn Challenge 后写到 1.5 亿和 3.5 亿公顷，句首 fits into 交代了公司项目与全球目标的关系。",
+    "locator": [
+      "millions of hectares",
+      "150 million hectares"
+    ]
   },
   {
     "number": 37,
@@ -17,7 +21,11 @@
       "small-scale farmers"
     ],
     "clue": "trees or shrubs are grown among or around crops",
-    "why": "找树、灌木和庄稼怎样种在一起。括号里解释了这种种法如何提高土地生产力，括号后接小农户靠它维持生计，正好补齐题干后半句。"
+    "why": "找树、灌木和庄稼怎样种在一起。括号里解释了这种种法如何提高土地生产力，括号后接小农户靠它维持生计，正好补齐题干后半句。",
+    "locator": [
+      "trees or shrubs together with crops",
+      "trees or shrubs are grown among or around crops"
+    ]
   },
   {
     "number": 38,
@@ -27,7 +35,11 @@
       "investment returns"
     ],
     "clue": "makes the economic and business case for reforestation",
-    "why": "用 argument 去找 case，这里指支持造林的经济理由。20x20 发起人接着解释，吸引私人资金就得让投资者看见回报；下段才展开具体赚钱方式。"
+    "why": "用 argument 去找 case，这里指支持造林的经济理由。20x20 发起人接着解释，吸引私人资金就得让投资者看见回报；下段才展开具体赚钱方式。",
+    "locator": [
+      "investment returns",
+      "a return on their investment"
+    ]
   },
   {
     "number": 39,
@@ -36,7 +48,11 @@
       "location is appropriate"
     ],
     "clue": "in the right location, perhaps all you need is time",
-    "why": "带着「地点合适」找哥斯达黎加的牧场：停止人为管理后，牧地重新长成森林。也出现几十年、几百年的段落讲的是自然恢复的速度。"
+    "why": "带着「地点合适」找哥斯达黎加的牧场：停止人为管理后，牧地重新长成森林。也出现几十年、几百年的段落讲的是自然恢复的速度。",
+    "locator": [
+      "without human intervention",
+      "with no intervention from humans"
+    ]
   },
   {
     "number": 40,
@@ -45,7 +61,11 @@
       "necessary conditions"
     ],
     "clue": "the right stakeholders, the right analysis and sufficient capital",
-    "why": "先找同时研究森林和气候的 Walter Vergara。他列出激励、参与方、分析和资金，末尾的 it can happen 对应条件具备后森林可以恢复。"
+    "why": "先找同时研究森林和气候的 Walter Vergara。他列出激励、参与方、分析和资金，末尾的 it can happen 对应条件具备后森林可以恢复。",
+    "locator": [
+      "forest and climate expert",
+      "forest and climate specialist"
+    ]
   },
   {
     "number": 41,
@@ -55,7 +75,11 @@
       "risks are not high"
     ],
     "clue": "only runs major projects in what they consider \"low-risk\" countries",
-    "why": "把 exclusively 换成 only，就能看出限定的是大型项目选址。看公司的 low-risk countries，可和讲旱地气候险恶的段落区分开。"
+    "why": "把 exclusively 换成 only，就能看出限定的是大型项目选址。看公司的 low-risk countries，可和讲旱地气候险恶的段落区分开。",
+    "locator": [
+      "risks are not high",
+      "\"low-risk\" countries"
+    ]
   },
   {
     "number": 42,
@@ -65,7 +89,11 @@
       "even centuries"
     ],
     "clue": "it can take decades or hundreds of years",
-    "why": "用两个时间尺度一起找。技术负责人先问大自然能否自行恢复，再说要等几十年到几百年，这也解释了公司为何想加快进程。"
+    "why": "用两个时间尺度一起找。技术负责人先问大自然能否自行恢复，再说要等几十年到几百年，这也解释了公司为何想加快进程。",
+    "locator": [
+      "scores of years or even centuries",
+      "decades or hundreds of years"
+    ]
   },
   {
     "number": 43,
@@ -75,7 +103,11 @@
       "carbon credits"
     ],
     "clue": "sell carbon credits to companies keen to offset their emissions",
-    "why": "从最独特的 carbon credits 回看段首，可连着找到木材销售、坚果和油等林产品。三项都在列举森林如何带来收入。"
+    "why": "从最独特的 carbon credits 回看段首，可连着找到木材销售、坚果和油等林产品。三项都在列举森林如何带来收入。",
+    "locator": [
+      "carbon credits",
+      "sell carbon credits"
+    ]
   },
   {
     "number": 44,
@@ -84,7 +116,11 @@
       "crops that can grow among trees"
     ],
     "clue": "hoping to find crop varieties that manage to grow under the shade of trees",
-    "why": "先找全球研究项目 Breedcafs，接着看它想筛选怎样的作物：能在树荫下生长的品种。另一段解释农林混种的用途，这里才写到选种研究。"
+    "why": "先找全球研究项目 Breedcafs，接着看它想筛选怎样的作物：能在树荫下生长的品种。另一段解释农林混种的用途，这里才写到选种研究。",
+    "locator": [
+      "grow among trees",
+      "grow under the shade of trees"
+    ]
   },
   {
     "number": 45,
@@ -94,66 +130,107 @@
       "without human intervention"
     ],
     "clue": "We typically operate where nature does not come back by itself",
-    "why": "在公司负责人引语里，typically operate 对应「通常选在哪里」，后半句指出当地自然植被很难自行恢复。讲低风险国家的段落限定的是大型项目。"
+    "why": "在公司负责人引语里，typically operate 对应「通常选在哪里」，后半句指出当地自然植被很难自行恢复。讲低风险国家的段落限定的是大型项目。",
+    "locator": [
+      "impossible without human intervention",
+      "nature does not come back by itself"
+    ]
   },
   {
     "number": 46,
     "contrast": "A 看对动力本质的信念，B 看坚持时如何使用内在能量，C 看对自律本身的理解，D 看抵抗诱惑的能力。",
     "clue": "Your answer matters, as it determines how much self-discipline you experience.",
-    "why": "沿 Your answer 回看上一段，作者问的是「你认为自己的自律会越用越少，还是越用越强」。所以选 C；A 也讲信念，换掉了信念的对象。"
+    "why": "沿 Your answer 回看上一段，作者问的是「你认为自己的自律会越用越少，还是越用越强」。所以选 C；A 也讲信念，换掉了信念的对象。",
+    "locator": [
+      "how much self-discipline people experience",
+      "how much self-discipline you experience"
+    ]
   },
   {
     "number": 47,
     "contrast": "A 把自律看成会用尽的资源，B 认为越用越强，C 看它是否取决于意志力，D 说练习本身让人精疲力尽。",
     "clue": "self-control as a resource that is depleted with use",
-    "why": "按题干 years of research 找 For years，旧研究认为自控力会随使用而消耗，选 A。B 的说法出现在 More recently 之后，时代线索不同。"
+    "why": "按题干 years of research 找 For years，旧研究认为自控力会随使用而消耗，选 A。B 的说法出现在 More recently 之后，时代线索不同。",
+    "locator": [
+      "years of research",
+      "For years, research in psychology"
+    ]
   },
   {
     "number": 48,
     "contrast": "A 想说明放弃旧观念有多紧迫，B 想说明自律能越用越强的看法有亲身经验支持，C 强调坚持对工作成就的作用，D 要印证以往研究的一致结论。",
     "clue": "you've already had such an experience, so you've shown that it's possible",
-    "why": "先读段首 a force that feeds itself，再看回忆成功经历后作者说「你已证明这有可能」，选 B。C 抓住了坚持并完成任务的情节，却漏掉作者借它说明的自律观念。"
+    "why": "先读段首 a force that feeds itself，再看回忆成功经历后作者说「你已证明这有可能」，选 B。C 抓住了坚持并完成任务的情节，却漏掉作者借它说明的自律观念。",
+    "locator": [
+      "meeting the goal",
+      "met the goal"
+    ]
   },
   {
     "number": 49,
     "contrast": "A 要排查哪里出了问题，B 要盯住任务最难处，C 要调动力量继续工作，D 要从身边人那里获得能量。",
     "clue": "focus on gathering more energy at this point",
-    "why": "找到 If not 承接「抽不出时间休息」，后面让人把注意力放在鼓起劲继续做上，选 C。D 添了能量来自他人的说法，下一段提榜样时也只是让人想象对方如何坚持。"
+    "why": "找到 If not 承接「抽不出时间休息」，后面让人把注意力放在鼓起劲继续做上，选 C。D 添了能量来自他人的说法，下一段提榜样时也只是让人想象对方如何坚持。",
+    "locator": [
+      "take breaks to recharge",
+      "need breaks to recharge"
+    ]
   },
   {
     "number": 50,
     "contrast": "A 说练得越多阻力越大，B 说越练越自豪，C 说强行落实自律更能证明意志力，D 说反复练习让自律本身变强。",
     "clue": "you strengthen that muscle",
-    "why": "读肌肉比喻后的结果：每抵抗一次诱惑，自律就增强一分，下次同类任务也更省力，选 D。C 把练习带来的改变写成了对意志力的证明。"
+    "why": "读肌肉比喻后的结果：每抵抗一次诱惑，自律就增强一分，下次同类任务也更省力，选 D。C 把练习带来的改变写成了对意志力的证明。",
+    "locator": [
+      "to a muscle",
+      "akin to a muscle"
+    ]
   },
   {
     "number": 51,
     "contrast": "A 说家长已设置手机过滤，B 说他们试图减少不雅画面传播，C 说他们担心孩子接触不雅内容，D 说他们努力控制孩子用屏时间。",
     "clue": "about half of parents of teens are worried",
-    "why": "先锁定 about half，紧随的动作是 worried，担心孩子看到网上的不雅内容，对应 C。A 的手机设置在下句，是文章提供的办法，数字没有统计采用办法的人。"
+    "why": "先锁定 about half，紧随的动作是 worried，担心孩子看到网上的不雅内容，对应 C。A 的手机设置在下句，是文章提供的办法，数字没有统计采用办法的人。",
+    "locator": [
+      "around half of parents of teens",
+      "about half of parents of teens"
+    ]
   },
   {
     "number": 52,
     "contrast": "A 说有意义的活动被挤占，B 说孤独和低落加重，C 说社交时间减少，D 说对网络霸凌更警觉。",
     "clue": "end up feeling more alone and sad than ever",
-    "why": "把 a large amount of research 对到 Ample research，往后读到孩子本想交朋友，结果更孤单、更难过，选 B。A 属于前段作者列举的日常活动影响。"
+    "why": "把 a large amount of research 对到 Ample research，往后读到孩子本想交朋友，结果更孤单、更难过，选 B。A 属于前段作者列举的日常活动影响。",
+    "locator": [
+      "a large amount of research",
+      "Ample research"
+    ]
   },
   {
     "number": 53,
     "contrast": "A 说感受根深蒂固，B 说反应出于本能，C 说作者的体验很独特，D 说几种相互拉扯的感受并存。",
     "clue": "The convenience of communication",
-    "why": "找到作者写自家孩子的段落：孩子放学后能用手机联系家长接送，可她为控制使用时间甚至想把手机扔进湖里，选 D。强烈的措辞容易让人选 A，但段落没有交代这种看法持续了多久。"
+    "why": "找到作者写自家孩子的段落：孩子放学后能用手机联系家长接送，可她为控制使用时间甚至想把手机扔进湖里，选 D。强烈的措辞容易让人选 A，但段落没有交代这种看法持续了多久。",
+    "locator": [
+      "screen time",
+      "keep their screen time low"
+    ]
   },
   {
     "number": 54,
     "contrast": "A 说父母保障网络安全越来越难，B 说父母因不了解屏幕上的内容而害怕，C 说亲子双方都难以应对，D 说双方都害怕其中的不确定性。",
     "clue": "frightening to parents because we don't really know what's there",
-    "why": "读 Winslet 本人的引语，parents 给出感到害怕的人，because 后面给出原因，合在一起对应 B。D 也说不确定性，却把孩子也算成了感到害怕的人。"
+    "why": "读 Winslet 本人的引语，parents 给出感到害怕的人，because 后面给出原因，合在一起对应 B。D 也说不确定性，却把孩子也算成了感到害怕的人。",
+    "locator": [
+      "Kate Winslet",
+      "Kate Winslet"
+    ]
   },
   {
     "number": 55,
     "contrast": "A 提醒父母兼顾现实和网络风险，B 主张政府监管，C 主张父母指导具体使用，D 比较网络危险与心理健康问题的严重程度。",
     "clue": "real-world dangers, but all the ones sneaking online",
-    "why": "末句把 real-world dangers 和 sneaking online 并列，两边都是父母要留意的风险，选 A。C 从「应重视」多推出了「应指导使用」这项具体做法。"
+    "why": "末句把 real-world dangers 和 sneaking online 并列，两边都是父母要留意的风险，选 A。C 从「应重视」多推出了「应指导使用」这项具体做法。",
+    "locator": null
   }
 ]

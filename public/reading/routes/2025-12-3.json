@@ -7,7 +7,11 @@
       "the turn"
     ],
     "clue": "take the turn after yielding to pedestrians and traffic",
-    "why": "Q 段用 after 说明转弯要等到行人和车流通过之后。P 段也讲闪黄灯，但题干特指箭头。"
+    "why": "Q 段用 after 说明转弯要等到行人和车流通过之后。P 段也讲闪黄灯，但题干特指箭头。",
+    "locator": [
+      "a flashing yellow arrow",
+      "a flashing yellow arrow"
+    ]
   },
   {
     "number": 37,
@@ -17,7 +21,11 @@
       "originated"
     ],
     "clue": "in San Francisco the first red and green electric light system",
-    "why": "I 段以旧金山对上 American city，接着说明这套红绿灯可自动操作。J 段的底特律也有一项首创，那里是三色灯。"
+    "why": "I 段以旧金山对上 American city，接着说明这套红绿灯可自动操作。J 段的底特律也有一项首创，那里是三色灯。",
+    "locator": [
+      "red and green automatic traffic light system",
+      "red and green electric light system"
+    ]
   },
   {
     "number": 38,
@@ -27,7 +35,11 @@
       "justifies the cost"
     ],
     "clue": "saving time on the road is well worth it",
-    "why": "A 段先交代洛杉矶更新信号灯的支出，下一句换到居民视角。well worth it 指花这笔钱换来路上节省的时间很值。"
+    "why": "A 段先交代洛杉矶更新信号灯的支出，下一句换到居民视角。well worth it 指花这笔钱换来路上节省的时间很值。",
+    "locator": [
+      "time saved on the road",
+      "saving time on the road"
+    ]
   },
   {
     "number": 39,
@@ -36,7 +48,11 @@
       "ordinary people"
     ],
     "clue": "made cars affordable for more common people",
-    "why": "J 段讲福特怎样让普通人买得起车。顺着 by 往后读，larger scale factory production 正是题干给出的原因。"
+    "why": "J 段讲福特怎样让普通人买得起车。顺着 by 往后读，larger scale factory production 正是题干给出的原因。",
+    "locator": [
+      "Mass production",
+      "larger scale factory production"
+    ]
   },
   {
     "number": 40,
@@ -45,7 +61,11 @@
       "some variations"
     ],
     "clue": "fairly consistent across the board with various deviations",
-    "why": "R 段先概括各地信号灯含义，再分颜色举例。across the board 表示普遍如此，deviations 对应仍有差异，两层都要对上。"
+    "why": "R 段先概括各地信号灯含义，再分颜色举例。across the board 表示普遍如此，deviations 对应仍有差异，两层都要对上。",
+    "locator": [
+      "almost the same everywhere",
+      "fairly consistent across the board"
+    ]
   },
   {
     "number": 41,
@@ -54,7 +74,11 @@
       "mid-twentieth century"
     ],
     "clue": "Crosswalks weren't even introduced until 1951",
-    "why": "L 段的 Crosswalks 就是人行横道，1951 年对上二十世纪中叶。段末的 1899 年说的是行人死亡事件。"
+    "why": "L 段的 Crosswalks 就是人行横道，1951 年对上二十世纪中叶。段末的 1899 年说的是行人死亡事件。",
+    "locator": [
+      "Pedestrian crossings",
+      "Crosswalks"
+    ]
   },
   {
     "number": 42,
@@ -63,7 +87,11 @@
       "expansion of cities"
     ],
     "clue": "so did the race to solve growing traffic problems",
-    "why": "F 段首句前半写交通量和城市都在增长，后半用 so did the race 写人们随之竞相寻找办法。两件事同步发展。"
+    "why": "F 段首句前半写交通量和城市都在增长，后半用 so did the race 写人们随之竞相寻找办法。两件事同步发展。",
+    "locator": [
+      "raced to address increasing traffic problems",
+      "the race to solve growing traffic problems"
+    ]
   },
   {
     "number": 43,
@@ -72,7 +100,11 @@
       "traffic accidents reduced"
     ],
     "clue": "decreasing accidents that come from running red lights",
-    "why": "K 段把 cautionary yellow light 和闯红灯事故减少连在一句里。M 段也说黄灯让路口更安全，但接下来讲的是造价与普及。"
+    "why": "K 段把 cautionary yellow light 和闯红灯事故减少连在一句里。M 段也说黄灯让路口更安全，但接下来讲的是造价与普及。",
+    "locator": [
+      "warning yellow light",
+      "cautionary yellow light"
+    ]
   },
   {
     "number": 44,
@@ -81,7 +113,11 @@
       "the first traffic light"
     ],
     "clue": "adapted from the railroad signal system",
-    "why": "B 段先写伦敦第一盏交通灯，下一句的 It 接的就是这盏灯。adapted from 交代设计来源，对应题干 served as the basis。"
+    "why": "B 段先写伦敦第一盏交通灯，下一句的 It 接的就是这盏灯。adapted from 交代设计来源，对应题干 served as the basis。",
+    "locator": [
+      "signal system on the railroad",
+      "railroad signal system"
+    ]
   },
   {
     "number": 45,
@@ -91,66 +127,112 @@
       "ignoring a red light"
     ],
     "clue": "check both ways for oncoming traffic",
-    "why": "N 段从绿灯放行转到驾驶员仍要向两侧查看，因为别的驾驶员可能走神或闯灯。R 段也提绿灯谨慎通行，细节在 N 段。"
+    "why": "N 段从绿灯放行转到驾驶员仍要向两侧查看，因为别的驾驶员可能走神或闯灯。R 段也提绿灯谨慎通行，细节在 N 段。",
+    "locator": [
+      "traffic on either side",
+      "check both ways for oncoming traffic"
+    ]
   },
   {
     "number": 46,
     "contrast": "A 把注意力引向过去和未来，B 关注眼前且暂缓评判，C 聚焦个人情绪，D 说面对别人的评判时保持平静。",
     "clue": "not to react to experience with likes and dislikes or judgments of good and bad",
-    "why": "第 3 段把暂缓好恶评判与 more fully present 连起来，两点合在一起选 B。C 把上一段举例用的快乐和恐惧当成了练习的全部内容。"
+    "why": "第 3 段把暂缓好恶评判与 more fully present 连起来，两点合在一起选 B。C 把上一段举例用的快乐和恐惧当成了练习的全部内容。",
+    "locator": [
+      "practicing mindfulness",
+      "practice of mindfulness"
+    ]
   },
   {
     "number": 47,
     "contrast": "A 说技术推动产品更新，B 说注意力本身可以买卖，C 把利润来源归为卖手机和改造社交媒体，D 说消费者购物欠考虑。",
     "clue": "a commodity that big corporations buy and sell",
-    "why": "找 Jenny Odell 的名字，再看 commodity 指代的对象。成为商品的是 human attention，选 B，C 中的手机和社交媒体则是企业接触用户的手段。"
+    "why": "找 Jenny Odell 的名字，再看 commodity 指代的对象。成为商品的是 human attention，选 B，C 中的手机和社交媒体则是企业接触用户的手段。",
+    "locator": [
+      "Jenny Odell",
+      "Jenny Odell"
+    ]
   },
   {
     "number": 48,
     "contrast": "A 是持续分心，B 是失去抵抗诱惑的能力，C 是失去观察体验的能力，D 是被诱导去认同注意力经济。",
     "clue": "a perpetual diversion from the present moment",
-    "why": "手机和社交媒体之后紧接着说 devices 带来 perpetual diversion，意思是不断使人从当下分心，选 A。C 把下句“感觉难以专注”夸成了观察能力丧失。"
+    "why": "手机和社交媒体之后紧接着说 devices 带来 perpetual diversion，意思是不断使人从当下分心，选 A。C 把下句“感觉难以专注”夸成了观察能力丧失。",
+    "locator": [
+      "prevalent use of mobile phones",
+      "The devices most people use"
+    ]
   },
   {
     "number": 49,
     "contrast": "A 减少对别人的武断判断，B 转向精神追求，C 改善人际关系，D 重拾享受现有生活的能力。",
     "clue": "build stronger, healthier relationships",
-    "why": "用 some scholars 找到转折，学者先说也能为别人练习正念，下一句给出人际关系更健康的好处，选 C。D 容易对应上一段 relish，但题干指定的学者在下一段才出现。"
+    "why": "用 some scholars 找到转折，学者先说也能为别人练习正念，下一句给出人际关系更健康的好处，选 C。D 容易对应上一段 relish，但题干指定的学者在下一段才出现。",
+    "locator": [
+      "some scholars",
+      "some scholars"
+    ]
   },
   {
     "number": 50,
     "contrast": "A 强调双方坦诚分享经历，B 强调专心建立亲密关系，C 强调倾听时专注且暂缓评判，D 强调提醒对方提防手机干扰。",
     "clue": "listening to them with complete attention without judgment",
-    "why": "沿 another person's presence 找到具体动作 listening，后面的两个修饰语分别要求全神贯注和放下评判，选 C。A 将单向倾听改成了双方分享。"
+    "why": "沿 another person's presence 找到具体动作 listening，后面的两个修饰语分别要求全神贯注和放下评判，选 C。A 将单向倾听改成了双方分享。",
+    "locator": [
+      "in another person's presence",
+      "in another person's presence"
+    ]
   },
   {
     "number": 51,
     "contrast": "A 说作者随机点选，B 说他欣然接受，C 说他做得自信，D 说他顺从地照做。",
     "clue": "Like a lamb, I complied",
-    "why": "第二次面对识别图时，作者把自己比作温顺的羊，又用了 complied（照做），选 D。第一次点选时他还有些恼火，与 B 的欣然接受相冲突。"
+    "why": "第二次面对识别图时，作者把自己比作温顺的羊，又用了 complied（照做），选 D。第一次点选时他还有些恼火，与 B 的欣然接受相冲突。",
+    "locator": [
+      "Captcha test",
+      "Captcha test"
+    ],
+    "locatorParagraph": 1
   },
   {
     "number": 52,
     "contrast": "A 比较机器与人的应试能力，B 比较物体识别能力，C 追问谁测试谁，D 比较测试本身和人能做哪些事。",
     "clue": "machines make us do tricks to prove that we are humans",
-    "why": "irony 后写出了测试者和受测者的对调，原先人测试机器，如今机器要求人证明自己是人，选 C。D 抓住 tricks，却把做动作的一方换成了测试本身。"
+    "why": "irony 后写出了测试者和受测者的对调，原先人测试机器，如今机器要求人证明自己是人，选 C。D 抓住 tricks，却把做动作的一方换成了测试本身。",
+    "locator": [
+      "ironic",
+      "irony"
+    ]
   },
   {
     "number": 53,
     "contrast": "A 谈人们是否愿意在便利和技术控制之间作交换，B 谈人们能否察觉潜在危险，C 问人们是否已习惯接受数字技术，D 比较人与青蛙是否同样脆弱。",
     "clue": "we don't see what's been happening to us",
-    "why": "比喻后紧跟反问，人们甚至看不见变化正发生在自己身上，像水温慢慢上升时的青蛙，选 B。C 抓住 conditioned，但只问是否习惯，漏掉危险悄然逼近这层意思。"
+    "why": "比喻后紧跟反问，人们甚至看不见变化正发生在自己身上，像水温慢慢上升时的青蛙，选 B。C 抓住 conditioned，但只问是否习惯，漏掉危险悄然逼近这层意思。",
+    "locator": [
+      "the metaphor of the boiling frog",
+      "The metaphor of the boiling frog"
+    ]
   },
   {
     "number": 54,
     "contrast": "A 讲技术利用人实现自身目的，B 讲人和技术争夺世界控制权，C 讲技术服务人的新方式，D 讲技术负责思考、人负责重复劳动。",
     "clue": "humans as means to ends that are not ours",
-    "why": "沿两位学者姓名找到 And they're right，再读 But 后的验证码例子。技术借人提供训练数据来达成自己的目的，选 A，C 写的是转折前工具应有的用途。"
+    "why": "沿两位学者姓名找到 And they're right，再读 But 后的验证码例子。技术借人提供训练数据来达成自己的目的，选 A，C 写的是转折前工具应有的用途。",
+    "locator": [
+      "Brett Frischmann",
+      "Brett Frischmann"
+    ],
+    "locatorParagraph": 6
   },
   {
     "number": 55,
     "contrast": "A 说指望技术顾及人类利益不明智，B 说人和技术之间胜负未定，C 说需要上网找答案，D 担心人来不及察觉危险。",
     "clue": "jump out before it's too late",
-    "why": "结尾先提回那只青蛙，再问能否及时跳出来，点出作者担忧人们醒悟得太晚，选 D。C 照搬了 Google，但末句是在说答案已很明显。"
+    "why": "结尾先提回那只青蛙，再问能否及时跳出来，点出作者担忧人们醒悟得太晚，选 D。C 照搬了 Google，但末句是在说答案已很明显。",
+    "locator": [
+      "jump out before it's too late",
+      "jump out before it's too late"
+    ]
   }
 ]

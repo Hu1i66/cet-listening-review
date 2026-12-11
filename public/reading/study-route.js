@@ -6,7 +6,7 @@ function element(tag, text, className) {
   return el;
 }
 
-export function markPhrases(container, text, phrases = []) {
+export function markPhrases(container, text, phrases = [], className = 'route-key') {
   const matches = phrases.map(phrase => ({start: text.indexOf(phrase), phrase}))
     .filter(item => item.start >= 0)
     .sort((a, b) => a.start - b.start || b.phrase.length - a.phrase.length);
@@ -14,7 +14,7 @@ export function markPhrases(container, text, phrases = []) {
   container.replaceChildren();
   for (const {start, phrase} of matches) {
     if (start < cursor) continue;
-    container.append(text.slice(cursor, start), element('mark', phrase, 'route-key'));
+    container.append(text.slice(cursor, start), element('mark', phrase, className));
     cursor = start + phrase.length;
   }
   container.append(text.slice(cursor));
@@ -47,7 +47,7 @@ export function renderOverview(paper, current, selectQuestion) {
     button.onclick = () => { panel.open = false; selectQuestion(q.number); };
     const stem = element('span');
     stem.lang = 'en';
-    markPhrases(stem, q.stem, matching ? q.route?.keys : []);
+    markPhrases(stem, q.stem, matching ? q.route?.keys : q.route?.locator?.slice(0, 1));
     li.append(button, stem);
     return li;
   });
@@ -64,7 +64,35 @@ export function findEvidence(q, paragraphs) {
   const text = paragraphs[index].text;
   const start = text.indexOf(clue);
   const parts = [...sentences.segment(text)].filter(s => s.index < start + clue.length && s.index + s.segment.length > start);
-  return {label: q.section === 'B' ? `${q.answer} 段` : `第 ${index + 1} 段`, sentence: parts.map(p => p.segment).join('').trim()};
+  const label = q.section === 'B' ? `${q.answer} 段` : `第 ${index + 1} 段`;
+  const sentence = parts.map(p => p.segment).join('').trim();
+  const pair = q.route.locator;
+  let anchor = null;
+  if (pair) {
+    const paragraphIndex = q.route.locatorParagraph ? q.route.locatorParagraph - 1 : index;
+    const source = paragraphs[paragraphIndex].text;
+    const phrase = pair[1];
+    const near = index === paragraphIndex ? start : 0;
+    let closest = -1;
+    for (let i = source.indexOf(phrase); i >= 0; i = source.indexOf(phrase, i + phrase.length)) {
+      if (closest < 0 || Math.abs(i - near) < Math.abs(closest - near)) closest = i;
+    }
+    if (closest >= 0) anchor = {paragraphIndex, start: closest, phrase,
+      label: index === paragraphIndex ? label : `第 ${paragraphIndex + 1} 段`};
+  }
+  return {label, sentence, paragraphIndex: index, anchor};
+}
+
+function locatorPair(q) {
+  const row = element('p', '', 'locator-pair');
+  const anchor = q.routeEvidence?.anchor;
+  if (anchor) {
+    row.append('题干 ', element('mark', q.route.locator[0], 'locator-word'), ' → ',
+      anchor.label + ' ', element('mark', anchor.phrase, 'locator-word'));
+  } else if (q.route?.locator === null) {
+    row.textContent = '这题要概括段意或全文观点，结合段落主旨判断。';
+  }
+  return row;
 }
 
 export function renderRouteProof(q, evidence, submitted, decisionOpen) {
@@ -72,8 +100,10 @@ export function renderRouteProof(q, evidence, submitted, decisionOpen) {
   panel.hidden = !evidence;
   document.getElementById('analysis').classList.toggle('route-compact', Boolean(evidence));
   if (!evidence) return;
-  document.getElementById('route-place').textContent = `${evidence.label} · 定位原句`;
-  markPhrases(document.getElementById('route-sentence'), evidence.sentence, q.route ? [q.route.clue] : []);
+  document.getElementById('route-place').textContent = `${evidence.label} · 答案依据原句`;
+  document.getElementById('route-locator').replaceChildren(locatorPair(q));
+  markPhrases(document.getElementById('route-sentence'), evidence.sentence,
+    evidence.anchor && evidence.anchor.paragraphIndex === evidence.paragraphIndex ? [evidence.anchor.phrase] : [], 'locator-word');
   const pending = q.section === 'C' && !decisionOpen;
   document.getElementById('route-decide').hidden = !pending;
   for (const id of ['route-why', 'route-verdict', 'route-more']) {
@@ -108,7 +138,7 @@ export function matchLabel(paragraph, label, questions) {
         const stem = element('p');
         stem.lang = 'en';
         markPhrases(stem, q.stem, q.route?.keys);
-        result.append(stem, element('p', q.route?.why || q.explanation));
+        result.append(stem, locatorPair(q), element('p', q.route?.why || q.explanation));
       }
       if (!matches.length) result.textContent = '本段没有对应陈述，继续读下一段。';
       paragraph.after(result);

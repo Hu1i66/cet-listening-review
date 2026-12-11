@@ -6,7 +6,11 @@
       "positioned right between"
     ],
     "clue": "our satellite is parked right between us and the sun",
-    "why": "从 right between 看出月球在中间，此时朝向地球的一面在阴影中，对应 cannot see。段内也写满月，那时居中的是地球。"
+    "why": "从 right between 看出月球在中间，此时朝向地球的一面在阴影中，对应 cannot see。段内也写满月，那时居中的是地球。",
+    "locator": [
+      "positioned right between",
+      "parked right between"
+    ]
   },
   {
     "number": 37,
@@ -15,7 +19,11 @@
       "moody blue color"
     ],
     "clue": "Big clouds of ash from volcanic eruptions or fires",
-    "why": "用火山喷发定位，往前一句就能看到大小合适的颗粒可以让月亮真呈蓝色。这题问颜色，另一段 blue moon 讲的是历法上的昵称。"
+    "why": "用火山喷发定位，往前一句就能看到大小合适的颗粒可以让月亮真呈蓝色。这题问颜色，另一段 blue moon 讲的是历法上的昵称。",
+    "locator": [
+      "Volcanic eruptions",
+      "volcanic eruptions"
+    ]
   },
   {
     "number": 38,
@@ -24,7 +32,11 @@
       "supermoon occurs in February"
     ],
     "clue": "at its closest for the year until February's supermoon",
-    "why": "留意两次 closest 的范围。1 月说的是当月最近，but 后才说全年最近要等到 2 月的超级月亮。"
+    "why": "留意两次 closest 的范围。1 月说的是当月最近，but 后才说全年最近要等到 2 月的超级月亮。",
+    "locator": [
+      "supermoon occurs in February",
+      "February's supermoon"
+    ]
   },
   {
     "number": 39,
@@ -33,7 +45,11 @@
       "bloody wolf head"
     ],
     "clue": "it will not look like a bloody wolf head",
-    "why": "几个段落都提到 wolf moon，加上狼头外形就能锁定原句。bear no resemblance to 对应 will not look like，作者是在解释这个夸张的名字。"
+    "why": "几个段落都提到 wolf moon，加上狼头外形就能锁定原句。bear no resemblance to 对应 will not look like，作者是在解释这个夸张的名字。",
+    "locator": [
+      "a bloody wolf head",
+      "a bloody wolf head"
+    ]
   },
   {
     "number": 40,
@@ -42,7 +58,11 @@
       "atmosphere thicker than usual"
     ],
     "clue": "travel through a thicker atmosphere there",
-    "why": "顺着 orange 找月亮贴近地平线的情形，再看反射光经过更厚的大气、更多蓝光被散射这一解释。同段提到的深红色另有月食条件。"
+    "why": "顺着 orange 找月亮贴近地平线的情形，再看反射光经过更厚的大气、更多蓝光被散射这一解释。同段提到的深红色另有月食条件。",
+    "locator": [
+      "an atmosphere thicker than usual",
+      "a thicker atmosphere"
+    ]
   },
   {
     "number": 41,
@@ -52,7 +72,11 @@
       "American Indians"
     ],
     "clue": "spontaneously came up with the same nickname is illogical",
-    "why": "先找 wolf moon 名称的来历，北美各地文化、语言不同，却被假定自发想出了同一个称呼，这才是作者认为 illogical 的地方。"
+    "why": "先找 wolf moon 名称的来历，北美各地文化、语言不同，却被假定自发想出了同一个称呼，这才是作者认为 illogical 的地方。",
+    "locator": [
+      "contrary to logic",
+      "illogical"
+    ]
   },
   {
     "number": 42,
@@ -62,7 +86,11 @@
       "distance"
     ],
     "clue": "because its orbit isn't perfectly circular",
-    "why": "把 hundred-percent circle 换成 perfectly circular，往前读出结果是地月距离有变化。提到超级月亮的另一段侧重距离变化怎样影响月亮看起来的大小。"
+    "why": "把 hundred-percent circle 换成 perfectly circular，往前读出结果是地月距离有变化。提到超级月亮的另一段侧重距离变化怎样影响月亮看起来的大小。",
+    "locator": [
+      "not a hundred-percent circle",
+      "isn't perfectly circular"
+    ]
   },
   {
     "number": 43,
@@ -72,7 +100,11 @@
       "different cultures"
     ],
     "clue": "traditional names for the full moon in a given month or season",
-    "why": "抓住 month or season 这个命名条件。原文以 many cultures 作主语，概括各文化给满月起传统名称的习惯，狼月那段专谈一个名称的出处。"
+    "why": "抓住 month or season 这个命名条件。原文以 many cultures 作主语，概括各文化给满月起传统名称的习惯，狼月那段专谈一个名称的出处。",
+    "locator": [
+      "given month or season",
+      "given month or season"
+    ]
   },
   {
     "number": 44,
@@ -81,7 +113,11 @@
       "act like they know"
     ],
     "clue": "pretending they totally know",
-    "why": "用 act like 找 pretending，后面说人们假装知道月亮为何定期看起来忽大忽小。这里描写人的表现，后面才讲月相成因。"
+    "why": "用 act like 找 pretending，后面说人们假装知道月亮为何定期看起来忽大忽小。这里描写人的表现，后面才讲月相成因。",
+    "locator": [
+      "change its size regularly",
+      "get bigger and smaller at regular intervals"
+    ]
   },
   {
     "number": 45,
@@ -90,66 +126,110 @@
       "nicknamed"
     ],
     "clue": "two full moons fall in the same calendar month",
-    "why": "从 twice 和 same month 找到同一个日历月出现两次满月的定义。题干的 nicknamed 对应 a nickname，真正呈蓝色的月亮另有成因。"
+    "why": "从 twice 和 same month 找到同一个日历月出现两次满月的定义。题干的 nicknamed 对应 a nickname，真正呈蓝色的月亮另有成因。",
+    "locator": [
+      "twice in the same month",
+      "two full moons fall in the same calendar month"
+    ]
   },
   {
     "number": 46,
     "contrast": "A 说乡村逐渐冷清，B 说乡村本身在城市化，C 描述紧密的社群，D 强调保守风气。",
     "clue": "leaving the countryside in desolation",
-    "why": "题干问如今乡村变成什么样，跟着居民迁往城市的动作读到 leaving 后面的结果，选 A。C 的紧密社区是段首先说的传统印象。"
+    "why": "题干问如今乡村变成什么样，跟着居民迁往城市的动作读到 leaving 后面的结果，选 A。C 的紧密社区是段首先说的传统印象。",
+    "locator": [
+      "the rural areas",
+      "rural communities"
+    ]
   },
   {
     "number": 47,
     "contrast": "A 谈这种生活能否延续，B 比城乡用能效率，C 强调对重型汽车的依赖，D 预测富人会支持它。",
     "clue": "energy efficiency that the countryside cannot match",
-    "why": "作者从频繁用车和独栋住宅耗能归结到城乡能效差距，选 B。C 偷换了 heavy 的修饰对象，heavier automobile users 指人们更常用车。"
+    "why": "作者从频繁用车和独栋住宅耗能归结到城乡能效差距，选 B。C 偷换了 heavy 的修饰对象，heavier automobile users 指人们更常用车。",
+    "locator": [
+      "the rural lifestyle",
+      "such a lifestyle choice"
+    ]
   },
   {
     "number": 48,
     "contrast": "A 说损害传统生活，B 说影响社会稳定，C 说妨碍经济复兴，D 说不利于保护乡村。",
     "clue": "For those who believe in rural preservation, this is deplorable",
-    "why": "在 second homes 后看到购房需求推高房价，本地人买不起而迁出，段末用 rural preservation 点出损害所在，选 D。B 把人口外流进一步推成社会不稳。"
+    "why": "在 second homes 后看到购房需求推高房价，本地人买不起而迁出，段末用 rural preservation 点出损害所在，选 D。B 把人口外流进一步推成社会不稳。",
+    "locator": [
+      "buying a second home",
+      "buy second homes"
+    ]
   },
   {
     "number": 49,
     "contrast": "A 预期乡村持续渐变，B 预期出现理想生活，C 预期接纳外来文化，D 预期多样性上升。",
     "clue": "an evolving countryside is inevitable",
-    "why": "从 Industrialisation 找到分工、互联网和交通三个例子，用段尾 Considering these changes 收束为乡村必会逐渐改变，选 A。C 取自互联网的单个例子，还把已发生的事写成了将来。"
+    "why": "从 Industrialisation 找到分工、互联网和交通三个例子，用段尾 Considering these changes 收束为乡村必会逐渐改变，选 A。C 取自互联网的单个例子，还把已发生的事写成了将来。",
+    "locator": [
+      "industrialisation",
+      "Industrialisation"
+    ]
   },
   {
     "number": 50,
     "contrast": "A 比居民以后的生活难度，B 看城乡未来会否相似，C 比维持现状的可能性，D 比未来是否容易预见。",
     "clue": "the future of the countryside is less clear",
-    "why": "末段先说新城市会出现、原有城市会扩大，but 后的 less clear 转向乡村，比较的是能否预见，选 D。C 抓住前一句 change，却把比较对象换成了变化的可能性。"
+    "why": "末段先说新城市会出现、原有城市会扩大，but 后的 less clear 转向乡村，比较的是能否预见，选 D。C 抓住前一句 change，却把比较对象换成了变化的可能性。",
+    "locator": [
+      "future of the countryside",
+      "future of the countryside"
+    ]
   },
   {
     "number": 51,
     "contrast": "A 谈这句话有多常被质疑，B 谈它能否从审美角度解读，C 谈人们是否觉得它荒谬，D 谈它是否长期误导人。",
     "clue": "are rarely questioned",
-    "why": "用引语回到开头，rarely questioned 直接改写为 A 的 hardly ever been disputed。读到 absurd 再看后面的 to think otherwise，人们觉得持相反看法才荒谬。"
+    "why": "用引语回到开头，rarely questioned 直接改写为 A 的 hardly ever been disputed。读到 absurd 再看后面的 to think otherwise，人们觉得持相反看法才荒谬。",
+    "locator": [
+      "in the eye of the beholder",
+      "in the eye of the beholder"
+    ]
   },
   {
     "number": 52,
     "contrast": "A 谈人与人的审美差异，B 比自然美与人工美谁更美，C 谈对人造物的共识较少，D 说对美普遍有共识。",
     "clue": "they disagree more about artifacts, or human-made objects",
-    "why": "研究结果用 but 并列两组评价，人们对自然物看法接近，对人造物分歧更大，选 C。A 抹去了研究里最重要的区别——人们在评价哪类对象。"
+    "why": "研究结果用 but 并列两组评价，人们对自然物看法接近，对人造物分歧更大，选 C。A 抹去了研究里最重要的区别——人们在评价哪类对象。",
+    "locator": [
+      "study exploring aesthetic taste",
+      "study exploring aesthetic taste"
+    ]
   },
   {
     "number": 53,
     "contrast": "A 归因于设计多样，B 归因于引发的行为后果，C 比占用空间的多少，D 比人们平时见到它们的频率。",
     "clue": "do not have the same level of exposure",
-    "why": "用 art and architecture 找到 exposure，接着的 So 说明人们接触这些作品的机会较少，因而审美共识也较少，选 D。C 把接触机会误读为空间占地。"
+    "why": "用 art and architecture 找到 exposure，接着的 So 说明人们接触这些作品的机会较少，因而审美共识也较少，选 D。C 把接触机会误读为空间占地。",
+    "locator": [
+      "artifacts",
+      "Art and architecture"
+    ]
   },
   {
     "number": 54,
     "contrast": "A 强调光彩有吸引力，B 强调不同地区呈现相似美感，C 强调美学特征种类多，D 强调自然确立美学原则。",
     "clue": "a sunset is similar enough in different places",
-    "why": "用 sunset 找到 For example，往前看它在说明各地自然景观有共同美学特征，选 B。A 抓到段首的 radiance，却漏掉举日落作例子时强调的地点比较。"
+    "why": "用 sunset 找到 For example，往前看它在说明各地自然景观有共同美学特征，选 B。A 抓到段首的 radiance，却漏掉举日落作例子时强调的地点比较。",
+    "locator": [
+      "example of sunset",
+      "a sunset"
+    ]
   },
   {
     "number": 55,
     "contrast": "A 讨论客观标准是否适用，B 说普遍原则限制多样性，C 从观众是否喜欢具体运用方式解释，D 从创作者个人解读解释。",
     "clue": "the way they applied the principle may not have universal appeal",
-    "why": "题干问为何难以人人喜欢，unique ways 后的 But 句指出创作者运用原则的具体方式未必人人喜欢，选 C。D 停在创作者的解读，少了观众的反应。"
+    "why": "题干问为何难以人人喜欢，unique ways 后的 But 句指出创作者运用原则的具体方式未必人人喜欢，选 C。D 停在创作者的解读，少了观众的反应。",
+    "locator": [
+      "hold universal appeal",
+      "have universal appeal"
+    ]
   }
 ]

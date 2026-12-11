@@ -7,7 +7,11 @@
       "give up"
     ],
     "clue": "doubling down when we should pull out",
-    "why": "F 段先说人会高估自己的控制力，再说这种错觉让人该抽身时反而加码。doubling down 和 pull out 这两个相反的动作把因果串起来。"
+    "why": "F 段先说人会高估自己的控制力，再说这种错觉让人该抽身时反而加码。doubling down 和 pull out 这两个相反的动作把因果串起来。",
+    "locator": [
+      "get more committed",
+      "doubling down"
+    ]
   },
   {
     "number": 37,
@@ -17,7 +21,11 @@
       "course of action"
     ],
     "clue": "staying stuck in a course of action",
-    "why": "K 段把“我从不放弃”的自我认定与 stuck（困住）连起来。F 段也说不愿放弃，但那里导致人加码的是控制错觉。"
+    "why": "K 段把“我从不放弃”的自我认定与 stuck（困住）连起来。F 段也说不愿放弃，但那里导致人加码的是控制错觉。",
+    "locator": [
+      "trapped in your course of action",
+      "staying stuck in a course of action"
+    ]
   },
   {
     "number": 38,
@@ -27,7 +35,11 @@
       "time and effort"
     ],
     "clue": "invested two years and a lot of effort",
-    "why": "J 段的客户 Ryan 在设计项目上花了两年，已经投入的心力让她难以放手。P 段也回到这个项目，但写的是她放手后的收获。"
+    "why": "J 段的客户 Ryan 在设计项目上花了两年，已经投入的心力让她难以放手。P 段也回到这个项目，但写的是她放手后的收获。",
+    "locator": [
+      "a design project",
+      "a design project"
+    ]
   },
   {
     "number": 39,
@@ -36,7 +48,11 @@
       "move on"
     ],
     "clue": "What might I gain by cutting my losses now?",
-    "why": "E 段让读者把问题换成“现在止损，我能得到什么？”这里的 now 对应 timely，后面空出来的时间和新机会就是 gains。"
+    "why": "E 段让读者把问题换成“现在止损，我能得到什么？”这里的 now 对应 timely，后面空出来的时间和新机会就是 gains。",
+    "locator": [
+      "gains of quitting timely",
+      "gain by cutting my losses now"
+    ]
   },
   {
     "number": 40,
@@ -45,7 +61,11 @@
       "less stake"
     ],
     "clue": "less invested in your decision than you are",
-    "why": "M 段建议打算关停公司的创业者问问其他创始人。less stake 指对决定的利害牵连较少，L 段只提醒读者考虑向谁请教。"
+    "why": "M 段建议打算关停公司的创业者问问其他创始人。less stake 指对决定的利害牵连较少，L 段只提醒读者考虑向谁请教。",
+    "locator": [
+      "less stake in your decision",
+      "less invested in your decision"
+    ]
   },
   {
     "number": 41,
@@ -55,7 +75,11 @@
       "identity is threatened"
     ],
     "clue": "withdrawing from one can feel like a threat",
-    "why": "I 段的 one 指前句提到的一项承诺。把承诺当成身份的一部分，就会在退出时感觉自己的身份受到威胁。"
+    "why": "I 段的 one 指前句提到的一项承诺。把承诺当成身份的一部分，就会在退出时感觉自己的身份受到威胁。",
+    "locator": [
+      "their identity is threatened",
+      "a threat to our identity"
+    ]
   },
   {
     "number": 42,
@@ -65,7 +89,11 @@
       "a bad one"
     ],
     "clue": "a quality you hold in high esteem",
-    "why": "O 段用 especially if 说明，越看重自己善于做决定这一点，发现判断失误时就越难受。one 指的是 decision。"
+    "why": "O 段用 especially if 说明，越看重自己善于做决定这一点，发现判断失误时就越难受。one 指的是 decision。",
+    "locator": [
+      "making wise decisions",
+      "making intelligent decisions"
+    ]
   },
   {
     "number": 43,
@@ -75,7 +103,11 @@
       "sticking"
     ],
     "clue": "the smartest leaders learn to discern the difference",
-    "why": "C 段用 smartest leaders 点明对象，接下来并列过早退出和不当坚持两种情况。Q 段也作相同比较，但面向普通读者。"
+    "why": "C 段用 smartest leaders 点明对象，接下来并列过早退出和不当坚持两种情况。Q 段也作相同比较，但面向普通读者。",
+    "locator": [
+      "The wisest leaders",
+      "the smartest leaders"
+    ]
   },
   {
     "number": 44,
@@ -85,7 +117,11 @@
       "succeed"
     ],
     "clue": "hard data that illuminates your real chance of success",
-    "why": "N 段用 hard data 对应可靠数据，用 chance of success 对应成功概率。M 段同样谈外部信息，那里征求的是他人的看法。"
+    "why": "N 段用 hard data 对应可靠数据，用 chance of success 对应成功概率。M 段同样谈外部信息，那里征求的是他人的看法。",
+    "locator": [
+      "reliable data",
+      "hard data"
+    ]
   },
   {
     "number": 45,
@@ -95,66 +131,111 @@
       "stick it out"
     ],
     "clue": "whether to call it quits or persevere",
-    "why": "G 段教人把可控与不可控的事分两栏，H 段才解释这份清单怎样帮人判断要退出还是坚持，正好补全题干后半句。"
+    "why": "G 段教人把可控与不可控的事分两栏，H 段才解释这份清单怎样帮人判断要退出还是坚持，正好补全题干后半句。",
+    "locator": [
+      "give up or stick it out",
+      "call it quits or persevere"
+    ]
   },
   {
     "number": 46,
     "contrast": "A 关心合作对人的发展有多重要，B 说人们兴趣信念相同，C 比较不同群体的思维和行为，D 谈怎样争取独立。",
     "clue": "we cannot thrive independent of others",
-    "why": "首句把人称为 interdependent beings，又说人的发展离不开他人，对应 A。B 容易受 common interest 吸引，但原文只说我们喜欢与志同道合者共事。"
+    "why": "首句把人称为 interdependent beings，又说人的发展离不开他人，对应 A。B 容易受 common interest 吸引，但原文只说我们喜欢与志同道合者共事。",
+    "locator": [
+      "human beings",
+      "interdependent beings"
+    ]
   },
   {
     "number": 47,
     "contrast": "A 讲团结催生分工，B 讲团结本身复杂多面，C 讲环境变化时团结把人联系起来，D 讲团结包容个人特点。",
     "clue": "solidarity takes on a complex and multifaceted character",
-    "why": "用 increasingly diverse society 找到同词原句，先读主干，作者给团结的定性是“复杂且多面”，选 B。C 抓住 as 从句，漏掉题目所问的总体特征。"
+    "why": "用 increasingly diverse society 找到同词原句，先读主干，作者给团结的定性是“复杂且多面”，选 B。C 抓住 as 从句，漏掉题目所问的总体特征。",
+    "locator": [
+      "an increasingly diverse society",
+      "this increasingly diverse society"
+    ]
   },
   {
     "number": 48,
     "contrast": "A 说社会规范支配、个性被消除，B 强调坚持个体差异，C 说为公共利益让出私利，D 说个人主义和个人选择被消除。",
     "clue": "give up their own interests to serve the common good",
-    "why": "跟着 communitarianism 往下读，In this setting 后同时写出让出的东西和服务的目标，两者正对 C。A 借用了下文关于个性的讨论，又多加了社会规范支配这一层。"
+    "why": "跟着 communitarianism 往下读，In this setting 后同时写出让出的东西和服务的目标，两者正对 C。A 借用了下文关于个性的讨论，又多加了社会规范支配这一层。",
+    "locator": [
+      "communitarianism",
+      "communitarianism"
+    ]
   },
   {
     "number": 49,
     "contrast": "A 限制个人差异，B 反对个人主义，C 妨碍社会进步，D 让自由追求必然终结。",
     "clue": "a reaction to the extreme emphasis on individualism",
-    "why": "also viewed as 引出另一种理解，把团结视为对极端个人主义的反应，最贴近 B。A 容易与上段社群主义限制差异表达这一特定情境混淆。"
+    "why": "also viewed as 引出另一种理解，把团结视为对极端个人主义的反应，最贴近 B。A 容易与上段社群主义限制差异表达这一特定情境混淆。",
+    "locator": [
+      "solidarity entail",
+      "Solidarity is also viewed as"
+    ]
   },
   {
     "number": 50,
     "contrast": "A 侧重弱势者，B 说维护尊严的效果最佳，C 说团结对社会进步和秩序至关重要，D 说摆脱浅层关系必须靠团结。",
     "clue": "a key factor in bringing about order and progress",
-    "why": "用 social theorists 锁定末段第一句，order 和 progress 同时出现，对应 C。B 借用段末的 human dignity，但作者没有比较哪种做法最有效。"
+    "why": "用 social theorists 锁定末段第一句，order 和 progress 同时出现，对应 C。B 借用段末的 human dignity，但作者没有比较哪种做法最有效。",
+    "locator": [
+      "social theorists",
+      "social theorists"
+    ]
   },
   {
     "number": 51,
     "contrast": "A 说出发点善意，B 说品性善良，C 说具备影响他人的能力，D 说渴望权力。",
     "clue": "people with a high tendency to seek power",
-    "why": "One study found 后直接比较两类人，越追求权力的人越容易给建议，选 D。C 的 influence others 是前一句谈自我价值时提到的。"
+    "why": "One study found 后直接比较两类人，越追求权力的人越容易给建议，选 D。C 的 influence others 是前一句谈自我价值时提到的。",
+    "locator": [
+      "finding of one study",
+      "One study found"
+    ]
   },
   {
     "number": 52,
     "contrast": "A 说他们容易惹别人不快，B 说他们自身情绪脆弱，C 说他们想盖过别人的声音，D 说他们对不适反应过度。",
     "clue": "a problematic degree of emotional vulnerability",
-    "why": "problem 对应 problematic，后文用自己很快烦躁、久久难以平静来说明情绪脆弱，选 B。A 把感到 upset 的人换成了别人。"
+    "why": "problem 对应 problematic，后文用自己很快烦躁、久久难以平静来说明情绪脆弱，选 B。A 把感到 upset 的人换成了别人。",
+    "locator": [
+      "driven to give you unsolicited advice",
+      "driven to give you unwanted advice"
+    ],
+    "locatorParagraph": 2
   },
   {
     "number": 53,
     "contrast": "A 指出建议会造成的后果，B 公开拒绝建议，C 揭开对方的真实动机，D 指责对方企图控制别人。",
     "clue": "accuse them of being manipulative",
-    "why": "先用 underlying anxiety 找到情境，再看 tempting 后的动作，接收者很想指责对方操控别人，选 D。C 只说揭示动机，漏了 accuse 所表达的指责。"
+    "why": "先用 underlying anxiety 找到情境，再看 tempting 后的动作，接收者很想指责对方操控别人，选 D。C 只说揭示动机，漏了 accuse 所表达的指责。",
+    "locator": [
+      "underlying anxiety",
+      "underlying anxiety"
+    ]
   },
   {
     "number": 54,
     "contrast": "A 觉得受到威胁，B 调整自己的做法，C 准备迎接更大冲突，D 开始怀疑自我价值。",
     "clue": "rejection may be perceived as a threat",
-    "why": "找 rejection 作主语的句子，直接反应是把拒绝视作威胁，选 A。C 把句尾“可能引发更大的冲突”改成当事人已为冲突作准备。"
+    "why": "找 rejection 作主语的句子，直接反应是把拒绝视作威胁，选 A。C 把句尾“可能引发更大的冲突”改成当事人已为冲突作准备。",
+    "locator": [
+      "the rejection of their advice",
+      "rejection may be perceived"
+    ]
   },
   {
     "number": 55,
     "contrast": "A 承认建议完全合理，B 解释自己为何不采纳，C 理解对方为何给建议，D 解释自己的处理方案。",
     "clue": "the individual's underlying reasons for doing what they are doing",
-    "why": "用 avoid unnecessary conflict 找到末句，作者建议体谅给建议者的深层动机，选 C。B 把需要解释原因的人换成了接收者。"
+    "why": "用 avoid unnecessary conflict 找到末句，作者建议体谅给建议者的深层动机，选 C。B 把需要解释原因的人换成了接收者。",
+    "locator": [
+      "avoid unnecessary conflict",
+      "avoid unnecessary conflict"
+    ]
   }
 ]

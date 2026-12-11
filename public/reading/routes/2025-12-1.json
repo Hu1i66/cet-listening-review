@@ -7,7 +7,11 @@
       "little human supervision"
     ],
     "clue": "managed with minimal human oversight",
-    "why": "C 段把点餐、付款到出菜串成整家店的流程。minimal human oversight 正对应“极少人工监管”，A 段只写一个机器人能做哪些活。"
+    "why": "C 段把点餐、付款到出菜串成整家店的流程。minimal human oversight 正对应“极少人工监管”，A 段只写一个机器人能做哪些活。",
+    "locator": [
+      "little human supervision",
+      "minimal human oversight"
+    ]
   },
   {
     "number": 37,
@@ -17,7 +21,11 @@
       "by humans"
     ],
     "clue": "such as topping pizzas, are still done by humans",
-    "why": "H 段先点出美国披萨外送公司 Zume，再举“给披萨加配料”的例子。这个较难的工序仍由人完成，正好对应 complicated tasks。"
+    "why": "H 段先点出美国披萨外送公司 Zume，再举“给披萨加配料”的例子。这个较难的工序仍由人完成，正好对应 complicated tasks。",
+    "locator": [
+      "complicated tasks",
+      "the more difficult jobs"
+    ]
   },
   {
     "number": 38,
@@ -27,7 +35,11 @@
       "raise profits"
     ],
     "clue": "slash labor costs and increase profits",
-    "why": "D 段把餐企的两项目标并列，接着用 inevitable 判断自动化趋势。只看到别段的降成本，还少了提高利润这一项。"
+    "why": "D 段把餐企的两项目标并列，接着用 inevitable 判断自动化趋势。只看到别段的降成本，还少了提高利润这一项。",
+    "locator": [
+      "cut labor costs and raise profits",
+      "slash labor costs and increase profits"
+    ]
   },
   {
     "number": 39,
@@ -37,7 +49,11 @@
       "restaurant industry"
     ],
     "clue": "failures in restaurant tech frequently hit the headlines",
-    "why": "L 段首句的 hit the headlines 就是“登上头条”，后面的无人机伤人、取消无现金点餐计划都是登上新闻的失败案例。"
+    "why": "L 段首句的 hit the headlines 就是“登上头条”，后面的无人机伤人、取消无现金点餐计划都是登上新闻的失败案例。",
+    "locator": [
+      "front-page reports",
+      "hit the headlines"
+    ]
   },
   {
     "number": 40,
@@ -47,7 +63,11 @@
       "make any complaints"
     ],
     "clue": "you won't hear Flippy complain",
-    "why": "A 段从 Flippy 每天长时间重复劳动写起，再说从没听它抱怨。B 段虽也提 Flippy，讲的是它的研发和部署。"
+    "why": "A 段从 Flippy 每天长时间重复劳动写起，再说从没听它抱怨。B 段虽也提 Flippy，讲的是它的研发和部署。",
+    "locator": [
+      "make any complaints",
+      "hear Flippy complain"
+    ]
   },
   {
     "number": 41,
@@ -56,7 +76,11 @@
       "innovate restaurant models"
     ],
     "clue": "create new versions of restaurants",
-    "why": "F 段举出一家能点多家外卖的实体餐厅，段末将这种做法概括为新餐厅模式。E 段的数字菜单改变的是推荐菜品。"
+    "why": "F 段举出一家能点多家外卖的实体餐厅，段末将这种做法概括为新餐厅模式。E 段的数字菜单改变的是推荐菜品。",
+    "locator": [
+      "innovate restaurant models",
+      "create new versions of restaurants"
+    ]
   },
   {
     "number": 42,
@@ -66,7 +90,11 @@
       "losing jobs"
     ],
     "clue": "attachment to the human art of hospitality",
-    "why": "M 段把人们对待客人情味的留恋与员工的心情联系起来。heartening 是“让人宽心”，与题干 give hope 对应。"
+    "why": "M 段把人们对待客人情味的留恋与员工的心情联系起来。heartening 是“让人宽心”，与题干 give hope 对应。",
+    "locator": [
+      "human warmth in catering to customers",
+      "the human art of hospitality"
+    ]
   },
   {
     "number": 43,
@@ -75,7 +103,11 @@
       "fill the gap"
     ],
     "clue": "a severe shortage of skilled chefs",
-    "why": "J 段先用 11,000 人的缺口说明熟练厨师短缺，下一句的 bridge that gap 就是用自动化补上这批人手。"
+    "why": "J 段先用 11,000 人的缺口说明熟练厨师短缺，下一句的 bridge that gap 就是用自动化补上这批人手。",
+    "locator": [
+      "acute shortage of experienced chefs",
+      "severe shortage of skilled chefs"
+    ]
   },
   {
     "number": 44,
@@ -85,7 +117,11 @@
       "robot delivery"
     ],
     "clue": "jobs will go in conventional bricks-built restaurants",
-    "why": "O 段先用 next 10 years 对上时间，再看 because 引出的原因。自动化壮大了外卖这个竞争对手，实体餐厅的岗位因此减少。"
+    "why": "O 段先用 next 10 years 对上时间，再看 because 引出的原因。自动化壮大了外卖这个竞争对手，实体餐厅的岗位因此减少。",
+    "locator": [
+      "the coming decade",
+      "the next 10 years"
+    ]
   },
   {
     "number": 45,
@@ -94,66 +130,107 @@
       "master robot-chef"
     ],
     "clue": "a very long time before we see a five-star robot-chef",
-    "why": "G 段找到机器人学教授 Sharkey 的引语，five-star 对应题干的 master。O 段也引述他，谈的却是送餐机器人的前景。"
+    "why": "G 段找到机器人学教授 Sharkey 的引语，five-star 对应题干的 master。O 段也引述他，谈的却是送餐机器人的前景。",
+    "locator": [
+      "a master robot-chef",
+      "a five-star robot-chef"
+    ]
   },
   {
     "number": 46,
     "contrast": "A 缺一个安慰自己的人，B 无人倾诉，C 找不到可靠的朋友，D 忽略已有的友情。",
     "clue": "we lose friends along the way",
-    "why": "首段在 However 后写人们为追求个人成功而一路丢了朋友，选 D。A、B 借用了转折前形容友情作用的比喻。"
+    "why": "首段在 However 后写人们为追求个人成功而一路丢了朋友，选 D。A、B 借用了转折前形容友情作用的比喻。",
+    "locator": [
+      "pursue individual success",
+      "seek individual success"
+    ]
   },
   {
     "number": 47,
     "contrast": "A 重新审视个人主义的危害，B 对失去亲近的人不以为意，C 避开混乱，D 清除障碍。",
     "clue": "reevaluate the harm of radical, individual freedom",
-    "why": "问作者的建议，沿着 we must 找到 reevaluate the harm，两个动作和对象都对上 A。B 的 shrug off 出现在上段，是作者观察到的学生做法。"
+    "why": "问作者的建议，沿着 we must 找到 reevaluate the harm，两个动作和对象都对上 A。B 的 shrug off 出现在上段，是作者观察到的学生做法。",
+    "locator": [
+      "radical individualism",
+      "radical, individual freedom"
+    ]
   },
   {
     "number": 48,
     "contrast": "A 说成就值得赞扬，B 说成就帮助圆梦，C 把成就与个人主义文化联系，D 把成就归于个人格外努力。",
     "clue": "working harder than the next person",
-    "why": "assumption that 后面说，社会假定成功的人比别人更努力，选 D。A 对应 that 前面的 celebrate 和 commend，那是社会的做法。"
+    "why": "assumption that 后面说，社会假定成功的人比别人更努力，选 D。A 对应 that 前面的 celebrate 和 commend，那是社会的做法。",
+    "locator": [
+      "personal achievement",
+      "personal achievement"
+    ]
   },
   {
     "number": 49,
     "contrast": "A 强调学业收获，B 主张把交友时间用来工作，C 主张在追求成功时巩固友情，D 强调靠好成绩进名校。",
     "clue": "Invest time in your work instead",
-    "why": "在 success stories 后继续读演讲者的连串问答，最后一句明确把交友时间拨给工作，选 B。D 容易让人想起前面的高中回忆，但它另加了“名校”。"
+    "why": "在 success stories 后继续读演讲者的连串问答，最后一句明确把交友时间拨给工作，选 B。D 容易让人想起前面的高中回忆，但它另加了“名校”。",
+    "locator": [
+      "preached in many success stories",
+      "preached in many success stories"
+    ]
   },
   {
     "number": 50,
     "contrast": "A 把挑战极限当作成功条件，B 强调珍惜密友，C 比较集体主义和个人主义的优劣，D 谈成功学专家会带来的后果。",
     "clue": "they are our anchors",
-    "why": "倒数第二段称朋友是我们的支柱，末段又说一路有人支持比结果更珍贵，两处都指向 B。A 抓住 Push limits，却把一句鼓励读成所有人成功的必要条件。"
+    "why": "倒数第二段称朋友是我们的支柱，末段又说一路有人支持比结果更珍贵，两处都指向 B。A 抓住 Push limits，却把一句鼓励读成所有人成功的必要条件。",
+    "locator": [
+      "the pursuit of success",
+      "pursue success"
+    ]
   },
   {
     "number": 51,
     "contrast": "A 谈把想象变为现实，B 谈美国是否是讨论焦点，C 谈实现真正公平的距离，D 谈人们有多少议题谈不拢。",
     "clue": "back on the path toward true equity",
-    "why": "作者说要让美国重新走上通往公平的路，说明公平仍有待实现，选 C。D 把文中举的几项争议扩大到了几乎所有问题。"
+    "why": "作者说要让美国重新走上通往公平的路，说明公平仍有待实现，选 C。D 把文中举的几项争议扩大到了几乎所有问题。",
+    "locator": null
   },
   {
     "number": 52,
     "contrast": "A 谈高等教育中的不公，B 谈学生为公平所作的抗争，C 谈收入已经增长，D 谈学生对歧视后果的认识。",
     "clue": "if equity issues related to higher education had been adequately addressed",
-    "why": "用 past 20 years 找到 two decades，if 引出的条件表明，若公平问题得到解决，收入本可更高，选 A。C 把错失的收入写成了实际进账。"
+    "why": "用 past 20 years 找到 two decades，if 引出的条件表明，若公平问题得到解决，收入本可更高，选 A。C 把错失的收入写成了实际进账。",
+    "locator": [
+      "the past 20 years",
+      "the past two decades"
+    ]
   },
   {
     "number": 53,
     "contrast": "A 主张处理当前难题，B 主张利用机会改善种族关系，C 主张继承马丁·路德·金的事业，D 主张寻找宝贵机会。",
     "clue": "by honoring King's legacy",
-    "why": "找到 bridge the differences 后看下一句，by 引出的具体做法是继承金的事业，选 C。D 借用了 valuable opportunities，但只说发现机会。"
+    "why": "找到 bridge the differences 后看下一句，by 引出的具体做法是继承金的事业，选 C。D 借用了 valuable opportunities，但只说发现机会。",
+    "locator": [
+      "bridge the differences that divide them",
+      "bridge the differences that divide us"
+    ]
   },
   {
     "number": 54,
     "contrast": "A 认为美国必须解决历史问题，B 认为美国在拖慢种族平等进程，C 认为美国避开了两极分化，D 认为美国分裂加深。",
     "clue": "more divided than ever before",
-    "why": "recent survey 直接引到 77% 受访者的判断，引号里说国家比以往更分裂，选 D。B 更接近上一句作者对分裂后果的分析。"
+    "why": "recent survey 直接引到 77% 受访者的判断，引号里说国家比以往更分裂，选 D。B 更接近上一句作者对分裂后果的分析。",
+    "locator": [
+      "a recent survey",
+      "A recent survey"
+    ]
   },
   {
     "number": 55,
     "contrast": "A 保障子孙福祉，B 合力解决公平问题，C 克制自身的不宽容与歧视，D 恢复社会秩序。",
     "clue": "working together to disrupt the status quo",
-    "why": "末段用 let's 发出号召，working together 对应 B 的合力，要改变的现状就是上段的种族不公。A 写到子孙，是上一段解释行动缘由时提到的对象。"
+    "why": "末段用 let's 发出号召，working together 对应 B 的合力，要改变的现状就是上段的种族不公。A 写到子孙，是上一段解释行动缘由时提到的对象。",
+    "locator": [
+      "suggest Americans do",
+      "let's commit to"
+    ]
   }
 ]

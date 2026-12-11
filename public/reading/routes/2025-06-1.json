@@ -6,7 +6,11 @@
       "build connections"
     ],
     "clue": "looking mainly for information, but they find each other there",
-    "why": "找资料是进馆的目的，认识彼此是意外收获。G 段用 but 串起这两件事，随后举了老人交到新朋友的例子。"
+    "why": "找资料是进馆的目的，认识彼此是意外收获。G 段用 but 串起这两件事，随后举了老人交到新朋友的例子。",
+    "locator": [
+      "in search of information",
+      "looking mainly for information"
+    ]
   },
   {
     "number": 37,
@@ -16,7 +20,11 @@
       "doing their job well"
     ],
     "clue": "unless you are out there changing neighborhoods",
-    "why": "advocates 在 C 段写作 Supporters。读到 unless，再看后半句“工作没做完”，正好对应倡导者把改变社区看作馆员尽职的条件。"
+    "why": "advocates 在 C 段写作 Supporters。读到 unless，再看后半句“工作没做完”，正好对应倡导者把改变社区看作馆员尽职的条件。",
+    "locator": [
+      "change their communities",
+      "changing neighborhoods"
+    ]
   },
   {
     "number": 38,
@@ -26,7 +34,11 @@
       "access to education"
     ],
     "clue": "education is increasingly expensive",
-    "why": "I 段先说教育越来越贵，随后给出图书馆的作用，人人仍有免费的学习机会。H 段提到上涨的是演出门票。"
+    "why": "I 段先说教育越来越贵，随后给出图书馆的作用，人人仍有免费的学习机会。H 段提到上涨的是演出门票。",
+    "locator": [
+      "costs of education continually rising",
+      "education is increasingly expensive"
+    ]
   },
   {
     "number": 39,
@@ -36,7 +48,11 @@
       "neighboring areas"
     ],
     "clue": "creating economic opportunities for numerous businesses",
-    "why": "D 段把图书馆比作商场里的大百货店。它吸引人流，周边商户因此得到商机，正好串起题干里的原因和结果。"
+    "why": "D 段把图书馆比作商场里的大百货店。它吸引人流，周边商户因此得到商机，正好串起题干里的原因和结果。",
+    "locator": [
+      "draw large crowds",
+      "attract large numbers of people"
+    ]
   },
   {
     "number": 40,
@@ -46,7 +62,11 @@
       "community and cultural centers"
     ],
     "clue": "community and cultural centers at times undervalued",
-    "why": "在 A 段找到 digital world 后留意评价词。undervalued 对应 underestimate，低估的是图书馆当面组织社区和文化活动的作用。"
+    "why": "在 A 段找到 digital world 后留意评价词。undervalued 对应 underestimate，低估的是图书馆当面组织社区和文化活动的作用。",
+    "locator": [
+      "sometimes underestimate",
+      "at times undervalued"
+    ]
   },
   {
     "number": 41,
@@ -56,7 +76,11 @@
       "economic backgrounds"
     ],
     "clue": "bridge the economic divide",
-    "why": "L 段的 kids and teens 对应服务对象，免费辅导和暑期阅读对应 programs。定段看 bridge the economic divide，它说明这些项目怎样帮到请不起家教的学生。"
+    "why": "L 段的 kids and teens 对应服务对象，免费辅导和暑期阅读对应 programs。定段看 bridge the economic divide，它说明这些项目怎样帮到请不起家教的学生。",
+    "locator": [
+      "narrow the gap",
+      "bridge the economic divide"
+    ]
   },
   {
     "number": 42,
@@ -66,7 +90,11 @@
       "ancestors"
     ],
     "clue": "research their ancestry and immigration history",
-    "why": "F 段把题干的两个动作压成两个名词。ancestry 对应查家世，immigration history 对应追溯祖先如何迁居。"
+    "why": "F 段把题干的两个动作压成两个名词。ancestry 对应查家世，immigration history 对应追溯祖先如何迁居。",
+    "locator": [
+      "their family history",
+      "their ancestry"
+    ]
   },
   {
     "number": 43,
@@ -76,7 +104,11 @@
       "free of charge"
     ],
     "clue": "enabling people of any income level to attend",
-    "why": "H 段先列音乐会、作家见面会和展览，再说各收入层的人都能免费参加。和 I 段的免费教育区分时，看 attend 的对象。"
+    "why": "H 段先列音乐会、作家见面会和展览，再说各收入层的人都能免费参加。和 I 段的免费教育区分时，看 attend 的对象。",
+    "locator": [
+      "different income levels",
+      "any income level"
+    ]
   },
   {
     "number": 44,
@@ -85,7 +117,11 @@
       "other important services"
     ],
     "clue": "Libraries serve in these capacities and are more than just about information",
-    "why": "B 段末的 more than just about information 呼应题首 Besides。往前读，建设社区、支持艺术和帮助青少年正是 other services 的具体内容。"
+    "why": "B 段末的 more than just about information 呼应题首 Besides。往前读，建设社区、支持艺术和帮助青少年正是 other services 的具体内容。",
+    "locator": [
+      "Besides being an information provider",
+      "more than just about information"
+    ]
   },
   {
     "number": 45,
@@ -94,66 +130,110 @@
       "different backgrounds and ideologies"
     ],
     "clue": "build small communities of difference",
-    "why": "K 段前半句说人习惯跟背景、观念相似者交往，后面图书馆让不同的人坐下来对话。题干中的 different 要和后一个动作配起来。"
+    "why": "K 段前半句说人习惯跟背景、观念相似者交往，后面图书馆让不同的人坐下来对话。题干中的 different 要和后一个动作配起来。",
+    "locator": [
+      "build small communities of people with different backgrounds",
+      "build small communities of difference"
+    ]
   },
   {
     "number": 46,
     "contrast": "A 说要迅速应对缺课危机，B 评价长期缺课学生的成绩，C 解释低成绩的主因，D 表达对美国教育的担忧。",
     "clue": "a primary cause of low academic achievement",
-    "why": "找到 His open letter stated 后读到 cause，部长把一年缺课达 10% 列为学业不佳的主因之一，选 C。A 容易让人想到上一句对社区的呼吁，却没抓住信中点明的因果。"
+    "why": "找到 His open letter stated 后读到 cause，部长把一年缺课达 10% 列为学业不佳的主因之一，选 C。A 容易让人想到上一句对社区的呼吁，却没抓住信中点明的因果。",
+    "locator": [
+      "open letter",
+      "open letter"
+    ]
   },
   {
     "number": 47,
     "contrast": "A 说获准缺课对学习影响小，B 说两类缺课差别小，C 说获准缺课的学生相对表现更好，D 说无故缺课让家庭和学校为难。",
     "clue": "do little to harm children's learning",
-    "why": "从 We find 定位作者自己的发现。只请过假、没有无故缺课的学生，与全勤同伴考分相当，支持 A 的“影响很小”，C 的“更好”超出了这个比较。"
+    "why": "从 We find 定位作者自己的发现。只请过假、没有无故缺课的学生，与全勤同伴考分相当，支持 A 的“影响很小”，C 的“更好”超出了这个比较。",
+    "locator": [
+      "school absences",
+      "absences excused by a parent"
+    ]
   },
   {
     "number": 48,
     "contrast": "A 把成绩下降归因于漏课，B 说无故缺课反映校外困境，C 谈政府制定政策时忽略的问题，D 说缺课预示未来危机。",
     "clue": "a strong signal of the many challenges children and families face",
-    "why": "在 We believe 后找 signal，再看它指向什么。它指向家庭正面对的经济、医疗等困难，对应 B。D 也说“信号”，却把已有困境挪到了将来。"
+    "why": "在 We believe 后找 signal，再看它指向什么。它指向家庭正面对的经济、医疗等困难，对应 B。D 也说“信号”，却把已有困境挪到了将来。",
+    "locator": [
+      "unexcused school absences",
+      "unexcused absence"
+    ]
   },
   {
     "number": 49,
     "contrast": "A 把减少缺课视为成绩好坏的决定条件，B 强调学校能有效干预并改善成绩，C 要学校和家庭为校外危机负责，D 强调教学质量。",
     "clue": "schools will be able to effectively intervene",
-    "why": "连读两处 assume，政策先假定漏课有损成绩，再假定学校能靠降低缺勤率来干预，合起来对应 B。A 的 depends on 把减少缺课说成了决定条件。"
+    "why": "连读两处 assume，政策先假定漏课有损成绩，再假定学校能靠降低缺勤率来干预，合起来对应 B。A 的 depends on 把减少缺课说成了决定条件。",
+    "locator": [
+      "assumption underlying education policies",
+      "These policies assume"
+    ]
   },
   {
     "number": 50,
     "contrast": "A 要查缺课的根源，B 要重订考勤政策，C 要把资源给有需要的孩子，D 要向学校施压以减少无故缺课。",
     "clue": "channel resources to the children and families who need them most",
-    "why": "末段 suggest 后写出两步。先把无故缺课当作识别需要的信号，再把资源送过去，选 C。A 停在调查原因，漏掉作者具体建议的援助。"
+    "why": "末段 suggest 后写出两步。先把无故缺课当作识别需要的信号，再把资源送过去，选 C。A 停在调查原因，漏掉作者具体建议的援助。",
+    "locator": [
+      "school absences",
+      "unexcused absence from school"
+    ]
   },
   {
     "number": 51,
     "contrast": "A 要找出最吸引人的工作，B 要听从流行的择业建议，C 要以热情投入自己的职业，D 要去做自己热爱的事。",
     "clue": "Follow your passion",
-    "why": "用 almost a decade 找到作者当时的原话，下一句还说就业可以以后再考虑。D 是按爱好选择做什么，C 把热情写成投入现有职业的方式。"
+    "why": "用 almost a decade 找到作者当时的原话，下一句还说就业可以以后再考虑。D 是按爱好选择做什么，C 把热情写成投入现有职业的方式。",
+    "locator": [
+      "almost a decade",
+      "almost a decade"
+    ]
   },
   {
     "number": 52,
     "contrast": "A 惊讶于这一原则的后果，B 更相信原则可靠，C 肯定自己当初遵循它，D 惊讶于它广受欢迎。",
     "clue": "I was stunned by what I found out",
-    "why": "stunned 只定下“吃惊”，还要看让作者吃惊的是什么。后文 Yet 引出的研究发现是过劳和不平等，对应 A，D 的流行度另由调查说明。"
+    "why": "stunned 只定下“吃惊”，还要看让作者吃惊的是什么。后文 Yet 引出的研究发现是过劳和不平等，对应 A，D 的流行度另由调查说明。",
+    "locator": [
+      "the passion principle",
+      "the passion principle"
+    ]
   },
   {
     "number": 53,
     "contrast": "A 看能否接受无薪实习和低薪工作，B 看学业准备和职业指导，C 看勤奋和牺牲闲暇，D 看资金支持和人脉。",
     "clue": "while their parents pay their rent",
-    "why": "家长付房租让子女接得起无薪实习，下一句又说父母的人脉能帮忙找工作，这两种条件合在 D。A 把有能力承担实习成本写成个人意愿。"
+    "why": "家长付房租让子女接得起无薪实习，下一句又说父母的人脉能帮忙找工作，这两种条件合在 D。A 把有能力承担实习成本写成个人意愿。",
+    "locator": [
+      "a stable, good-paying job",
+      "a stable, good-paying job"
+    ]
   },
   {
     "number": 54,
     "contrast": "A 预测更多求职者失业，B 说人们减少对不平等的关注，C 说社会经济不平等可能延续，D 预测职业顾问失去公信力。",
     "clue": "help perpetuate socioeconomic inequalities",
-    "why": "找 for everyone，顺着同一句读下去：机会条件不同，却给所有人同一条建议，会让不平等延续，选 C。B 把不平等本身的变化换成了人们对它的态度。"
+    "why": "找 for everyone，顺着同一句读下去：机会条件不同，却给所有人同一条建议，会让不平等延续，选 C。B 把不平等本身的变化换成了人们对它的态度。",
+    "locator": [
+      "everyone is encouraged to follow their passion",
+      "promote the \"follow your passion\" path for everyone"
+    ]
   },
   {
     "number": 55,
     "contrast": "A 说雇主提供稳定和高薪，B 说雇主借员工的热情获益，C 说雇主创造公平机会，D 说雇主鼓励员工实现抱负。",
     "clue": "without expecting an increase in pay",
-    "why": "找到 Potential employers 后看 because 引出的理由。雇主偏爱热情的求职者，因为他们可能卖力工作又不要求加薪，获益方是雇主，选 B。A 把员工甘愿牺牲的待遇写成了雇主的承诺。"
+    "why": "找到 Potential employers 后看 because 引出的理由。雇主偏爱热情的求职者，因为他们可能卖力工作又不要求加薪，获益方是雇主，选 B。A 把员工甘愿牺牲的待遇写成了雇主的承诺。",
+    "locator": [
+      "employers of passionate workers",
+      "Employers of passionate workers"
+    ]
   }
 ]

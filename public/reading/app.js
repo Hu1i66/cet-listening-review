@@ -1,4 +1,4 @@
-import {findEvidence, markPhrases, matchLabel, renderOverview, renderRouteProof} from './study-route.js?v=1';
+import {findEvidence, markPhrases, matchLabel, renderOverview, renderRouteProof} from './study-route.js?v=2';
 import {clozeVocabulary} from './cloze-vocabulary.js?v=1';
 import {preloadReadingReferences} from '../selection-translate.js?v=20261211-4';
 import {updateNextMissed} from '../missed-navigation.js?v=1';
@@ -245,14 +245,14 @@ function renderQuestionGrid() {
   }
 }
 
-function appendSentenceMarks(paragraph, text, question) {
+function appendSentenceMarks(paragraph, text, question, anchor) {
   const locating = question.locatingSentence || '';
   const judgment = question.judgmentSentence || '';
   const lower = text.toLocaleLowerCase();
   const intervalMap = new Map();
-  const addInterval = (target, className) => {
+  const addInterval = (target, className, offset) => {
     if (!target) return false;
-    let start = lower.indexOf(target.toLocaleLowerCase());
+    let start = offset ?? lower.indexOf(target.toLocaleLowerCase());
     if (start < 0) {
       const compactTarget = target.replace(/\s+/g, ' ').trim().toLocaleLowerCase();
       const compactText = text.replace(/\s+/g, ' ');
@@ -270,6 +270,7 @@ function appendSentenceMarks(paragraph, text, question) {
   };
   addInterval(locating, 'is-locator');
   addInterval(judgment, 'is-judgment');
+  if (anchor) addInterval(anchor.phrase, 'locator-word', anchor.start);
   if (!intervalMap.size) {
     renderBlankMarkers(paragraph, text);
     return;
@@ -327,7 +328,7 @@ function articleKey(article, index) {
 function scrollToMark() {
   const content = $('passage-content');
   const target = currentSection === 'A' ? content.querySelector('.blank-marker[aria-current]')
-    : content.querySelector('.is-judgment') || content.querySelector('.is-locator');
+    : content.querySelector('.locator-word') || content.querySelector('.is-judgment') || content.querySelector('.is-locator');
   target?.scrollIntoView({behavior: 'instant', block: 'center'});
 }
 
@@ -346,7 +347,7 @@ function renderPassage() {
     if (item?.title && item.title !== $('section-title').textContent) articleNode.append(node('h3', item.title, 'passage-article-title'));
     const paragraphs = asParagraphs(item?.paragraphs || item?.content || item?.text || item);
     if (!paragraphs.length && item?.text) paragraphs.push(item.text);
-    for (const rawParagraph of paragraphs) {
+    for (const [paragraphIndex, rawParagraph] of paragraphs.entries()) {
       const text = paragraphText(rawParagraph);
       if (!text) continue;
       const paragraph = node('p', '', 'passage-paragraph');
@@ -360,8 +361,12 @@ function renderPassage() {
         renderBlankMarkers(paragraph, text);
       } else if (shouldMark && analysisOpen && (currentSection !== 'B' || label === current.answer)) {
         const evidence = current.routeEvidence;
-        appendSentenceMarks(paragraph, text, evidence
-          ? {locatingSentence: evidence.sentence, judgmentSentence: current.route.clue} : current);
+        const anchor = evidence?.anchor?.paragraphIndex === paragraphIndex ? evidence.anchor : null;
+        if (!evidence || paragraphIndex === evidence.paragraphIndex || anchor) {
+          const marks = !evidence ? current : paragraphIndex === evidence.paragraphIndex
+            ? {locatingSentence: evidence.sentence, judgmentSentence: current.route.clue} : {};
+          appendSentenceMarks(paragraph, text, marks, anchor);
+        } else paragraph.append(text);
       } else {
         paragraph.append(document.createTextNode(text));
       }
@@ -474,7 +479,7 @@ async function loadClozeNotes(data) {
 
 async function loadStudyRoutes(data) {
   try {
-    const response = await fetch(`routes/${encodeURIComponent(data.id)}.json?v=1`);
+    const response = await fetch(`routes/${encodeURIComponent(data.id)}.json?v=2`);
     if (!response.ok) return;
     const notes = await response.json();
     if (paper !== data) return;
@@ -498,7 +503,9 @@ async function loadStudyRoutes(data) {
 
 function renderStudyPreview() {
   renderOverview(paper, current, selectQuestion);
-  if (currentSection === 'B') markPhrases($('question-stem'), current.stem, current.route?.keys);
+  if (current.route?.locator) {
+    markPhrases($('question-stem'), current.stem, [current.route.locator[0]], 'locator-word');
+  } else if (currentSection === 'B') markPhrases($('question-stem'), current.stem, current.route?.keys);
   const contrast = $('route-contrast');
   contrast.hidden = !current.route?.contrast;
   if (!contrast.hidden) contrast.querySelector('p').textContent = current.route.contrast;
